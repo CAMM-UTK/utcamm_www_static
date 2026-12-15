@@ -18,7 +18,7 @@
             </figure>
           {{ end }}
         {{ end }}
-        {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+        {{ with .RawSummary }}<p>{{ . }}</p>{{ end }}
         {{ if or (ne $heading .Title) .Content .Keywords }}
           <details>
             <summary aria-label="Project details for {{ $heading }}">Project details</summary>
