@@ -1,0 +1,22 @@
+title: 'Position: Topological Deep Learning is the New Frontier for Relational Learning'
+authors: T. Papamarkou, T. Birdal, M. M. Bronstein, G. E. Carlsson, J. Curry, Y. Gao, M. Hajij, R. Kwitt,
+  P. Lio, P. Di Lorenzo, **Vasileios Maroulas**, N. Miolane, F. Nasrin, K. Natesan Ramamurthy, B. Rieck,
+  S. Scardapane, M. T. Schaub, P. Veličković, B. Wang, Y. Wang, G. Wei, and G. Zamzmi
+journal: Proceedings of Machine Learning Research (ICML 2024)
+year: 2024
+publication_date: "2024-07-08"
+url: https://proceedings.mlr.press/v235/papamarkou24a.html
+irgs:
+- irg-1
+order: 160
+volume_pages: 235, 39529–39555
+summary: This ICML 2024 position paper outlines the mathematical foundations and open research directions
+  of topological deep learning, showing how neural architectures defined on cell complexes, simplicial
+  complexes, and sheaves capture higher-order multi-way relations beyond standard graphs. These methods
+  inform IRG 1’s use of topological data analysis and geometric machine learning for quantum materials
+  discovery.
+image: assets/publications/2024-position-topological-deep-learning-is-the-new-frontier-for-relational-thumb.png
+image_alt: Four diagrams illustrating cell-complex molecular representation, higher-order topological
+  message passing, hierarchical pooling, and topological structure of knotted data.
+image_full: assets/publications/2024-position-topological-deep-learning-is-the-new-frontier-for-relational.png
+figure_caption: Topological spaces and higher-order representations in topological deep learning.

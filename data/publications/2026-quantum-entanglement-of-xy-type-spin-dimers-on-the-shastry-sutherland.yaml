@@ -1,0 +1,22 @@
+title: Quantum Entanglement of XY-Type Spin Dimers on the Shastry-Sutherland Lattice
+authors: Q. Ma, B. R. Billingsley, A. Niraula, M. Marshall, D. A. Dahlbom, Y. Hao, D. M. Pajerowski, A.
+  I. Kolesnikov, X. Bai, **Cristian D. Batista**, T. Kong, and H. Cao
+journal: Physical Review Letters
+year: 2026
+publication_date: "2026-08-17"
+doi: 10.1103/gl65-17z7
+irgs:
+- irg-1
+order: 150
+volume_pages: 137, 086701
+summary: This study combines single-crystal neutron scattering, thermodynamic measurements, and spin-dimer
+  modeling to characterize entangled XY-type Ce<sup>3+</sup> spin dimers on the Shastry–Sutherland lattice
+  in BaCe<sub>2</sub>ZnS<sub>5</sub>. Quantifying anisotropic exchange interactions and entanglement witnesses
+  in rare-earth magnets directly supports IRG 1’s mission to discover and model entangled quantum magnetic
+  phases.
+image: assets/publications/2026-quantum-entanglement-of-xy-type-spin-dimers-on-the-shastry-sutherland-thumb.png
+image_alt: BaCe2ZnS5 crystal and Shastry-Sutherland dimer lattice, anisotropic g-tensor schematic, specific
+  heat and entropy, magnetization curves, and inelastic neutron scattering spectrum.
+image_full: assets/publications/2026-quantum-entanglement-of-xy-type-spin-dimers-on-the-shastry-sutherland.png
+figure_caption: Shastry–Sutherland spin-dimer lattice, thermodynamic properties, and crystal-field neutron
+  spectra of BaCe<sub>2</sub>ZnS<sub>5</sub>.

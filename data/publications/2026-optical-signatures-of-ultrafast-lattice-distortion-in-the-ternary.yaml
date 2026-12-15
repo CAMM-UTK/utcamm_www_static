@@ -1,0 +1,22 @@
+title: Optical signatures of ultrafast lattice distortion in the ternary type-II Weyl semimetal TaIrTe<sub>4</sub>
+authors: D. P. Lafayette, L. Cheng, W. Duan, J. Li, Y. He, Y. Mao, Y. Wang, D. A. Rhodes, D. D. Kohler,
+  **Yang Zhang**, J. Xiao, and J. C. Wright
+journal: Physical Review B
+year: 2026
+publication_date: "2026-05-01"
+doi: 10.1103/rnym-1cr3
+irgs:
+- irg-1
+order: 230
+volume_pages: 113, 205402
+summary: Using ultrafast transient reflectivity and time-resolved second harmonic generation, this study
+  observes a coherent 15 cm<sup>−1</sup> interlayer shear phonon in bulk TaIrTe<sub>4</sub> driven by
+  a pump-induced excited-state lattice distortion along the interlayer sliding coordinate. Understanding
+  optically driven structural switching in layered Weyl semimetals supports IRG 1’s investigation of tunable
+  topological quantum materials.
+image: assets/publications/2026-optical-signatures-of-ultrafast-lattice-distortion-in-the-ternary-thumb.png
+image_alt: Layered TaIrTe4 crystal structure showing interlayer shear motion, low-frequency Raman spectrum,
+  1300 nm pump / 800 nm probe geometry with crystal micrograph, and transient reflectivity signal.
+image_full: assets/publications/2026-optical-signatures-of-ultrafast-lattice-distortion-in-the-ternary.png
+figure_caption: Bulk TaIrTe<sub>4</sub> interlayer shear mode, Raman spectrum, optical pump-probe geometry,
+  and transient reflectivity.

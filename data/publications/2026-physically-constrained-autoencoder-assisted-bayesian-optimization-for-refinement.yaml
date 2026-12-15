@@ -1,0 +1,23 @@
+title: Physically constrained autoencoder-assisted Bayesian optimization for refinement of high-dimensional
+  defect-sensitive single crystalline structure
+authors: J. O. Agada, A. McAninch, H. Day, Y. Tanyu, E. McCombs, S. M. Koohpayeh, B. H. Toby, **Yishu
+  Wang**, and **Arpan Biswas**
+journal: APL Machine Learning
+year: 2026
+publication_date: "2026-06-22"
+doi: 10.1063/5.0320208
+irgs:
+- irg-1
+order: 180
+volume_pages: 4, 026113
+summary: This work pairs a physically constrained variational autoencoder with high-dimensional Bayesian
+  optimization to accelerate single-crystal X-ray diffraction refinement in defect-sensitive pyrochlore
+  spin-ice materials such as Ho<sub>2</sub>Ti<sub>2</sub>O<sub>7</sub>. By overcoming the limitations
+  of conventional Rietveld refinement for subtle local disorder, the framework advances IRG 1’s autonomous
+  characterization and AI-guided scattering analysis.
+image: assets/publications/2026-physically-constrained-autoencoder-assisted-bayesian-optimization-for-refinement-thumb.png
+image_alt: Schematic of the Ho2Ti2O7 pyrochlore crystal structure, single-crystal monochromatic X-ray
+  diffraction detector geometry, and reciprocal-space Bragg relation.
+image_full: assets/publications/2026-physically-constrained-autoencoder-assisted-bayesian-optimization-for-refinement.png
+figure_caption: Pyrochlore crystal structure, single-crystal X-ray diffraction geometry, and reciprocal-space
+  construction.

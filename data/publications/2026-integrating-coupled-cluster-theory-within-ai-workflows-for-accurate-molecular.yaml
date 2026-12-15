@@ -1,0 +1,21 @@
+title: Integrating Coupled-Cluster Theory Within AI Workflows for Accurate Molecular Geometries
+authors: S. Akram and **Konstantinos D. Vogiatzis**
+journal: Journal of Computational Chemistry
+year: 2026
+publication_date: "2026-08-03"
+doi: 10.1002/jcc.70475
+irgs:
+- irg-1
+order: 170
+volume_pages: 47, e70475
+summary: This paper introduces a data-driven coupled-cluster framework (ΛDDCC) that uses neural networks
+  and molecular-orbital descriptors to predict CCSD t- and λ-amplitudes directly, bypassing the O(N<sup>6</sup>)
+  iterative solvers during geometry optimization. Reproducing coupled-cluster geometries at more than
+  an order of magnitude lower computational cost supports IRG 1’s development of physics-informed AI workflows
+  for high-accuracy quantum chemistry.
+image: assets/publications/2026-integrating-coupled-cluster-theory-within-ai-workflows-for-accurate-molecular-thumb.png
+image_alt: Schematic overview of the ΛDDCC architecture mapping Hartree-Fock molecular orbitals and MP2-derived
+  features into neural networks predicting singles and doubles coupled-cluster amplitudes.
+image_full: assets/publications/2026-integrating-coupled-cluster-theory-within-ai-workflows-for-accurate-molecular.png
+figure_caption: Schematic overview of the ΛDDCC framework predicting coupled-cluster excitation and response
+  amplitudes.

@@ -1,0 +1,21 @@
+title: Modeling quantum geometry for fractional Chern insulators with unsupervised learning
+authors: A.-K. Wu, L. Primeau, J. Zhang, K. Sun, **Yang Zhang**, and S.-Z. Lin
+journal: npj Computational Materials
+year: 2026
+publication_date: "2026-05-27"
+doi: 10.1038/s41524-026-02155-1
+irgs:
+- irg-1
+order: 220
+volume_pages: 12, 280
+summary: This paper trains variational autoencoders and principal component analysis on flatband form
+  factors to learn low-dimensional latent representations of quantum geometry that separate fractional
+  Chern insulators from competing phases without supervision. Generating new form factors and smoothly
+  interpolating across phase boundaries exemplifies IRG 1’s use of generative AI to design correlated
+  topological phases.
+image: assets/publications/2026-modeling-quantum-geometry-for-fractional-chern-insulators-with-unsupervised-thumb.png
+image_alt: Variational autoencoder architecture for flatband form factors, 3D latent space separating
+  fractional Chern insulator states, and reconstruction of quantum metric and Berry curvature.
+image_full: assets/publications/2026-modeling-quantum-geometry-for-fractional-chern-insulators-with-unsupervised.png
+figure_caption: Variational autoencoder architecture, 3D latent space organization, and quantum-geometry
+  reconstruction for fractional Chern insulators.

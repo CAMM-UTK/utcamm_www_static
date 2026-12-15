@@ -1,0 +1,22 @@
+title: Nonperturbative semiclassical spin dynamics for ordered quantum magnets
+authors: H. Zhang, T. Huang, A. O. Scheie, M. Zhu, T. Xie, N. Murai, S. Ohira-Kawamura, A. Zheludev, A.
+  M. Läuchli, and **Cristian D. Batista**
+journal: npj Quantum Materials
+year: 2026
+publication_date: "2026-05-16"
+doi: 10.1038/s41535-026-00873-9
+irgs:
+- irg-1
+order: 140
+volume_pages: 11, 75
+summary: This paper extends truncated Hilbert space exact diagonalization (THED) to compute nonperturbative
+  multi-magnon continua in gapped ordered quantum magnets, benchmarked against matrix product states and
+  inelastic neutron scattering on the triangular-lattice antiferromagnet KYbSe<sub>2</sub>. By resolving
+  two-magnon resonances and bound states in the continuum at polynomial cost, it directly advances IRG
+  1’s goal of connecting microscopic spin Hamiltonians to experimental neutron scattering spectra.
+image: assets/publications/2026-nonperturbative-semiclassical-spin-dynamics-for-ordered-quantum-magnets-thumb.png
+image_alt: Up-up-down triangular-lattice spin order, KYbSe2 magnetization plateau, Brillouin zone path,
+  and side-by-side comparison of experimental INS, THED, and MPS spectra.
+image_full: assets/publications/2026-nonperturbative-semiclassical-spin-dynamics-for-ordered-quantum-magnets.png
+figure_caption: Up-up-down 1/3-plateau order in KYbSe<sub>2</sub> and comparison of inelastic neutron
+  scattering with THED and MPS simulations.

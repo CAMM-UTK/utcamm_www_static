@@ -1,0 +1,22 @@
+title: Topological fingerprints of commensurate order in twisted moiré lattices
+authors: C. J. Kovacs, J. Li, **Yang Zhang**, **Konstantinos D. Vogiatzis**, **Adrian Del Maestro**, and
+  **Vasileios Maroulas**
+journal: Materials Today Quantum
+year: 2026
+publication_date: "2026-12"  # Journal issue month
+doi: 10.1016/j.mtquan.2026.100079
+irgs:
+- irg-1
+order: 200
+volume_pages: 12, 100079
+summary: This CAMM-wide IRG 1 collaboration develops filtered persistent-homology descriptors and Wasserstein
+  distances to detect exact commensurate twist angles in twisted moiré bilayers directly from real-space
+  atomic coordinates. Comparing topological data analysis against static structure factors and Hausdorff
+  metrics, the study illustrates IRG 1’s mathematical and machine-learning approach to characterizing
+  complex quantum geometries.
+image: assets/publications/2026-topological-fingerprints-of-commensurate-order-in-twisted-moire-lattices-thumb.png
+image_alt: Comparison of Euclidean structure-factor, Hausdorff point-cloud, and filtered persistence-diagram
+  Wasserstein descriptors for identifying commensurate angles in twisted bilayer graphene.
+image_full: assets/publications/2026-topological-fingerprints-of-commensurate-order-in-twisted-moire-lattices.png
+figure_caption: Comparative structural and persistent-homology descriptors for detecting commensurate
+  order in twisted moiré lattices.

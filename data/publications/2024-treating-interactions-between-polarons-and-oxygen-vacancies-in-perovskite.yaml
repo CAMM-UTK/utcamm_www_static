@@ -1,0 +1,21 @@
+title: Treating interactions between polarons and oxygen vacancies in perovskite oxides
+authors: D. Windsor and **Haixuan Xu**
+journal: Physical Review Materials
+year: 2024
+publication_date: "2024-09-13"
+doi: 10.1103/PhysRevMaterials.8.094406
+irgs:
+- irg-1
+- irg-2
+order: 150
+volume_pages: 8, 094406
+summary: Using DFT+U with piecewise-linearity U determination and finite-size corrections, this paper
+  reveals that polaron–oxygen-vacancy complexes in PbTiO<sub>3</sub> adopt distinct Ti-3d orbital configurations
+  relative to isolated bulk polarons. Bridging first-principles defect physics with functional oxide properties
+  connects IRG 1’s quantum-electronic modeling with IRG 2’s focus on complex oxide materials.
+image: assets/publications/2024-treating-interactions-between-polarons-and-oxygen-vacancies-in-perovskite-thumb.png
+image_alt: Charge density isosurfaces of three polaron-oxygen-vacancy complex configurations in PbTiO3,
+  polaron trapping energy diagram, and vacancy-induced Ti-3d orbital shift schematic.
+image_full: assets/publications/2024-treating-interactions-between-polarons-and-oxygen-vacancies-in-perovskite.png
+figure_caption: Polaron–oxygen-vacancy complex configurations, trapping energetics, and vacancy-induced
+  orbital shift in PbTiO<sub>3</sub>.

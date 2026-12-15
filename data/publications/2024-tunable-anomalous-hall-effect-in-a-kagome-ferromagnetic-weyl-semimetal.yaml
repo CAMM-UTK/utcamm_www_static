@@ -1,0 +1,22 @@
+title: Tunable Anomalous Hall Effect in a Kagomé Ferromagnetic Weyl Semimetal
+authors: S. E. Pate, B. Wang, **Yang Zhang**, B. Shen, E. Liu, I. Martin, J. S. Jiang, X. Zhou, D. Y.
+  Chung, M. G. Kanatzidis, U. Welp, W.-K. Kwok, and Z.-L. Xiao
+journal: Advanced Science
+year: 2024
+publication_date: "2024-09-26"
+doi: 10.1002/advs.202406882
+irgs:
+- irg-1
+order: 140
+volume_pages: 11, 2406882
+summary: This paper demonstrates that the giant anomalous Hall effect in the kagome ferromagnetic Weyl
+  semimetal Co<sub>3</sub>Sn<sub>2</sub>S<sub>2</sub> can be continuously tuned—and even suppressed—by
+  tilting an applied magnetic field within two degrees of the kagome plane, revealing local spin switching
+  governed by geometric frustration. Understanding field-tunable topological transport supports IRG 1’s
+  exploration of magnetic Weyl materials.
+image: assets/publications/2024-tunable-anomalous-hall-effect-in-a-kagome-ferromagnetic-weyl-semimetal-thumb.png
+image_alt: Co3Sn2S2 kagome lattice and spin schematics above Hall resistance hysteresis loops measured
+  at out-of-plane, 60-degree, and in-plane magnetic field angles.
+image_full: assets/publications/2024-tunable-anomalous-hall-effect-in-a-kagome-ferromagnetic-weyl-semimetal.png
+figure_caption: Co<sub>3</sub>Sn<sub>2</sub>S<sub>2</sub> kagome spin configurations and angle-dependent
+  anomalous Hall resistance.

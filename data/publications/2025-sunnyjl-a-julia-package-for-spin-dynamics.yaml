@@ -1,0 +1,22 @@
+title: 'Sunny.jl: A Julia Package for Spin Dynamics'
+authors: D. Dahlbom, H. Zhang, C. Miles, S. Quinn, A. Niraula, B. Thipe, M. Wilson, S. Matin, H. Mankad,
+  S. Hahn, D. Pajerowski, **Steven Johnston**, Z. Wang, H. Lane, Y. W. Li, X. Bai, M. Mourigal, **Cristian
+  D. Batista**, and K. Barros
+journal: Journal of Open Source Software
+year: 2025
+publication_date: "2025-12-20"
+doi: 10.21105/joss.08138
+irgs:
+- irg-1
+order: 260
+volume_pages: 10, 8138
+summary: This paper introduces Sunny.jl, an open-source Julia package for modeling magnetic crystals and
+  simulating linear spin-wave theory, SU(N) coherent-state dynamics, and neutron scattering cross sections.
+  As a core open-source software tool co-developed by CAMM investigators, Sunny.jl underpins IRG 1’s computational
+  workflows for inverse scattering and quantum magnetism.
+image: assets/publications/2025-sunnyjl-a-julia-package-for-spin-dynamics-thumb.png
+image_alt: Sunny.jl 3D visualizations of the FeI2 magnetic ground state and interactive crystal bond symmetry
+  and exchange interaction tensor.
+image_full: assets/publications/2025-sunnyjl-a-julia-package-for-spin-dynamics.png
+figure_caption: 3D spin ground state and crystal-symmetry exchange visualization of FeI<sub>2</sub> in
+  Sunny.jl.

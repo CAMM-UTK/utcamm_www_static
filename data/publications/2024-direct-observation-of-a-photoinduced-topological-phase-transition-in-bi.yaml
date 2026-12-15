@@ -1,0 +1,20 @@
+title: Direct Observation of a Photoinduced Topological Phase Transition in Bi-Doped (Pb,Sn)Se
+authors: M. Mogi, D. Choi, L. Primeau, B. Lv, D. Azoury, Y. Su, L. Fu, **Yang Zhang**, and N. Gedik
+journal: Physical Review Letters
+year: 2024
+publication_date: "2024-12-03"
+doi: 10.1103/PhysRevLett.133.236601
+irgs:
+- irg-1
+order: 120
+volume_pages: 133, 236601
+summary: Using time- and angle-resolved photoemission spectroscopy paired with first-principles topological
+  calculations, this paper directly tracks an optically driven transition from a Z<sub>2</sub> topological
+  insulator to a topological crystalline insulator in Bi-doped (Pb,Sn)Se. Combining ultrafast spectroscopy
+  with band-topology theory advances IRG 1’s understanding of dynamically controllable topological phases.
+image: assets/publications/2024-direct-observation-of-a-photoinduced-topological-phase-transition-in-bi-thumb.png
+image_alt: Brillouin zone schematics, ARPES spectra of undoped and Bi-doped (Pb,Sn)Se, rhombohedral lattice
+  distortion diagram, DFT bands, and topological phase diagram.
+image_full: assets/publications/2024-direct-observation-of-a-photoinduced-topological-phase-transition-in-bi.png
+figure_caption: ARPES band dispersions, lattice distortion, and DFT topological phase diagram of Bi-doped
+  (Pb,Sn)Se.

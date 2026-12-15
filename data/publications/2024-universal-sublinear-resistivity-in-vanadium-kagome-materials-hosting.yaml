@@ -1,0 +1,23 @@
+title: Universal sublinear resistivity in vanadium kagome materials hosting charge density waves
+authors: S. Mozaffari, W. R. Meier, R. P. Madhogaria, N. Peshcherenko, S.-H. Kang, J. W. Villanova, H.
+  W. S. Arachchige, G. Zheng, Y. Zhu, K.-W. Chen, K. Jenkins, D. Zhang, A. Chan, L. Li, M. Yoon, **Yang
+  Zhang**, and **David Mandrus**
+journal: Physical Review B
+year: 2024
+publication_date: "2024-07-12"
+doi: 10.1103/PhysRevB.110.035135
+irgs:
+- irg-1
+order: 130
+volume_pages: 110, 035135
+summary: Comparing electrical transport and electronic band structures in isostructural kagome metals
+  ScV<sub>6</sub>Sn<sub>6</sub> and LuV<sub>6</sub>Sn<sub>6</sub>, this study uncovers a universal T<sup>3/5</sup>
+  sublinear non-Fermi-liquid resistivity above the charge-density-wave transition driven by scattering
+  between Dirac and van Hove singularity states. This joint synthesis, transport, and theory effort directly
+  informs IRG 1’s study of correlated kagome quantum materials.
+image: assets/publications/2024-universal-sublinear-resistivity-in-vanadium-kagome-materials-hosting-thumb.png
+image_alt: Crystal structure, orbital-projected band structures, densities of states, and Fermi-velocity
+  colored Fermi surfaces of kagome metals ScV6Sn6 and LuV6Sn6.
+image_full: assets/publications/2024-universal-sublinear-resistivity-in-vanadium-kagome-materials-hosting.png
+figure_caption: Crystal structure, orbital-projected band structures, and Fermi surfaces of ScV<sub>6</sub>Sn<sub>6</sub>
+  and LuV<sub>6</sub>Sn<sub>6</sub>.

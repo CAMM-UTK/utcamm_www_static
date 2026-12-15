@@ -1,0 +1,22 @@
+title: A Fourier-Based Global Denoising Model for Smart Artifacts Removing of Microscopy Images
+authors: H. Zhao, C. Vernachio, L. Bhurtel, W. Yang, R. Millan-Solsona, S. R. Brown, M. Checa, K. S. Agrawal,
+  A. M. Guss, L. Collins, **Wonhee Ko**, and **Arpan Biswas**
+journal: 'Machine Learning: Science and Technology'
+year: 2026
+publication_date: "2026-07-27"
+doi: 10.1088/2632-2153/ae87f3
+irgs:
+- irg-1
+order: 190
+volume_pages: 7, 045034
+summary: This paper presents a self-supervised Fourier-based global denoising model (GDM) that combines
+  real-space U-Net learning with fast Fourier transform constraints to remove scan artifacts from microscopy
+  data without paired clean-noisy training sets. Demonstrated on scanning tunneling microscopy quasiparticle
+  interference maps and other imaging modalities, it directly supports IRG 1’s AI-enabled characterization
+  of quantum materials.
+image: assets/publications/2026-a-fourier-based-global-denoising-model-for-smart-artifacts-removing-thumb.png
+image_alt: Workflow diagram of the Fourier-based Global Denoising Model combining experimental and simulated
+  STM image patches, a shared U-Net, and FFT consistency.
+image_full: assets/publications/2026-a-fourier-based-global-denoising-model-for-smart-artifacts-removing.png
+figure_caption: Architecture of the Fourier-based Global Denoising Model combining real-space patches
+  and FFT consistency.

@@ -1,0 +1,21 @@
+title: Interaction-Driven Topological Transitions in Monolayer TaIrTe<sub>4</sub>
+authors: J. Li, J. Tang, C. Xu, L. Primeau, T. S. Ding, R. Soni, T. Qian, K. Watanabe, T. Taniguchi, N.
+  Ni, **Adrian Del Maestro**, Q. Ma, and **Yang Zhang**
+journal: Physical Review X
+year: 2026
+publication_date: "2026-07-24"
+doi: 10.1103/456g-q7bd
+irgs:
+- irg-1
+order: 210
+volume_pages: 16, 031017
+summary: Combining density functional theory, Hartree–Fock modeling, and transport measurements across
+  over 100 monolayer TaIrTe<sub>4</sub> devices, this paper maps interaction- and strain-driven transitions
+  between correlated metallic, quantum spin Hall, and higher-order topological insulator phases near van
+  Hove singularities. It strengthens IRG 1’s integrated theory-and-experiment program on correlated two-dimensional
+  topological materials.
+image: assets/publications/2026-interaction-driven-topological-transitions-in-monolayer-tairte4-thumb.png
+image_alt: Monolayer TaIrTe4 crystal structure, orbital-weighted DFT band structure, Wilson loop spectrum,
+  and 3D valence and conduction band dispersion.
+image_full: assets/publications/2026-interaction-driven-topological-transitions-in-monolayer-tairte4.png
+figure_caption: Crystal structure, DFT band topology, and Wilson loop of monolayer TaIrTe<sub>4</sub>.

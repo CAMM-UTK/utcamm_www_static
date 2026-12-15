@@ -1,0 +1,20 @@
+title: Quantum Simulation of Motzkin Spin Chains with Rydberg Atoms
+authors: K. Mukherjee, H. Barghathi, **Adrian Del Maestro**, and R. Mukherjee
+journal: Physical Review Letters
+year: 2026
+publication_date: "2026-10-08"
+doi: 10.1103/ph91-6pg2
+irgs:
+- irg-1
+order: 240
+volume_pages: 137, 150601
+summary: This paper proposes a hardware-ready protocol to encode the highly entangled spin-1 Motzkin chain
+  into three Rydberg atomic levels coupled by dipole-dipole, van der Waals, and Förster interactions.
+  Demonstrating how exotic area-law-violating quantum many-body states can be engineered in neutral-atom
+  simulators advances IRG 1’s theoretical exploration of entangled quantum matter.
+image: assets/publications/2026-quantum-simulation-of-motzkin-spin-chains-with-rydberg-atoms-thumb.png
+image_alt: Diagram mapping a spin-1 Motzkin path onto three atomic Rydberg states coupled by dipole-dipole,
+  van der Waals, and Förster interactions.
+image_full: assets/publications/2026-quantum-simulation-of-motzkin-spin-chains-with-rydberg-atoms.png
+figure_caption: Encoding of a spin-1 Motzkin path into three Rydberg atomic levels and their pairwise
+  interactions.

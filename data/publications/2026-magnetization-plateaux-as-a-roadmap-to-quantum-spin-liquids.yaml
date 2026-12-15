@@ -1,0 +1,21 @@
+title: Magnetization Plateaux as a Roadmap to Quantum Spin Liquids
+authors: A. Keselman, X. Xu, H. Zhang, **Cristian D. Batista**, and O. A. Starykh
+journal: Physical Review Letters
+year: 2026
+publication_date: "2026-09-08"
+doi: 10.1103/tkpx-sq6n
+irgs:
+- irg-1
+order: 160
+volume_pages: 137, 116702
+summary: Using infinite density-matrix renormalization group simulations and spin-wave analysis, this
+  paper maps the magnetic-field phase diagram of the frustrated triangular-lattice J<sub>1</sub>–J<sub>2</sub>
+  antiferromagnet and shows that overlapping 1/3 and 1/2 magnetization plateaux pinpoint the narrow parameter
+  window hosting a zero-field quantum spin liquid. This provides a practical experimental diagnostic aligned
+  with IRG 1’s search for quantum spin liquid candidates.
+image: assets/publications/2026-magnetization-plateaux-as-a-roadmap-to-quantum-spin-liquids-thumb.png
+image_alt: Field-versus-J2/J1 phase diagram of the triangular-lattice antiferromagnet showing the quantum
+  spin liquid region beneath overlapping UUD 1/3 and UUUD 1/2 magnetization plateaux.
+image_full: assets/publications/2026-magnetization-plateaux-as-a-roadmap-to-quantum-spin-liquids.png
+figure_caption: Magnetic phase diagram showing overlapping 1/3 (UUD) and 1/2 (UUUD) magnetization plateaux
+  above the quantum spin liquid regime.
