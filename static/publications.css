@@ -1,0 +1,346 @@
+/* Publication library in the Science Journal. */
+.pub-library {
+  --pub-gutter: clamp(1.5rem, 4vw, 4rem);
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+[data-publications] [hidden] {
+  display: none !important;
+}
+
+.pub-library :where(h2, h3, h4, h5, p, figure) {
+  margin: 0;
+}
+
+.pub-intro {
+  color: var(--smokey);
+  font-size: clamp(1.04rem, 1.5vw, 1.2rem);
+  line-height: 1.55;
+}
+
+.pub-controls {
+  display: grid;
+  grid-template-columns: minmax(13rem, 2fr) minmax(9rem, 1fr) minmax(7rem, .65fr);
+  gap: .8rem 1rem;
+  margin-top: 1.5rem;
+  padding: clamp(.9rem, 2vw, 1.5rem);
+  border-radius: var(--radius);
+  background: var(--tint);
+}
+
+.pub-field {
+  display: grid;
+  min-width: 0;
+  gap: .3rem;
+}
+
+.pub-field > span, .pub-tools-meta {
+  color: var(--smokey);
+  font-size: .9rem;
+}
+
+.pub-field > span {
+  font-weight: 625;
+}
+
+.pub-field :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: .52rem .72rem;
+  border: 1px solid #4b4b4ba3;
+  border-radius: var(--radius-sm);
+  background-color: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.35;
+}
+
+.pub-tools-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding-block: .75rem;
+}
+
+.pub-reset {
+  padding: .2rem 0;
+  border: 0;
+  color: var(--smokey);
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  cursor: pointer;
+}
+
+.pub-empty {
+  margin-block: 2rem;
+  padding: 1.4rem;
+  border-radius: var(--radius);
+  background: var(--tint);
+}
+
+.pub-group {
+  display: grid;
+  grid-template-columns: minmax(12rem, .85fr) minmax(0, 2.55fr);
+  align-items: start;
+  gap: var(--pub-gutter);
+  padding-top: clamp(2.5rem, 5vw, 5rem);
+}
+
+.pub-group-head {
+  position: sticky;
+  top: 1.5rem;
+  align-self: start;
+}
+
+.pub-group-number {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  color: var(--smokey);
+  font-size: .95rem;
+  font-weight: 680;
+}
+
+.pub-group-number::before {
+  width: .6rem;
+  height: .6rem;
+  border-radius: 50%;
+  background: var(--orange);
+  content: "";
+}
+
+.pub-group-head h2 {
+  max-width: 19ch;
+  margin: .65rem 0 .85rem;
+  font-size: clamp(1.65rem, 3vw, 2.75rem);
+  line-height: 1.12;
+  font-weight: 630;
+  text-wrap: balance;
+}
+
+.pub-group-head a {
+  color: var(--smokey);
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.pub-year {
+  scroll-margin-top: 1rem;
+}
+
+.pub-year + .pub-year {
+  margin-top: .45rem;
+}
+
+.pub-year-heading {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  min-height: 3.2rem;
+  padding: .45rem .15rem;
+  border-bottom: 1px solid #4b4b4b40;
+  list-style: none;
+  cursor: pointer;
+}
+
+.pub-year-heading h3 {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  line-height: 1.2;
+  font-weight: 630;
+  font-variant-numeric: tabular-nums;
+}
+
+.pub-year-count {
+  color: var(--smokey);
+  font-size: .88rem;
+  font-weight: 500;
+}
+
+.pub-year-heading::after, .pub-details > summary::after {
+  width: .52rem;
+  height: .52rem;
+  flex: none;
+  margin: -.2rem .2rem 0 auto;
+  border-right: 2px solid var(--smokey);
+  border-bottom: 2px solid var(--smokey);
+  transform: rotate(45deg);
+  content: "";
+}
+
+.pub-year[open] > summary::after, .pub-details[open] > summary::after {
+  margin-top: .2rem;
+  transform: rotate(225deg);
+}
+
+.pub-library summary::-webkit-details-marker {
+  display: none;
+}
+
+.pub-records {
+  display: grid;
+  gap: clamp(1.7rem, 3.5vw, 3rem);
+  padding: 1.35rem 0 2rem;
+}
+
+.pub-record, .pub-record-copy, .pub-years {
+  min-width: 0;
+}
+
+.pub-record-illustrated {
+  padding: clamp(1rem, 2vw, 1.65rem);
+  border-radius: var(--radius);
+  background: var(--tint);
+}
+
+.pub-record-illustrated .pub-record-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(9rem, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+}
+
+.pub-venue {
+  margin-bottom: .35rem;
+  color: var(--smokey);
+  font-size: .91rem;
+  line-height: 1.4;
+  font-weight: 635;
+}
+
+.pub-record-title {
+  max-width: 55ch;
+  font-size: clamp(1.12rem, 1.55vw, 1.48rem);
+  line-height: 1.28;
+  font-weight: 620;
+}
+
+.pub-record-title a {
+  text-decoration: none;
+}
+
+.pub-doi-arrow {
+  margin-inline-start: .3em;
+  font-size: .75em;
+}
+
+.pub-figure a {
+  display: block;
+  cursor: zoom-in;
+}
+
+.pub-record-title a:is(:hover, :focus-visible), .pub-year-heading:hover h3 {
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: .12em;
+  text-underline-offset: .17em;
+}
+
+.pub-byline, .pub-figure figcaption {
+  color: var(--smokey);
+  font-size: .9rem;
+  line-height: 1.55;
+}
+
+.pub-byline {
+  margin-top: .45rem;
+}
+
+.pub-figure {
+  width: min(100%, 18.75rem);
+}
+
+.pub-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.pub-figure figcaption {
+  margin-top: .35rem;
+  font-size: .81rem;
+}
+
+.pub-details {
+  margin-top: .5rem;
+}
+
+.pub-details > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .35rem 0;
+  color: var(--smokey);
+  font-size: .9rem;
+  font-weight: 610;
+  list-style: none;
+  cursor: pointer;
+}
+
+.pub-details > summary:hover {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.pub-detail-copy {
+  max-width: 70ch;
+  margin-top: .5rem;
+  padding: .35rem 0 .35rem 1.05rem;
+  border-inline-start: 2px solid var(--orange);
+  overflow-wrap: anywhere;
+}
+
+.pub-detail-copy h5 {
+  margin: 1rem 0 .3rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.pub-detail-copy > :first-child {
+  margin-top: 0;
+}
+
+.pub-detail-copy p + p {
+  margin-top: .65rem;
+}
+
+@media (max-width: 54rem) {
+  .pub-group {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.1rem;
+  }
+
+  .pub-group-head {
+    position: static;
+  }
+
+  .pub-group-head h2 {
+    max-width: none;
+    margin-block: .35rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .pub-controls {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+
+  .pub-field.pub-search {
+    grid-column: 1 / -1;
+  }
+
+  .pub-record-illustrated .pub-record-top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .85rem;
+  }
+}

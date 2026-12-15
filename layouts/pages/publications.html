@@ -1,0 +1,66 @@
+{{ define "main" }}
+{{- $papers := sort (hugo.Data.publications | default dict) "order" -}}
+{{- $years := slice -}}
+{{- $identifiers := slice -}}
+{{- range $papers -}}
+  {{- $id := lower (or .doi .title) -}}
+  {{- if in $identifiers $id }}{{ errorf "Repeated publication %s: use one file and list both IRGs when needed" $id }}{{ end -}}
+  {{- $identifiers = $identifiers | append $id -}}
+  {{- $years = $years | append .year -}}
+{{- end -}}
+{{- $years = sort (uniq $years) "value" "desc" -}}
+{{- $groups := .Params.groups -}}
+<div class="site-width pub-library" id="publications-top" data-publications>
+  {{ .Content | replaceRE "<p>" `<p class="pub-intro">` | safeHTML }}
+  <div class="pub-controls" data-pub-controls role="search" aria-label="Filter publications" hidden>
+    <label class="pub-field pub-search"><span>{{ .Params.filters.search }}</span>
+      <input id="pub-query" type="search" placeholder="{{ .Params.filters.search_hint }}" aria-controls="pub-results">
+    </label>
+    <label class="pub-field"><span>{{ .Params.filters.group }}</span><select id="pub-irg" aria-controls="pub-results">
+      <option value="">{{ .Params.filters.all_groups }}</option>
+      {{ range $groups }}<option value="{{ .id }}">IRG {{ .id }} · {{ .heading }}</option>{{ end }}
+    </select></label>
+    <label class="pub-field"><span>{{ .Params.filters.year }}</span><select id="pub-year" aria-controls="pub-results">
+      <option value="">{{ .Params.filters.all_years }}</option>
+      {{ range $years }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+    </select></label>
+  </div>
+  <div class="pub-tools-meta">
+    <p class="pub-status" data-pub-status role="status" aria-live="polite" aria-atomic="true">{{ len $papers }} {{ if eq (len $papers) 1 }}publication{{ else }}publications{{ end }}{{ with $years }} · {{ index . (sub (len .) 1) }}{{ if gt (len .) 1 }}–{{ index . 0 }}{{ end }}{{ end }}</p>
+    <button type="button" class="pub-reset" data-pub-reset hidden>{{ .Params.filters.reset }}</button>
+  </div>
+  <div id="pub-results">
+    <p class="pub-empty" data-pub-empty hidden>{{ .Params.filters.empty }}</p>
+    {{- $anchoredYears := slice -}}
+    {{ range $groups }}
+      {{- $irg := .id -}}
+      {{- $members := where $papers "irgs" "intersect" (slice (printf "irg-%d" $irg)) -}}
+      {{ if $members }}
+      <section class="pub-group" data-pub-group="{{ $irg }}" aria-labelledby="pub-number-{{ $irg }} pub-name-{{ $irg }}">
+        <header class="pub-group-head">
+          <p class="pub-group-number" id="pub-number-{{ $irg }}">IRG {{ $irg }}</p>
+          <h2 id="pub-name-{{ $irg }}">{{ .heading }}</h2>
+          <a class="action-link" href="{{ .url }}">About IRG {{ $irg }}</a>
+        </header>
+        <div class="pub-years">
+          {{- $latest := true -}}
+          {{ range $year := $years }}
+            {{- $entries := where $members "year" $year -}}
+            {{ with $entries }}
+              {{- $anchor := printf "publications-%d" $year -}}
+              {{- if in $anchoredYears $year }}{{ $anchor = printf "publications-irg-%d-%d" $irg $year }}{{ end -}}
+              {{- $anchoredYears = $anchoredYears | append $year -}}
+              <details class="pub-year" id="{{ $anchor }}" data-pub-year="{{ $year }}"{{ if $latest }} open{{ end }}>
+                <summary class="pub-year-heading"><h3>{{ $year }} <span class="pub-year-count" data-pub-year-count>{{ len . }} {{ if eq (len .) 1 }}paper{{ else }}papers{{ end }}</span></h3></summary>
+                <div class="pub-records">{{ range . }}{{ partial "publication-card.html" . }}{{ end }}</div>
+              </details>
+              {{- $latest = false -}}
+            {{ end }}
+          {{ end }}
+        </div>
+      </section>
+      {{ end }}
+    {{ end }}
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,20 @@
+title: 'SANE: Strategic autonomous non-smooth exploration for multiple optima discovery in multi-modal
+  and non-differentiable black-box functions'
+authors: '**Arpan Biswas**, R. Vasudevan, R. Pant, I. Takeuchi, H. Funakubo, and Y. Liu'
+journal: Digital Discovery
+year: 2025
+doi: 10.1039/d4dd00299g
+irgs:
+- irg-1
+order: 90
+volume_pages: 4, 853–867
+summary: This publication reports an autonomous Bayesian optimization algorithm designed for rapid searches
+  in spaces with highly nonlinear or discontinuous objective functions. The work supports IRG 1’s long-term
+  automation vision and advances artificial intelligence/machine learning methods relevant to future automated
+  scanning tunneling spectroscopy measurements.
+image: assets/publications/2025-sane-strategic-autonomous-non-smooth-exploration-for-multiple-thumb.jpg
+image_alt: Diagram of the SANE workflow integrating human-intervened dynamic constrained gating, prediction
+  models, strategic acquisition, and autonomous microscopy experiments.
+image_full: assets/publications/2025-sane-strategic-autonomous-non-smooth-exploration-for-multiple.jpg
+figure_caption: Strategic autonomous non-smooth exploration workflow for discovering multiple optima in
+  complex search spaces.

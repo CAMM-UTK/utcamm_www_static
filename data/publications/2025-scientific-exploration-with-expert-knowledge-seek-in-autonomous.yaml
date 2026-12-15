@@ -1,0 +1,18 @@
+title: Scientific exploration with expert knowledge (SEEK) in autonomous scanning probe microscopy with
+  active learning
+authors: U. Pratiush, **Sergei Kalinin**, et al
+journal: Digital Discovery
+year: 2025
+doi: 10.1039/D4DD00277F
+irgs:
+- irg-2
+order: 170
+citation_details: 4, Jan. 2025
+summary: This work extends autonomous experimentation in scanning probe microscopy (SPM) by incorporating
+  prior knowledge and human interest into deep-kernel-learning workflows. These methods are directly relevant
+  to IRG 2 characterization efforts and support more effective autonomous materials exploration.
+image: assets/publications/2025-scientific-exploration-with-expert-knowledge-seek-in-autonomous-thumb.png
+image_alt: Workflow diagram of structure-constrained deep kernel learning using a binary classifier to
+  target domain-specific image patches for autonomous spectroscopy.
+image_full: assets/publications/2025-scientific-exploration-with-expert-knowledge-seek-in-autonomous.png
+figure_caption: Structure-constrained deep kernel learning workflow for expert-guided autonomous microscopy.

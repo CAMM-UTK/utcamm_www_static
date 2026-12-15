@@ -1,0 +1,24 @@
+title: Dual quantum spin Hall insulator by density-tuned correlations in TaIrTe<sub>4</sub>
+authors: J. Tang, T. S. Ding, H. Chen, A. Gao, T. Qian, Z. Huang, Z. Sun, X. Han, A. Strasser, J. Li,
+  M. Geiwitz, M. Shehabeldin, V. Belosevich, Z. Wang, Y. Wang, K. Watanabe, T. Taniguchi, D. C. Bell,
+  Z. Wang, L. Fu, **Yang Zhang**, X. Qian, K. S. Burch, Y. Shi, N. Ni, G. Chang, S.-Y. Xu, and Q. Ma
+journal: Nature
+year: 2024
+doi: 10.1038/s41586-024-07211-8
+irgs:
+- irg-1
+- irg-2
+order: 110
+volume_pages: 628, 515–521
+summary: This paper reports a dual quantum spin Hall insulator in monolayer TaIrTe<sub>4</sub>, where
+  topology and density-tuned electron correlations combine to produce distinct insulating states. At charge
+  neutrality, the material shows quantum spin Hall behavior with enhanced nonlocal transport and quantized
+  helical edge conductance; with doping, electron correlations drive a second quantum spin Hall state
+  at half filling. This supports CAMM’s broader materials discovery goals by demonstrating how two-dimensional
+  topological materials can host tunable, correlation-driven electronic phases.
+image: assets/publications/2024-dual-quantum-spin-hall-insulator-by-density-tuned-thumb.png
+image_alt: Conductance, activation gap, and Hall resistance plots versus carrier density and temperature
+  showing the emergent correlated insulating state in monolayer TaIrTe4.
+image_full: assets/publications/2024-dual-quantum-spin-hall-insulator-by-density-tuned.png
+figure_caption: Density-tuned quantum spin Hall behavior and correlated insulating states in monolayer
+  TaIrTe<sub>4</sub>.

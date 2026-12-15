@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="site-width seminar-program seminar-columns data-plan-layout">
+  <aside class="seminar-archive" aria-labelledby="plan-contents">
+    <h2 id="plan-contents">Plan sections</h2>
+    {{ .TableOfContents }}
+  </aside>
+  <article class="camm-body data-plan-article">
+    {{ .Content }}
+  </article>
+</div>
+{{ end }}

@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="site-width journal-landing">
+          {{ partial "landing-hero.html" $ }}
+          <div class="journal-dispatches">
+<section class="journal-news">
+<h2>{{ with $.Params.sections.center_news.heading }}{{ $.RenderString . }}{{ end }}</h2>
+              {{ partial "news-list.html" (dict "mode" "teasers" "limit" "3") }}
+              {{ with $.Params.sections.center_news.link }}<a class="action-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
+</section>
+<section class="journal-events">
+{{ $.Content }}
+</section>
+</div>
+</div>
+{{ end }}

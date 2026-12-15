@@ -1,0 +1,10 @@
+name: Juan Carlos San Vicente Veliz
+family_name: San Vicente Veliz
+# Source: https://www.matsikalab.org/images/teampic/juan.jpg
+portrait: assets/portraits/juan-carlos-san-vicente-veliz.jpg
+website: https://scholar.google.com/citations?user=Z2jJaDwAAAAJ&hl=en
+groups:
+  - directory: scholars-1
+    role: Postdoc
+    primary_advisor: Konstantinos Vogiatzis
+    secondary_advisor: Adrian Del Maestro

@@ -1,0 +1,23 @@
+title: 'Invariant discovery of features across multiple length scales: Applications in microscopy and
+  autonomous materials characterization'
+authors: A. Raghavan, U. Pratiush, M. Valleti, R. Liu, R. Emery, H. Funakubo, Y. Liu, **Philip D. Rack**,
+  and **Sergei Kalinin**
+journal: Journal of Applied Physics
+year: 2025
+doi: 10.1063/5.0233070
+irgs:
+- irg-2
+order: 120
+volume_pages: 137, 034901
+summary: This paper introduces a scale-invariant variational autoencoder approach for identifying meaningful
+  features in image data across multiple length scales. The method is demonstrated on ferroelectric domain
+  images, electron-beam-induced phenomena in graphene, and topography evolution across combinatorial libraries.
+  This supports IRG 2’s focus on autonomous materials characterization by helping extract structure-relevant
+  information from microscopy data and initialize decision-making for automated experiments and structure–property
+  discovery.
+image: assets/publications/2025-invariant-discovery-of-features-across-multiple-length-scales-thumb.jpg
+image_alt: Schematic of the scale-invariant variational autoencoder sampling microscopy patches across
+  multiple window sizes through an encoder, latent space, and decoder.
+image_full: assets/publications/2025-invariant-discovery-of-features-across-multiple-length-scales.jpg
+figure_caption: Scale-invariant variational autoencoder workflow for discovering image features across
+  multiple length scales.

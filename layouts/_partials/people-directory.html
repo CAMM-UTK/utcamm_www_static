@@ -1,0 +1,11 @@
+{{- $featured := dict -}}
+{{- range hugo.Data.people -}}
+  {{- if .directory_feature -}}{{- $featured = merge $featured (dict .directory_feature .) -}}{{- end -}}
+{{- end -}}
+{{- range hugo.Data.people_directories.directories -}}
+  {{- $person := index $featured .id -}}
+  <figure>
+    <a href="{{ .url }}">{{ with $person }}{{ with .portrait }}<img src="{{ . }}" alt="">{{ end }}{{ end }}<span>{{ .title }}&nbsp;<span class="hub-arrow" aria-hidden="true">→</span></span></a>
+    {{ with $person }}<figcaption>{{ .name }}</figcaption>{{ end }}
+  </figure>
+{{- end -}}

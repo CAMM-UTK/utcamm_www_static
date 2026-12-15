@@ -1,0 +1,20 @@
+{{- $identity := hugo.Data.site -}}
+{{- $nav := hugo.Data.navigation -}}
+{{- $group := .Params.menu_group | default "" -}}
+{{- $branch := .Params.branch | default "" -}}
+{{- if eq .Section "news" }}{{ $group = "News & Events" }}{{ $branch = "6032-new-news.html" }}{{ end -}}
+{{- $submenu := .Params.submenu | default $group -}}
+{{- $path := path.Base .RelPermalink -}}
+{{- $links := partial "main-links.html" (dict "items" (where $nav.sections "main_menu" true) "group" $group "path" $path) -}}
+<header class="site-header"><div class="site-width site-head-row">
+  <a class="site-brand" href="index.html" aria-label="{{ $identity.short_name }} home">
+    <img src="{{ $identity.logo }}" alt="{{ $identity.short_name }}" width="550" height="229">
+    <span class="site-full-name">{{ $identity.full_name }}</span>
+  </a>
+  <nav class="site-nav" aria-label="Main navigation">{{ $links }}</nav>
+  <details class="site-mobile-menu"><summary>Menu</summary><nav aria-label="Main navigation">{{ $links }}</nav></details>
+</div></header>
+{{ range where $nav.sections "name" $submenu }}
+<nav class="journal-section-menu" aria-label="{{ .label }} section"><ul class="site-width">
+  {{ range (slice (dict "url" .url "label" .label)) | append .links }}<li><a href="{{ .url }}"{{ if eq $path .url }} aria-current="page"{{ else if eq $branch .url }} aria-current="location"{{ end }}>{{ .label }}</a></li>{{ end }}
+</ul></nav>{{ end }}

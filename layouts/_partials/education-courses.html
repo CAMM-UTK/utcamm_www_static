@@ -1,0 +1,28 @@
+{{ with hugo.Data.education_courses }}
+  <section class="education-courses" id="courses" aria-labelledby="education-courses-heading">
+    <h2 id="education-courses-heading">{{ .heading }}</h2>
+    {{ with .intro }}<p>{{ . }}</p>{{ end }}
+    <div class="education-course-grid">
+      {{ range $course := .courses }}
+        <article class="education-course-card">
+          {{ with .image }}<img class="education-course-art" width="720" height="360" loading="lazy" src="{{ . }}" alt="">{{ end }}
+          <div class="education-course-copy">
+            <p class="education-course-code">{{ .code }}</p>
+            <h3>{{ .title }}</h3>
+            {{ with .instructor }}<p class="education-course-instructor">Instructor: {{ . }}</p>{{ end }}
+            <p>{{ .summary }}</p>
+            {{ with .materials }}
+              <ul class="education-course-materials action-links">
+                {{ range . }}
+                  <li><a href="{{ .file }}" aria-label="{{ $course.code }} {{ .label }} (PDF)">{{ .label }} (PDF)</a></li>
+                {{ end }}
+              </ul>
+            {{ end }}
+            {{ with .credit }}<p class="education-course-credit"><small>{{ $.RenderString . }}</small></p>{{ end }}
+          </div>
+        </article>
+      {{ end }}
+    </div>
+    {{ with .catalog }}<p class="education-catalog"><a class="action-link" href="{{ .url }}">{{ .label }}</a></p>{{ end }}
+  </section>
+{{ end }}

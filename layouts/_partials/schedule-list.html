@@ -1,0 +1,21 @@
+<ol class="seminar-list" role="list">
+  {{ range sort .entries "date" "desc" }}
+    <li>
+      <time class="seminar-date" datetime="{{ time.Format "2006-01-02" .date }}" aria-label="{{ time.Format "January 2, 2006" .date }}">
+        <span>{{ time.Format "Jan" .date }}</span>
+        <strong>{{ time.Format "2" .date }}</strong>
+        {{ if $.showYear }}<span class="meeting-year">{{ time.Format "2006" .date }}</span>{{ end }}
+      </time>
+      <div class="seminar-speaker">
+        {{ if and .category (not (or .speaker .talk_title)) }}<p class="meeting-category"><span>Category</span></p>{{ end }}
+        <h3>{{ or .speaker .talk_title .category "IRG1 Meeting" }}</h3>
+        {{ if and .speaker .institution }}<p>{{ .institution }}</p>{{ end }}
+        {{ if and .speaker .talk_title }}<p class="seminar-talk">{{ .talk_title }}</p>{{ end }}
+        {{ if and .category (or .speaker .talk_title) }}
+          <p class="meeting-category"><span>Category</span> {{ .category }}</p>
+        {{ end }}
+        {{ with .note }}<p class="seminar-note">{{ . }}</p>{{ end }}
+      </div>
+    </li>
+  {{ end }}
+</ol>

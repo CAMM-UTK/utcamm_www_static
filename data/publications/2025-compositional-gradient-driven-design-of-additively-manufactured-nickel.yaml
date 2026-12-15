@@ -1,0 +1,22 @@
+title: Compositional gradient-driven design of additively manufactured nickel-based superalloys for enhanced
+  900°C strength-ductility synergy via Ti/Al optimization
+authors: Y. Mu, J. Liang, Z. Xi, J. Li, Y. Zhou, L. Shi, L. Lei, S. Yang, and X. Sun
+journal: Materials Today Communications
+year: 2025
+doi: 10.1016/j.mtcomm.2025.113751
+irgs:
+- irg-1
+- irg-2
+order: 250
+volume_pages: 49, 113751
+summary: This paper uses additive manufacturing to create nickel-based superalloys with tailored titanium/aluminum
+  compositional gradients and study how composition affects microstructure and high-temperature mechanical
+  properties. The work focuses on improving the strength–ductility balance at 900 °C through Ti/Al optimization.
+  This supports CAMM’s broader materials discovery goals by showing how compositionally graded manufacturing
+  can accelerate alloy design for high-temperature performance.
+image: assets/publications/2025-compositional-gradient-driven-design-of-additively-manufactured-nickel-thumb.jpg
+image_alt: Graphical abstract combining compositionally graded alloy micrographs, thermodynamic phase
+  calculations, and elevated-temperature strength-ductility synergy plots.
+image_full: assets/publications/2025-compositional-gradient-driven-design-of-additively-manufactured-nickel.jpg
+figure_caption: Composition-gradient additive manufacturing approach for optimizing Ti/Al content in nickel-based
+  superalloys.

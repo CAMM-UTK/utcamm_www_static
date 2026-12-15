@@ -1,0 +1,24 @@
+title: Effect of Zr Addition on the Structure, Nanomechanical Properties, and Helium Irradiation Behavior
+  of the Novel MoTaTiV Body-Centered Cubic Concentrated Solid Solution Alloy
+authors: D. Kalita, K. Mulewska, I. Jóźwik, Y. Zhang, Ł. Kurpaska, **Philip D. Rack**, W. J. Weber, and
+  J. Jagielski
+journal: Journal of Nuclear Materials
+year: 2025
+doi: 10.1016/j.jnucmat.2025.155994
+irgs:
+- irg-1
+- irg-2
+order: 220
+volume_pages: 615, 155994
+summary: This paper investigates how adding zirconium changes the structure, nanomechanical properties,
+  and helium irradiation behavior of a MoTaTiV body-centered cubic concentrated solid solution alloy.
+  The study reports that zirconium addition forms a quinary MoTaTiVZr alloy with increased lattice distortion
+  and examines how helium bubbles develop after ion irradiation. This supports CAMM’s broader materials
+  discovery goals by connecting alloy composition, mechanical response, and irradiation damage behavior
+  in refractory concentrated solid solution alloys.
+image: assets/publications/2025-effect-of-zr-addition-on-the-structure-nanomechanical-thumb.jpg
+image_alt: Nanoindentation hardness versus contact depth comparing unirradiated and helium-irradiated
+  MoTaTiV and MoTaTiVZr concentrated solid solution alloys.
+image_full: assets/publications/2025-effect-of-zr-addition-on-the-structure-nanomechanical.jpg
+figure_caption: Effects of zirconium addition and helium irradiation on MoTaTiV-based concentrated solid
+  solution alloys.

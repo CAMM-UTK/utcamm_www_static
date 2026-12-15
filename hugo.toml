@@ -1,0 +1,43 @@
+baseURL = 'https://example.org/'
+locale = 'en-US'
+title = 'CAMM'
+uglyURLs = true
+disableKinds = ['taxonomy', 'term', 'section', 'RSS', 'sitemap', 'robotsTXT', '404']
+
+[module.hugoVersion]
+min = '0.170.0'
+
+[[module.mounts]]
+source = 'assets'
+target = 'assets'
+
+# Let Hugo size portraits from the same files editors upload through Pages CMS.
+[[module.mounts]]
+source = 'static'
+target = 'assets/thumbnails'
+
+[outputs]
+home = ['HTML']
+page = ['HTML']
+
+[permalinks.page]
+news = '/:contentbasename'
+irg1-seminars = '/irg1-seminar-:contentbasename'
+irg1-meetings = '/irg1-meeting-:contentbasename'
+center-events = '/center-events-:contentbasename'
+summits = '/teams-:contentbasename'
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.goldmark.parser]
+autoHeadingID = false
+
+[markup.goldmark.parser.attribute]
+block = true
+
+[markup.goldmark.extensions.typographer]
+disable = true
+
+[security]
+allowContent = ['^text/html$', '^text/markdown$']

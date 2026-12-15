@@ -1,0 +1,17 @@
+title: Learning the flow from the get-go
+authors: '**Mahshid Ahmadi** and **Sergei V. Kalinin**'
+journal: Nature Chemical Engineering
+year: 2025
+doi: 10.1038/s44286-025-00261-3
+irgs:
+- irg-2
+order: 160
+volume_pages: 2, 472–473
+summary: This publication discusses machine-learning-enabled approaches for learning experimental flow
+  and improving automated materials workflows. Because it includes Sergei V. Kalinin and supports artificial
+  intelligence-enabled materials characterization and automation, it is grouped under IRG 2.
+image: assets/publications/2025-learning-the-flow-from-the-get-go-thumb.png
+image_alt: Diagram illustrating synthesis, characterization, and machine-learning decision architecture
+  in self-driving laboratories for materials discovery.
+image_full: assets/publications/2025-learning-the-flow-from-the-get-go.png
+figure_caption: Architecture and intelligence in self-driving laboratories for materials discovery.

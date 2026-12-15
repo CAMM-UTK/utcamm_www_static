@@ -1,0 +1,32 @@
+{{ define "main" }}
+<div class="camm-body">
+<div class="wp-block-group camm-pi-page">
+<section class="camm-pi-intro">
+<div aria-hidden="true" class="camm-orange-rule"></div>
+{{ $.Content }}
+</section>
+<section class="camm-irg-section" id="irg-1">
+<h2>{{ with $.Params.sections.irg_1.heading }}{{ $.RenderString . }}{{ end }}</h2>
+{{ partial "styled-paragraph.html" (slice $ $.Params.sections.irg_1.text "camm-irg-subtitle") }}
+<div class="camm-profile-grid body-people">
+{{ partial "people-roster.html" (dict "group" "investigators-1" "style" "standard") }}
+</div>
+</section>
+<section class="camm-irg-section" id="irg-2">
+<h2>{{ with $.Params.sections.irg_2.heading }}{{ $.RenderString . }}{{ end }}</h2>
+{{ partial "styled-paragraph.html" (slice $ $.Params.sections.irg_2.text "camm-irg-subtitle") }}
+<div class="camm-profile-grid body-people">
+{{ partial "people-roster.html" (dict "group" "investigators-2" "style" "standard") }}
+</div>
+</section>
+{{ with (where site.RegularPages "Section" "seed-projects").ByWeight }}
+<section class="camm-irg-section" id="seed-investigators">
+<h2>{{ $.Params.sections.seed.heading | default "Seed Investigators" }}</h2>
+<div class="camm-profile-grid body-people">
+{{ partial "seed-investigators.html" . }}
+</div>
+</section>
+{{ end }}
+</div>
+</div>
+{{ end }}

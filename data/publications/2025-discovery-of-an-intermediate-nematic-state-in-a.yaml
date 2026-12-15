@@ -1,0 +1,21 @@
+title: Discovery of an intermediate nematic state in a bilayer kagome metal ScV<sub>6</sub>Sn<sub>6</sub>
+authors: C. Farhang, W. R. Meier, W. Lu, J. Li, Y. Wu, S. Mozaffari, R. P. Madhogaria, **Yang Zhang**,
+  **David Mandrus**, and J. Xia
+journal: Nature Communications
+year: 2025
+doi: 10.1038/s41467-025-63294-5
+irgs:
+- irg-1
+order: 60
+volume_pages: 16, 1038
+summary: This paper reports an intermediate nematic phase in the bilayer kagome metal ScV<sub>6</sub>Sn<sub>6</sub>,
+  appearing below the charge density wave transition. The authors use thermodynamic, transport, optical,
+  and Sagnac interferometry measurements to show that the phase breaks in-plane rotational symmetry without
+  spontaneous time-reversal-symmetry breaking. This supports IRG 1’s focus on quantum materials by highlighting
+  how charge density competition, kagome physics, and electronic symmetry breaking can produce complex
+  emergent phases.
+image: assets/publications/2025-discovery-of-an-intermediate-nematic-state-in-a-thumb.png
+image_alt: Crystal structure of bilayer kagome metal ScV6Sn6 alongside temperature-dependent resistivity,
+  specific heat, and optical reflectivity showing anomalies at T* and TCDW.
+image_full: assets/publications/2025-discovery-of-an-intermediate-nematic-state-in-a.png
+figure_caption: Thermodynamic, transport, and optical signatures of an intermediate nematic phase in ScV<sub>6</sub>Sn<sub>6</sub>.

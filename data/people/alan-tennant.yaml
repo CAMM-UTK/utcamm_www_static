@@ -1,0 +1,23 @@
+name: Alan Tennant
+portrait: assets/wp-content/uploads/2023/08/alan-tennant-sq-300x300.jpg
+email: dtennant@utk.edu
+website: https://physics.utk.edu/people/instructional-faculty/tennant-david-alan/
+directory_feature: leadership
+groups:
+- directory: leadership
+  order: 10
+  positions:
+  - UTK-MRSEC Director
+  - Professor of Physics & Astronomy
+  - Professor of Materials Science & Engineering
+- directory: investigators-1
+  order: 90
+  portrait: assets/wp-content/uploads/2023/08/alan-tennant-sq.jpg
+  positions:
+  - UTK-MRSEC IRG 1 Investigator
+- directory: seed-review
+  order: 10
+  positions:
+  - UTK-MRSEC Director
+  - Professor of Physics & Astronomy
+  - Professor of Materials Science & Engineering

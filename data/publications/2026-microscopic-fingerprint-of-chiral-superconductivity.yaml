@@ -1,0 +1,19 @@
+title: Microscopic Fingerprint of Chiral Superconductivity
+authors: X. Wu, X. Hao, Z. Chen, Y. Cai, M. Wu, C. Chen, K. Wang, F. Ming, **Steven Johnston**, **Rui-Xing
+  Zhang**, and **Hanno H. Weitering**
+journal: Physical Review X
+year: 2026
+doi: 10.1103/jmmf-mpr8
+irgs:
+- irg-1
+order: 20
+volume_pages: 16, 011026
+summary: This paper demonstrates real-space signatures of chiral superconductivity in a single atomic
+  layer of tin on silicon. By using quasiparticle interference imaging to identify nodal and antinodal
+  patterns bound to atomic defects, the work contributes to IRG 1’s focus on microscopic signatures of
+  quantum materials.
+image: assets/publications/2026-microscopic-fingerprint-of-chiral-superconductivity-thumb.jpg
+image_alt: Experimental and theoretical scanning tunneling spectroscopy maps around an atomic defect in
+  tin on silicon with corresponding spatial dI/dV profiles.
+image_full: assets/publications/2026-microscopic-fingerprint-of-chiral-superconductivity.jpg
+figure_caption: Quasiparticle interference maps around an atomic defect.

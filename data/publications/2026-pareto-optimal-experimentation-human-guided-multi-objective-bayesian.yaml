@@ -1,0 +1,20 @@
+title: 'Pareto-Optimal Experimentation: Human-Guided Multi-Objective Bayesian Optimization in Scanning
+  Probe Microscopy'
+authors: Y. Liu and **Sergei V. Kalinin**
+journal: Nano Letters
+year: 2026
+doi: 10.1021/acs.nanolett.5c05373
+irgs:
+- irg-2
+order: 100
+volume_pages: 26, 441–447
+summary: This paper presents multi-objective Bayesian optimization as a framework for autonomous scanning
+  probe microscopy (SPM) when several experimental goals must be balanced at once. By using Pareto fronts
+  and human guidance to manage trade-offs such as probe safety and scan quality, the work contributes
+  to IRG 2’s focus on AI-enabled characterization and autonomous experimentation workflows for advanced
+  materials.
+image: assets/publications/2026-pareto-optimal-experimentation-human-guided-multi-objective-bayesian-thumb.jpg
+image_alt: Pareto scatter plots of tip-sample distance, height difference, and phase rewards alongside
+  trace-retrace scan profiles and predicted reward maps.
+image_full: assets/publications/2026-pareto-optimal-experimentation-human-guided-multi-objective-bayesian.jpg
+figure_caption: Pareto-optimal trade-offs between probe safety and scan quality.

@@ -1,0 +1,18 @@
+{{- $group := .group -}}
+{{- $style := .style | default "standard" -}}
+{{- $members := slice -}}
+{{- range $id, $person := hugo.Data.people -}}
+  {{- range $person.groups -}}
+    {{- if eq .directory $group -}}
+      {{- $members = $members | append (dict "id" $id "person" $person "membership" . "order" (.order | default 1000) "group" $group "style" $style) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if or (hasPrefix $group "investigators-") (hasPrefix $group "scholars-") (hasSuffix $group "-board") -}}
+  {{- $members = partial "people-by-surname.html" $members -}}
+{{- else -}}
+  {{- $members = sort $members "order" -}}
+{{- end -}}
+{{- range $members -}}
+  {{ partial "people-card.html" . }}
+{{- end -}}

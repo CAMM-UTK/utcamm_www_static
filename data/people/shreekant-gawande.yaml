@@ -1,0 +1,9 @@
+name: Shreekant Gawande
+portrait: assets/wp-content/uploads/2024/09/ShreekantGawande.jpg
+portrait_class: camm-img-pos-25
+email: sgawand1@vols.utk.edu
+groups:
+- directory: scholars-1
+  order: 20
+  role: Graduate
+  primary_advisor: Steven Johnston

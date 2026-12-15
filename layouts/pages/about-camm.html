@@ -1,0 +1,71 @@
+{{ define "main" }}
+<div class="site-width journal-section-feature" id="about-top">{{ partial "landing-hero.html" . }}</div>
+
+{{ with .Params.mission }}
+<section class="site-width about-section" id="mission" aria-labelledby="mission-heading">
+  <div class="about-section-head">
+    <h2 id="mission-heading">{{ .heading }}</h2>
+    {{ with .description }}<p>{{ $.RenderString . }}</p>{{ end }}
+  </div>
+  <div class="about-grid">
+    {{ range .cards }}
+    <article class="about-card">
+      {{ with .kicker }}<p class="about-kicker">{{ . }}</p>{{ end }}
+      <h3>{{ .title }}</h3>
+      <p>{{ $.RenderString .body }}</p>
+      {{ with .links }}
+      <div class="about-links">
+        {{ range . }}<a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ end }}
+      </div>
+      {{ end }}
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{ with .Params.outreach }}
+<section class="about-feature-band" id="education-and-outreach" aria-labelledby="outreach-heading">
+  <div class="site-width about-feature-grid">
+    <div class="about-feature-copy">
+      <h2 id="outreach-heading">{{ .heading }}</h2>
+      {{ $.RenderString (dict "display" "block") .body }}
+      {{ with .links }}
+      <div class="about-links">
+        {{ range . }}<a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+    {{ with .image }}
+    <figure class="about-feature-media">
+      <img src="{{ strings.TrimPrefix "./" . }}" alt="{{ $.Params.outreach.image_alt }}" loading="lazy"{{ with $.Params.outreach.image_position }} style="object-position: {{ . | safeCSS }}"{{ end }}>
+      {{ with $.Params.outreach.image_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{ with .Params.partnerships }}
+<section class="site-width about-section" id="guest-research-partnerships" aria-labelledby="pillars-heading">
+  <div class="about-section-head">
+    <h2 id="pillars-heading">{{ .heading }}</h2>
+    {{ with .description }}<p>{{ $.RenderString . }}</p>{{ end }}
+  </div>
+  <div class="about-grid">
+    {{ range .cards }}
+    <article class="about-card">
+      {{ with .kicker }}<p class="about-kicker">{{ . }}</p>{{ end }}
+      <h3>{{ .title }}</h3>
+      <p>{{ $.RenderString .body }}</p>
+      {{ with .links }}
+      <div class="about-links">
+        {{ range . }}<a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ end }}
+      </div>
+      {{ end }}
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+{{ end }}

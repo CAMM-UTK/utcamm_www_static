@@ -1,0 +1,18 @@
+title: Effects of Substrate Corrugation During Helium Adsorption on Graphene in the Grand Canonical Ensemble
+authors: G. Erwin and **Adrian Del Maestro**
+journal: Journal of Low Temperature Physics
+year: 2024
+doi: 10.1007/s10909-024-03156-4
+irgs:
+- irg-1
+order: 10
+volume_pages: 215, 525–540
+summary: This publication reports quantum Monte Carlo simulations of helium adsorbed on graphene and examines
+  how substrate corrugation affects the adsorption potential. The results support IRG 1 by clarifying
+  the level of modeling detail needed to accurately describe interactions between light atoms and two-dimensional
+  materials.
+image: assets/publications/2024-effects-of-substrate-corrugation-during-helium-adsorption-on-thumb.png
+image_alt: Reciprocal lattice vector shells and two-dimensional color map of the corrugated helium–graphene
+  adsorption potential.
+image_full: assets/publications/2024-effects-of-substrate-corrugation-during-helium-adsorption-on.png
+figure_caption: Reciprocal lattice shells and corrugated helium–graphene adsorption potential.

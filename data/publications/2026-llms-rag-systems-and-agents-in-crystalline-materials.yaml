@@ -1,0 +1,19 @@
+title: 'LLMs, RAG systems, and agents in crystalline materials discovery and characterization: A systematic
+  review'
+authors: J. O. Agada and **Arpan Biswas**
+journal: MRS Bulletin
+year: 2026
+doi: 10.1557/s43577-026-01057-3
+irgs:
+- irg-1
+order: 60
+volume_pages: '1557'
+summary: This review examines how large language models (LLMs), retrieval-augmented generation (RAG),
+  and agent-based artificial intelligence systems can support crystalline materials discovery through
+  literature mining, database integration, structure prediction, defect analysis, and multimodal reasoning.
+  The work contributes to IRG 1’s focus on trustworthy AI-enabled tools for accelerating materials discovery.
+image: assets/publications/2026-llms-rag-systems-and-agents-in-crystalline-materials-thumb.png
+image_alt: Circular workflow diagram of a human-in-the-loop RAG-LLM assistant linking expert oversight,
+  transparent recommendations, and instant knowledge access for accelerated materials research.
+image_full: assets/publications/2026-llms-rag-systems-and-agents-in-crystalline-materials.png
+figure_caption: Large language model and retrieval-augmented generation workflows for materials discovery.

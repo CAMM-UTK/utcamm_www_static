@@ -1,0 +1,10 @@
+name: Vincent Garcia
+portrait: assets/wp-content/uploads/2023/12/Garcia-Vincent-Joseph.jpg
+portrait_class: camm-img-pos-25
+email: vgarcia4@vols.utk.edu
+groups:
+- directory: scholars-2
+  order: 50
+  role: Graduate Student
+  primary_advisor: Rawn
+  secondary_advisor: Page

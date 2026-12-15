@@ -1,0 +1,22 @@
+title: 'Machine Learning-Based Reward-Driven Tuning of Scanning Probe Microscopy: Toward Fully Automated
+  Microscopy'
+authors: Y. Liu, R. Proksch, J. Bemis, U. Pratiush, A. Dubey, **Mahshid Ahmadi**, R. Emery, **Philip D.
+  Rack**, Y.-C. Liu, J.-C. Yang, and **Sergei V. Kalinin**
+journal: ACS Nano
+year: 2025
+doi: 10.1021/acsnano.4c18760
+irgs:
+- irg-2
+order: 130
+volume_pages: 19, 19659–19669
+summary: This paper presents a reward-driven workflow for automating tapping-mode scanning probe microscopy
+  (SPM), a widely used imaging method that is often difficult to optimize manually. The reward function
+  combines multiple image channels with physical and empirical knowledge of high-quality scans, allowing
+  the system to select scanning parameters that improve image consistency while reducing operator time,
+  probe damage, and sample damage. This supports IRG 2’s focus on autonomous characterization and artificial
+  intelligence-enabled microscopy workflows for reliable materials imaging.
+image: assets/publications/2025-machine-learning-based-reward-driven-tuning-of-scanning-thumb.png
+image_alt: Closed-loop schematic pairing Bayesian optimization of a scan-quality reward function with
+  real-time tapping-mode scanning probe microscope trace and retrace lines.
+image_full: assets/publications/2025-machine-learning-based-reward-driven-tuning-of-scanning.png
+figure_caption: Reward-driven workflow for automated tuning of tapping-mode scanning probe microscopy.

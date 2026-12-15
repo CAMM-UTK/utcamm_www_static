@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="camm-body">
+  {{ .Content }}
+  {{ range .Params.rosters }}
+    {{ $heading := .heading }}
+    {{ with partial "people-roster.html" (dict "group" .directory) }}
+      <section>
+        <h2>{{ $heading }}</h2>
+        <div class="body-people">{{ . }}</div>
+      </section>
+    {{ end }}
+  {{ end }}
+</div>
+{{ end }}

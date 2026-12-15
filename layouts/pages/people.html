@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="site-width journal-section-feature">
+  {{ partial "landing-hero.html" . }}
+</div>
+<nav id="people-directory" class="journal-people-directory" aria-label="People directories">
+  {{ partial "people-directory.html" . }}
+</nav>
+{{ with .Content }}<div class="camm-body journal-people-copy">{{ . }}</div>{{ end }}
+{{ end }}

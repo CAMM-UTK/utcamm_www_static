@@ -1,0 +1,9 @@
+name: Zhuo Chen
+portrait: assets/wp-content/uploads/2025/08/Zhuo-Chen.webp
+portrait_class: camm-img-pos-25
+email: zchen79@vols.utk.edu
+groups:
+- directory: scholars-1
+  order: 30
+  role: Graduate
+  primary_advisor: Ruixing Zhang

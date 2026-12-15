@@ -1,0 +1,23 @@
+title: 'Measurements with noise: Bayesian optimization for co-optimizing noise and property discovery
+  in automated experiments'
+authors: B. N. Slautin, Y. Liu, J. Dec, V. V. Shvartsman, D. C. Lupascu, M. A. Ziatdinov, and **Sergei
+  V. Kalinin**
+journal: Digital Discovery
+year: 2025
+doi: 10.1039/d4dd00391h
+irgs:
+- irg-2
+order: 140
+volume_pages: 4, 1066–1074
+summary: This paper develops a Bayesian optimization workflow that considers both the target material
+  property and the measurement noise during automated experiments. By treating measurement time as an
+  input parameter, the workflow balances signal quality, experimental duration, and resource use. The
+  method is validated through simulations and piezoresponse force microscopy experiments, supporting IRG
+  2’s focus on autonomous materials characterization and efficient artificial intelligence-guided experimental
+  workflows.
+image: assets/publications/2025-measurements-with-noise-bayesian-optimization-for-co-optimizing-thumb.jpg
+image_alt: Workflow diagram of MeasuredNoiseGP combining a noise-prediction Gaussian process, primary
+  property Gaussian process, and reward-driven or double-acquisition selection.
+image_full: assets/publications/2025-measurements-with-noise-bayesian-optimization-for-co-optimizing.jpg
+figure_caption: Bayesian optimization workflow for balancing measurement noise, experiment time, and property
+  discovery.

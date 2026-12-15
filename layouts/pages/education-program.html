@@ -1,0 +1,59 @@
+{{ define "main" }}
+{{ $photoSizes := "auto, (max-width: 58rem) 90vw, min(48vw, 40rem)" }}
+<section class="site-width about-feature-grid" aria-labelledby="program-intro">
+  <div class="about-feature-copy">
+    <h2 id="program-intro">{{ .Params.feature.heading }}</h2>
+    {{ .Content }}
+  </div>
+  {{ with .Params.feature.image }}
+  <figure class="about-feature-media education-photo">
+    {{ partial "responsive-photo.html" (dict "image" . "sizes" $photoSizes) }}
+    {{ with .caption }}<figcaption>{{ $.RenderString . }}</figcaption>{{ end }}
+  </figure>
+  {{ end }}
+</section>
+
+{{ with .Params.outcomes }}
+<section class="site-width about-section" aria-labelledby="program-outcomes">
+  <div class="about-section-head"><h2 id="program-outcomes">{{ .heading }}</h2></div>
+  {{ partial "education-metrics.html" .items }}
+</section>
+{{ end }}
+
+{{ range $index, $section := .Params.sections }}
+<section class="{{ if modBool $index 2 }}about-feature-band{{ else }}about-section{{ end }}" aria-labelledby="activity-{{ $index }}">
+  <div class="site-width about-feature-grid">
+    <div class="about-feature-copy">
+      <h2 id="activity-{{ $index }}">{{ .heading }}</h2>
+      {{ if .photos }}{{ $.RenderString (dict "display" "block") .description }}{{ end }}
+    </div>
+    {{ with .photos }}
+    <div class="education-program-photos">
+      {{ range . }}
+      <figure class="about-feature-media education-photo">
+        {{ partial "responsive-photo.html" (dict "image" . "position" .position "sizes" "auto, (max-width: 26rem) 90vw, (max-width: 58rem) 45vw, min(23vw, 20rem)") }}
+        {{ with .caption }}<figcaption>{{ $.RenderString . }}</figcaption>{{ end }}
+      </figure>
+      {{ end }}
+    </div>
+    {{ else }}
+    <div class="about-section-head">{{ $.RenderString (dict "display" "block") $section.description }}</div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{ with .Params.opportunities }}
+<section class="site-width about-section" aria-labelledby="program-opportunities">
+  <div class="about-section-head"><h2 id="program-opportunities">{{ .heading }}</h2></div>
+  <div class="about-grid">
+    {{ range .items }}
+    <article class="about-card">
+      <h3>{{ .heading }}</h3>
+      {{ $.RenderString (dict "display" "block") .description }}
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+{{ end }}

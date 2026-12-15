@@ -1,0 +1,37 @@
+{{ define "main" }}
+<div class="camm-body">
+  {{ with .Content }}{{ . }}{{ end }}
+  {{- $members := slice -}}
+  {{- range $id, $person := hugo.Data.people -}}
+    {{- range $person.groups -}}
+      {{- if eq .directory "alumni" -}}
+        {{- $members = $members | append (dict "id" $id "person" $person "membership" .) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $members = partial "people-by-surname.html" $members -}}
+  <div class="body-people">
+    {{ range $members }}
+      {{- $person := .person -}}
+      {{- $membership := .membership -}}
+      {{- $name := $membership.name | default $person.name -}}
+      {{- $image := $membership.portrait | default $person.portrait -}}
+      <article class="body-person" id="{{ .id }}">
+        <div class="body-headshot">
+          {{ with $image }}
+            <img src="{{ partial "scholar-portrait.html" . }}" alt=""{{ with $person.portrait_class }} class="{{ . }}"{{ end }} loading="lazy">
+          {{ else }}
+            <span class="body-initials" aria-hidden="true">{{ range first 2 (split $name " ") }}{{ substr . 0 1 }}{{ end }}</span>
+          {{ end }}
+        </div>
+        <div>
+          <h2>{{ $name }}</h2>
+          {{ with $membership.currently }}<p><strong>Currently:</strong> {{ . }}</p>{{ end }}
+          {{ with $membership.formerly }}<p><strong>Formerly:</strong> {{ . }}</p>{{ end }}
+          {{ with $membership.bio }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+        </div>
+      </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

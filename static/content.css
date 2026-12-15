@@ -1,0 +1,171 @@
+/* Archived pages use the Science Journal typography and colors. */
+.camm-body {
+  --article-gap: clamp(2.5rem, 5vw, 5rem);
+  --column-gap: clamp(1.25rem, 3vw, 3rem);
+  width: min(90%, 82rem);
+  margin: 0 auto clamp(3rem, 6vw, 6rem);
+  color: #000;
+  font-family: inherit;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.camm-body *, .camm-body *::before, .camm-body *::after { box-sizing: border-box; }
+.camm-body :where(h1,h2,h3,h4,h5,h6,p,ul,ol,figure,blockquote) { margin: 0; }
+.camm-body :is(h1,h2,h3,h4,h5,h6) {
+  color: #000;
+  font-family: inherit;
+  font-weight: 670;
+  line-height: 1.13;
+  text-wrap: balance;
+}
+.camm-body h2 { max-width: 35ch; font-size: clamp(1.55rem, 3vw, 2.7rem); letter-spacing: -.045em; }
+.camm-body h3 { max-width: 44ch; font-size: clamp(1.22rem, 1.8vw, 1.65rem); letter-spacing: -.03em; }
+.camm-body h4, .camm-body h5 { font-size: 1.05rem; letter-spacing: -.01em; }
+.camm-body p { max-width: 72ch; }
+.camm-body :where(p,ul,ol,blockquote,figure,details) + :where(p,ul,ol,h2,h3,h4,h5,figure,blockquote,details),
+.camm-body :where(h2,h3,h4,h5) + :where(p,ul,ol,div,figure,h3,h4),
+.camm-body [class*="-rule"] + :where(p,ul,ol,div,figure,h3,h4) { margin-top: .85rem; }
+.camm-body :is(ul,ol) { padding-inline-start: 1.4rem; }
+.camm-body li + li { margin-top: .4rem; }
+.camm-body a { color: inherit; text-decoration: underline; text-underline-offset: .19em; text-decoration-thickness: 1px; }
+.camm-body a:visited { color: inherit; }
+.camm-body a:hover { text-decoration-thickness: 3px; text-decoration-color: #ff8200; }
+.camm-body :is(a,summary,input,button,textarea,select):focus-visible { outline: 2px solid #000; outline-offset: 3px; }
+.camm-body :where([id]) { scroll-margin-top: 3rem; }
+.camm-body :is(img,video) { display: block; max-width: 100%; height: auto; }
+.camm-body img[alt*="logo" i] { max-width: min(100%, 13rem); max-height: 7rem; object-fit: contain; }
+.camm-body :is(figcaption,.camm-publication-caption,.body-image-alt) { font-size: .86rem; color: #4b4b4b; line-height: 1.45; }
+.camm-body figcaption { padding-block: .45rem; }
+.camm-body em { font-family: inherit; }
+.camm-body :is(sub,sup) { font-size: .72em; }
+.camm-body article { min-width: 0; }
+.camm-body :is(section,.camm-publication-year) { margin-top: var(--article-gap); }
+.camm-body > :first-child, .camm-body > :first-child > section:first-child { margin-top: 0; }
+.camm-body h2 + .body-grid, .camm-body :is(.body-grid,.body-people,.body-image-row,.body-intro-grid) { margin-block-start: 1.4rem; }
+.camm-body .body-grid, .camm-body .body-people, .camm-body .body-intro-grid, .camm-body .body-image-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1.7rem var(--column-gap);
+  align-items: start;
+}
+.camm-body .body-grid > *, .camm-body .body-intro-grid > * { min-width: 0; }
+.camm-body .body-grid > article, .camm-body .body-grid > div:not(:has(> img:only-child)) { border-top: 1px solid #4b4b4b; padding-top: 1.05rem; }
+.camm-body .body-grid > :is(article,div) > :first-child { margin-top: 0; }
+.camm-body .body-grid > a, .camm-body .body-link-group a { font-weight: 600; }
+.camm-body .body-intro-grid { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); align-items: center; margin-top: 0; }
+.camm-body [class*="-hero-image"] > img { width: 100%; max-height: 24rem; object-fit: cover; }
+.camm-body [class*="-hero-images"] { display: grid; gap: .7rem; }
+.camm-body [class*="-hero-images"] > div img { max-height: 12rem; }
+.camm-body .body-label, .camm-body .camm-irg-pill, .camm-body .camm-seed-pill {
+  color: #4b4b4b;
+  font-size: .78rem;
+  font-weight: 680;
+  line-height: 1.3;
+  letter-spacing: .045em;
+}
+.camm-body .body-label + :is(h2,h3,h4) { margin-top: .43rem; }
+.camm-body .body-lead { max-width: 64ch; font-size: 1.08rem; }
+.camm-body [class*="-rule"], .camm-body .wp-block-spacer { display: none; }
+.camm-body .body-link-group, .camm-body .body-contents nav > div {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: baseline;
+}
+.camm-body .body-link-group { margin-top: 1rem; }
+.camm-body .body-contents { margin-block: var(--column-gap); padding: .9rem 0; border-block: 1px solid #4b4b4b; }
+.camm-body .body-contents summary { font-size: .94rem; font-weight: 650; cursor: pointer; }
+.camm-body .body-contents nav { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; padding: .85rem 0 .2rem; font-size: .96rem; }
+.camm-body .body-contents nav :is(.body-label, p:first-child) { display: none; }
+.camm-body .body-contents nav :is(.body-link-group,.body-grid) { margin: 0; }
+.camm-body .camm-back-to-top { font-size: .84rem; margin-top: 1.2rem; }
+.camm-body blockquote { border-inline-start: 4px solid #ff8200; margin-block: 1.4rem; padding: .55rem 1.2rem; max-width: 76ch; }
+.camm-body hr { border: 0; border-top: 1px solid #4b4b4b; margin-block: var(--column-gap); }
+.camm-body .body-image-row { grid-template-columns: repeat(auto-fit,minmax(min(100%,9.5rem),1fr)); gap: .7rem; margin-block: 1.4rem; }
+.camm-body :is(.body-image-row,.camm-edu-image-band,.camm-research-image-strip,.camm-research-image-divider) img {
+  width: 100%; max-height: 18rem; object-fit: cover;
+}
+.camm-body :is(.camm-logo-row,.camm-reu-logo-row,.camm-teams-logo-wrap,.camm-resource-logo,.camm-publications-logo-wrap) img {
+  object-fit: contain; width: auto; max-width: min(100%,12rem); max-height: 5rem;
+}
+.camm-body .camm-publications-logo-wrap { margin-bottom: 1rem; }
+.camm-body :is(.camm-contact-box,.camm-progress-card,.camm-resource-card,.camm-news-query-card) {
+  border-top: 1px solid #4b4b4b; padding-top: 1.1rem; margin-top: 1.5rem;
+}
+
+/* Instruments, staff, students, and advisory boards. */
+.camm-body .camm-facility-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.camm-body .camm-facility-card > img { width: 100%; aspect-ratio: 2.1; object-fit: cover; }
+.camm-body .camm-facility-info { padding-top: 1rem; }
+.camm-body .camm-pi-block { border-inline-start: 3px solid #ff8200; padding-inline-start: .95rem; margin-top: 1rem; }
+.camm-body .camm-pi-block p { margin-top: .3rem; font-size: .93rem; }
+.camm-body .body-people { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.camm-body .body-person { display: grid; grid-template-columns: clamp(4.4rem,7.8vw,7rem) minmax(0,1fr); gap: 1.05rem; border-top: 1px solid #4b4b4b; padding-block: 1rem; }
+.camm-body .body-person > div { min-width: 0; }
+.camm-body .body-person :is(h3,p) { margin-top: 0; }
+.camm-body .body-person p { margin-top: .3rem; font-size: .96rem; line-height: 1.48; }
+.camm-body .body-headshot img.camm-img-contain { object-fit: contain; }
+.camm-body .body-initials { display: grid; place-items: center; background: #4b4b4b; color: #fff; font-size: 1.45rem; font-weight: 650; letter-spacing: -.035em; }
+.camm-body .body-image-alt { display: inline-block; border-left: 2px solid #ff8200; padding-left: .7rem; }
+.camm-body .camm-advisory-card-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.camm-body .camm-facility-search-box label { display: block; font-weight: 650; }
+.camm-body .camm-facility-search-count { font-size: .9rem; }
+
+/* Article lists retain the native expandable publication records and figures. */
+.camm-body .camm-publication-list { list-style: none; max-width: 80ch; padding: 0; }
+.camm-body .camm-publication-list > li { margin: 0; padding: .9rem 0; border-bottom: 1px solid #4b4b4b; }
+.camm-body .camm-publication-year > h3 { padding-top: 1.2rem; }
+.camm-body .camm-publication-details > summary { cursor: pointer; }
+.camm-body .camm-publication-details > summary::marker { color: #4b4b4b; }
+.camm-body .camm-publication-expanded { margin-top: 1rem; padding-inline-start: 1rem; border-inline-start: 3px solid #ff8200; }
+.camm-body .camm-publication-expanded img { max-height: 18rem; width: auto; max-width: 100%; object-fit: contain; }
+.camm-body .camm-publication-expanded p { margin-top: .7rem; }
+.camm-body .camm-news-date, .camm-body .camm-event-meta { color: #4b4b4b; font-size: .9rem; }
+.camm-body .camm-date-tile, .camm-body .camm-month-label, .camm-body .camm-day-badge, .camm-body .camm-event-tag-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: .38rem; }
+.camm-body .camm-date-tile, .camm-body .camm-day-badge { font-weight: 700; font-size: .93rem; }
+.camm-body .camm-month-label { padding-top: 1.5rem; font-weight: 700; }
+.camm-body .camm-agenda-item { border-top: 1px solid #4b4b4b; padding-block: 1rem; }
+.camm-body .camm-event-tag-row { color: #4b4b4b; font-size: .85rem; }
+.camm-body .offline-embed { display: block; max-width: 60ch; border-inline-start: 3px solid #ff8200; padding: 1rem; color: #4b4b4b; }
+.camm-body .camm-reu-caption { margin-top: .7rem; }
+.camm-body .gform_wrapper { max-width: 49rem; }
+.camm-body .gform_fields { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 1rem; margin-block: 1.4rem; }
+.camm-body .gfield { grid-column: 1 / -1; min-width: 0; margin: 0; padding: 0; border: none; }
+.camm-body .gfield_half { grid-column: auto; }
+.camm-body .gfield legend { margin-bottom: .4rem; padding: 0; color: #000; font-weight: 650; }
+.camm-body .gfield label { display: block; }
+.camm-body .ginput_complex { display: flex; flex-wrap: wrap; gap: .7rem; }
+.camm-body .ginput_complex label { flex: 1 1 10rem; }
+.camm-body .gfield_description, .camm-body .ginput_complex span { display: block; margin-top: .35rem; font-size: .85rem; color: #4b4b4b; }
+.camm-body :is(input,textarea,select,button) { font: inherit; color: #000; }
+.camm-body :is(input:not([type=checkbox]):not([type=radio]),textarea,select) { width: min(100%,40rem); min-height: 2.6rem; padding: .6rem; border: 1px solid #4b4b4b; background: #fff; border-radius: var(--radius-sm); }
+.camm-body :is(input,select,textarea):disabled { color: #4b4b4b; opacity: 1; -webkit-text-fill-color: #4b4b4b; }
+.camm-body input::placeholder { color: #4b4b4b; }
+.camm-body .gform_footer button { padding: .6rem 1.2rem; background: #4b4b4b; color: #fff; border: 0; }
+.camm-body .gform_footer p { margin-top: .7rem; font-size: .9rem; }
+
+/* Science Journal body layout. */
+.layout-journal .camm-body { max-width: 72rem; }
+.layout-journal .camm-body > p, .layout-journal .camm-body .body-lead { max-width: 64ch; }
+.layout-journal .camm-body .camm-facility-grid { grid-template-columns: 1fr; }
+.layout-journal .camm-body .camm-facility-card { display: grid; grid-template-columns: minmax(12rem,.78fr) minmax(0,1.45fr); gap: var(--column-gap); }
+.layout-journal .camm-body .camm-facility-info { padding: 0; }
+.layout-journal .camm-body .camm-facility-card > img { aspect-ratio: 1.45; }
+
+@media (max-width: 48rem) {
+  .camm-body { width: 90%; }
+  .camm-body .body-people, .camm-body .camm-advisory-card-list { grid-template-columns: 1fr; }
+  .camm-body .body-intro-grid { grid-template-columns: 1fr; }
+  .camm-body [class*="-hero-image"] > img { max-height: 19rem; }
+  .camm-body .body-link-group { gap: 0 1.25rem; }
+  .camm-body .body-link-group a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+}
+@media (max-width: 36rem) {
+  .camm-body .camm-facility-grid, .camm-body .gform_fields { grid-template-columns: 1fr; }
+  .camm-body .camm-research-image-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .camm-body .camm-research-image-row > :first-child:nth-last-child(3) { grid-column: 1 / -1; }
+  .layout-journal .camm-body .camm-facility-card { display: block; }
+  .layout-journal .camm-body .camm-facility-info { padding-top: 1rem; }
+  .camm-body .body-contents nav { gap: .7rem 1rem; }
+  .camm-body .gfield_half { grid-column: 1 / -1; }
+}
+
+/* Facility cards obey the directory filter. */
+.camm-body .camm-facilities-page [hidden] { display: none !important; }

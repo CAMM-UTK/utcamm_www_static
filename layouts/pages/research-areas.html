@@ -1,0 +1,76 @@
+{{ define "main" }}
+<div class="camm-body">
+  <div class="wp-block-group camm-research-areas-page">
+    <section class="camm-research-areas-hero">
+      <div class="camm-research-areas-hero-grid body-intro-grid">
+        <div class="camm-research-areas-hero-text">
+          <h2>{{ .Params.hero.heading }}</h2>
+          <div class="camm-orange-rule" aria-hidden="true"></div>
+          {{ .Content }}
+        </div>
+        {{ with .Params.hero }}<div class="camm-research-areas-hero-image">
+          <img src="{{ .image }}" alt="{{ .alt }}" loading="lazy">
+        </div>{{ end }}
+      </div>
+    </section>
+
+    <nav class="journal-page-links camm-research-areas-jump-links" aria-label="{{ .Title }} page sections">
+      <span class="journal-page-links-label">{{ .Params.labels.on_this_page }}</span>
+      <div class="journal-page-links-list">
+        {{ range .Params.groups }}<a href="#{{ .anchor }}">{{ .menu_title }}</a>{{ end }}
+        {{ with .Params.connected }}<a href="#{{ .anchor }}">{{ .label }}</a>{{ end }}
+      </div>
+    </nav>
+
+    {{ range .Params.groups }}
+      {{ with .divider }}{{ partial "research-divider.html" . }}{{ end }}
+      <section class="camm-irg-card" id="{{ .anchor }}">
+        <div class="camm-irg-header">
+          <p class="camm-section-label body-label">{{ .label }}</p>
+          <h2>{{ .title }}</h2>
+          <div class="camm-orange-rule" aria-hidden="true"></div>
+          {{ $.RenderString (dict "display" "block") .description }}
+          <p class="camm-irg-leads">{{ $.Params.labels.lead }}: {{ .lead }}<br>{{ $.Params.labels.deputy }}: {{ .deputy }}</p>
+        </div>
+
+        <div class="camm-theme-list">
+          {{ range $i, $thrust := .thrusts }}
+            <article class="camm-theme-card{{ if modBool (add $i 1) 2 }} camm-theme-card-gray{{ end }}">
+              <img class="journal-thrust-icon" src="{{ strings.TrimPrefix "./" .icon }}" alt="" loading="lazy">
+              <div class="journal-thrust-copy">
+                <h3>{{ .title }}</h3>
+                {{ $.RenderString (dict "display" "block") .description }}
+              </div>
+            </article>
+          {{ end }}
+        </div>
+
+        <div class="camm-progress-section">
+          <p class="camm-section-label body-label">{{ $.Params.labels.progress }}</p>
+          <h3>{{ .progress_heading }}</h3>
+          <div class="camm-progress-list">
+            {{ range $i, $publication := .publications }}
+              <article class="camm-progress-card{{ if modBool $i 2 }} camm-progress-card-gray{{ end }}">
+                <h4>{{ .title }}</h4>
+                {{ $.RenderString (dict "display" "block") .summary }}
+                <a class="action-link" href="{{ .url }}">{{ $.Params.labels.publication }}</a>
+              </article>
+            {{ end }}
+          </div>
+        </div>
+      </section>
+    {{ end }}
+
+    {{ with .Params.connected }}
+      {{ with .divider }}{{ partial "research-divider.html" . }}{{ end }}
+      <section class="camm-connected-research" id="{{ .anchor }}">
+        <p class="camm-section-label body-label">{{ .label }}</p>
+        <h2>{{ .title }}</h2>
+        {{ $.RenderString (dict "display" "block") .description }}
+      </section>
+    {{ end }}
+
+    {{ with .Params.closing_image }}{{ partial "research-divider.html" . }}{{ end }}
+  </div>
+</div>
+{{ end }}

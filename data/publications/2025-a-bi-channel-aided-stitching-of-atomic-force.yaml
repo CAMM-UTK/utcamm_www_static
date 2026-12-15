@@ -1,0 +1,21 @@
+title: A bi-channel aided stitching of atomic force microscopy images
+authors: H. Zhao, R. Millan-Solsona, M. Checa, S. R. Brown, J. L. Morrell-Falvey, L. Collins, and **Arpan
+  Biswas**
+journal: Scientific Reports
+year: 2025
+doi: 10.1038/s41598-025-25855-y
+irgs:
+- irg-1
+order: 30
+volume_pages: 15, 41897
+summary: This paper presents a bi-channel image stitching method for atomic force microscopy (AFM) data,
+  where limited field-of-view can make it difficult to combine multiple images accurately. Instead of
+  relying only on the topographical image, the workflow uses amplitude and phase channels to improve feature
+  matching and estimate how image tiles should be aligned. This supports IRG 1’s focus on data-driven
+  materials characterization by improving microscopy image processing and helping researchers avoid errors
+  in downstream analysis.
+image: assets/publications/2025-a-bi-channel-aided-stitching-of-atomic-force-thumb.png
+image_alt: Flowchart comparing conventional direct topography stitching with feature-based bi-channel
+  aided atomic force microscopy image stitching.
+image_full: assets/publications/2025-a-bi-channel-aided-stitching-of-atomic-force.png
+figure_caption: Bi-channel aided stitching workflow for improving atomic force microscopy image alignment.

@@ -1,0 +1,38 @@
+{{ $series := site.GetPage "/pages/irg1-seminar" }}
+{{ $terms := sort (where site.RegularPages "Section" "irg1-seminars") "Params.semester_start" "desc" }}
+{{ $landing := eq . $series }}
+{{ $photo := $series.Params.header_photo }}
+{{ $showPhoto := and $landing $photo $photo.image }}
+<div class="site-width seminar-program">
+  {{ with $series.Content }}<div class="seminar-intro">{{ . }}</div>{{ end }}
+  {{ if $terms }}
+    {{ $current := index $terms 0 }}
+    {{ $term := cond $landing $current . }}
+    {{ $archiveHeading := cond (eq $term $current) "Previous semesters" "Semesters" }}
+    <div class="seminar-columns">
+      <section aria-labelledby="seminar-schedule">
+        <header class="seminar-heading{{ if $showPhoto }} seminar-heading--illustrated{{ end }}">
+          <div>
+            <h2 id="seminar-schedule">{{ if $landing }}{{ $term.Title }}{{ else }}{{ $series.Title }}{{ end }}</h2>
+            {{ if or $term.Params.meeting_time $term.Params.room }}
+              <p>{{ with $term.Params.meeting_time }}<span>{{ . }}</span>{{ end }}{{ with $term.Params.room }}<span>{{ . }}</span>{{ end }}</p>
+            {{ end }}
+            {{ if gt (len $terms) 1 }}
+              <a class="seminar-archive-jump" href="#seminar-archive-title">{{ $archiveHeading }} <span class="hub-arrow" aria-hidden="true">↓</span></a>
+            {{ end }}
+          </div>
+          {{ if $showPhoto }}{{ partial "hero-image.html" $photo }}{{ end }}
+        </header>
+        {{ with $term.Content }}<div class="seminar-term-note">{{ . }}</div>{{ end }}
+        {{ with $term.Params.seminars }}
+          {{ partial "schedule-list.html" (dict "entries" .) }}
+        {{ else }}
+          <p>The speaker schedule will be posted here.</p>
+        {{ end }}
+      </section>
+      {{ partial "schedule-archive.html" (dict "terms" $terms "selected" $term "current" $current "series" $series "heading" $archiveHeading) }}
+    </div>
+  {{ else }}
+    <p>The speaker schedule will be posted here.</p>
+  {{ end }}
+</div>

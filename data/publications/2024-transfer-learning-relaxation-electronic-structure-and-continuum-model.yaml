@@ -1,0 +1,18 @@
+title: Transfer learning relaxation, electronic structure, and continuum model for twisted bilayer MoTe<sub>2</sub>
+authors: N. Mao, C. Xu, J. Li, T. Bao, P. Liu, Y. Xu, C. Felser, L. Fu, and **Yang Zhang**
+journal: Communications Physics
+year: 2024
+doi: 10.1038/s42005-024-01754-y
+irgs:
+- irg-1
+order: 30
+volume_pages: 7, Article 262
+summary: This publication reports a machine-learning-assisted method for large-scale lattice relaxation
+  in moiré materials, using twisted bilayer MoTe<sub>2</sub> as a test case. By combining first-principles
+  calculations and transfer learning, the work supports IRG 1 efforts to develop artificial intelligence-enabled
+  methods for predicting and understanding material properties.
+image: assets/publications/2024-transfer-learning-relaxation-electronic-structure-and-continuum-model-thumb.png
+image_alt: Workflow diagram showing transfer learning from non-twisted to twisted bilayer MoTe2 structures
+  with DFT and DeePMD force parity plots.
+image_full: assets/publications/2024-transfer-learning-relaxation-electronic-structure-and-continuum-model.png
+figure_caption: Transfer-learning workflow for atomic relaxation in twisted bilayer MoTe<sub>2</sub>.

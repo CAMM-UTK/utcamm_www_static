@@ -1,0 +1,9 @@
+name: Louis Primeau
+portrait: assets/wp-content/uploads/2025/08/Louis-Primeau.webp
+portrait_class: camm-img-pos-15
+email: lprimeau@vols.utk.edu
+groups:
+- directory: scholars-1
+  order: 110
+  role: Graduate
+  primary_advisor: Yang Zhang

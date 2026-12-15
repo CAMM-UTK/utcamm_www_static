@@ -1,0 +1,7 @@
+{{- $page := index . 0 -}}
+{{- $text := index . 1 -}}
+{{- $class := index . 2 -}}
+{{- with $text -}}
+  {{- $html := $page.RenderString (dict "display" "block") . -}}
+  {{- replaceRE "^<p>" (printf "<p class=\"%s\">" $class) $html 1 | safeHTML -}}
+{{- end -}}

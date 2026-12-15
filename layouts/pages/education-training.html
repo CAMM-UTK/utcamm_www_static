@@ -1,0 +1,34 @@
+{{ define "main" }}
+<div class="education-page site-width">
+  {{ partial "education-courses.html" . }}
+  <section class="education-section" aria-labelledby="education-in-practice">
+    <h2 id="education-in-practice">{{ .Params.training_heading }}</h2>
+    <div class="education-columns">
+      {{ range .Params.training }}
+        <article>
+          <h3>{{ .title }}</h3>
+          {{ $.RenderString (dict "display" "block") .body }}
+        </article>
+      {{ end }}
+    </div>
+    <div class="education-photo-pair">
+      {{ range .Params.photos }}
+        <figure class="education-photo">
+          {{ partial "responsive-photo.html" (dict
+            "image" .
+            "cropRatio" (div 16.0 9)
+            "sizes" "auto, (max-width: 48rem) 90vw, calc((min(90vw, 82rem) - clamp(1.25rem, 3vw, 2.5rem)) / 2)"
+            "widths" (slice 320 384 480 640 720 960 1280 1440 1920)
+          ) }}
+          {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+        </figure>
+      {{ end }}
+    </div>
+  </section>
+  <section class="education-section" aria-labelledby="education-teaching">
+    <h2 id="education-teaching">{{ .Params.impact_heading }}</h2>
+    <p>{{ .Params.impact_note }}</p>
+    {{ partial "education-metrics.html" .Params.metrics }}
+  </section>
+</div>
+{{ end }}

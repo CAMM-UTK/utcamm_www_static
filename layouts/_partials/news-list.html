@@ -1,0 +1,35 @@
+{{- $allStories := (where site.RegularPages "Section" "news").ByDate.Reverse -}}
+{{- $stories := $allStories -}}
+{{- with .topic }}
+  {{- $stories = where $stories "Params.topics" "intersect" (slice .) -}}
+{{- end -}}
+{{- with .limit }}{{ $stories = first (int .) $stories }}{{ end -}}
+{{- $mode := .mode -}}
+
+{{ if eq $mode "teasers" }}
+<ul class="hub-stories">
+  {{ range $stories }}
+  <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    <h3><a class="action-link" href="{{ path.Base .RelPermalink }}">{{ .Params.short_title | default .Title }}</a></h3></li>
+  {{ end }}
+</ul>
+{{ else if eq $mode "index" }}
+  {{ range $stories }}<li><a href="{{ path.Base .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+  {{ range partial "news-topic-pages.html" (dict "stories" $allStories) }}
+    <li><a href="{{ path.Base .RelPermalink }}">{{ strings.TrimPrefix "News archive · " .LinkTitle }} news</a></li>
+  {{ end }}
+{{ else if eq $mode "archive" }}
+  {{ partial "news-feed.html" (dict "page" .page "stories" $stories "allStories" $allStories) }}
+{{ else if $stories }}
+<div class="wp-block-query camm-news-query"><div class="camm-news-query-list">
+  {{ range $stories }}
+  <article class="camm-news-query-card">
+    <time class="camm-news-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+    <h3 class="camm-news-title"><a class="action-link" href="{{ path.Base .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="camm-news-excerpt">{{ .Summary | plainify }}</p>
+  </article>
+  {{ end }}
+</div></div>
+{{ else }}
+<p>No published posts in this category.</p>
+{{ end }}

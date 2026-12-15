@@ -1,0 +1,35 @@
+{{ $series := site.GetPage "/pages/irg1-meeting" }}
+{{ $years := sort (where site.RegularPages "Section" "irg1-meetings") "Params.year_start" "desc" }}
+{{ $landing := eq . $series }}
+<div class="site-width seminar-program">
+  {{ with $series.Content }}<div class="seminar-intro">{{ . }}</div>{{ end }}
+  {{ if $years }}
+    {{ $current := index $years 0 }}
+    {{ $year := cond $landing $current . }}
+    {{ $archiveHeading := cond (eq $year $current) "Previous academic years" "Academic years" }}
+    <div class="seminar-columns">
+      <section aria-labelledby="meeting-schedule">
+        <header class="seminar-heading">
+          <h2 id="meeting-schedule">{{ if $landing }}{{ $year.Title }}{{ else }}{{ $series.Title }}{{ end }}</h2>
+          <p>
+            {{ with $year.Params.meeting_time }}<span>{{ . }}</span>{{ end }}
+            {{ with $year.Params.room }}<span>{{ . }}</span>{{ end }}
+            {{ if $year.Params.lunch_provided }}<span>Lunch is provided.</span>{{ end }}
+          </p>
+          {{ if gt (len $years) 1 }}
+            <a class="seminar-archive-jump" href="#seminar-archive-title">{{ $archiveHeading }} <span class="hub-arrow" aria-hidden="true">↓</span></a>
+          {{ end }}
+        </header>
+        {{ with $year.Content }}<div class="seminar-term-note">{{ . }}</div>{{ end }}
+        {{ with $year.Params.meetings }}
+          {{ partial "schedule-list.html" (dict "entries" . "showYear" true) }}
+        {{ else }}
+          <p>The meeting schedule will be posted here.</p>
+        {{ end }}
+      </section>
+      {{ partial "schedule-archive.html" (dict "terms" $years "selected" $year "current" $current "series" $series "heading" $archiveHeading) }}
+    </div>
+  {{ else }}
+    <p>The meeting schedule will be posted here.</p>
+  {{ end }}
+</div>

@@ -1,0 +1,7 @@
+{{- $visible := slice -}}
+{{- range sort (where site.RegularPages "Params.topic" "ne" nil) "Title" -}}
+  {{- if or (eq . $.current) (where $.stories "Params.topics" "intersect" (slice .Params.topic)) -}}
+    {{- $visible = $visible | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $visible -}}

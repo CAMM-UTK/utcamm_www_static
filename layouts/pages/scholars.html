@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="camm-body">
+<div class="wp-block-group camm-scholars-page">
+<section class="camm-scholars-intro">
+<div aria-hidden="true" class="camm-orange-rule"></div>
+{{ $.Content }}
+</section>
+<section class="camm-scholar-section" id="irg-1-scholars">
+<h2>{{ with $.Params.sections.irg_1.heading }}{{ $.RenderString . }}{{ end }}</h2>
+{{ partial "styled-paragraph.html" (slice $ $.Params.sections.irg_1.text "camm-scholar-subtitle") }}
+<div class="camm-scholar-grid body-people">
+{{ partial "people-roster.html" (dict "group" "scholars-1" "style" "standard") }}
+</div>
+</section>
+<section class="camm-scholar-section" id="irg-2-scholars">
+<h2>{{ with $.Params.sections.irg_2.heading }}{{ $.RenderString . }}{{ end }}</h2>
+{{ partial "styled-paragraph.html" (slice $ $.Params.sections.irg_2.text "camm-scholar-subtitle") }}
+<div class="camm-scholar-grid body-people">
+{{ partial "people-roster.html" (dict "group" "scholars-2" "style" "standard") }}
+</div>
+</section>
+</div>
+</div>
+{{ end }}

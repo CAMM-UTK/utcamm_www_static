@@ -1,0 +1,73 @@
+{{ define "main" }}
+<div class="site-width journal-section-feature">{{ partial "landing-hero.html" $ }}</div><div class="camm-body">
+<div class="wp-block-group camm-research-page">
+<section class="camm-research-hero">
+<div class="camm-research-hero-grid body-intro-grid">
+<div class="camm-research-story">
+<div class="camm-research-image-row body-image-row">
+{{ with $.Params.sections.page_details.image }}<img loading="lazy" src="{{ .src }}" alt="{{ .alt }}">{{ end }}
+{{ with $.Params.sections.page_details.image_2 }}<img loading="lazy" src="{{ .src }}" alt="{{ .alt }}">{{ end }}
+{{ with $.Params.sections.page_details.image_3 }}<img loading="lazy" src="{{ .src }}" alt="{{ .alt }}">{{ end }}
+</div>
+</div>
+</div>
+</section>
+<section class="camm-research-card">
+<div class="camm-research-two-column body-grid">
+<article class="camm-research-topic">
+<p class="camm-section-label body-label">{{ with $.Params.sections.ai_for_quantum_magnetic_materials_and_engineered.label }}{{ $.RenderString . }}{{ end }}</p>
+{{ $.Content }}
+{{ with $.Params.sections.ai_for_quantum_magnetic_materials_and_engineered.link }}<a class="action-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
+</article>
+<article class="camm-research-topic camm-research-topic-gray">
+<p class="camm-section-label body-label">{{ with $.Params.sections.high_performance_structural_materials_for_future_technologies.label }}{{ $.RenderString . }}{{ end }}</p>
+{{ with $.Params.sections.high_performance_structural_materials_for_future_technologies.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+{{ with $.Params.sections.high_performance_structural_materials_for_future_technologies.link }}<a class="action-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
+</article>
+</div>
+<div class="camm-research-connection">
+<p class="camm-section-label body-label">{{ with $.Params.sections.ai_for_quantum_magnetic_materials_and_engineered_2.label }}{{ $.RenderString . }}{{ end }}</p>
+{{ with $.Params.sections.ai_for_quantum_magnetic_materials_and_engineered_2.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</div>
+</section>
+<section class="camm-research-image-strip" aria-label="CAMM research images">
+{{ with $.Params.sections.camm_research_images.image }}<img loading="lazy" src="{{ .src }}" alt="{{ .alt }}">{{ end }}
+{{ with $.Params.sections.camm_research_images.image_2 }}<img loading="lazy" src="{{ .src }}" alt="{{ .alt }}">{{ end }}
+{{ with $.Params.sections.camm_research_images.image_3 }}<img loading="lazy" src="{{ .src }}" alt="{{ .alt }}">{{ end }}
+</section>
+<section class="camm-research-card">
+<div class="camm-research-impact-grid body-grid">
+<div class="camm-research-impact-heading">
+<p class="camm-section-label body-label">{{ with $.Params.sections.training_future_researchers_in_next_generation_materials.label }}{{ $.RenderString . }}{{ end }}</p>
+<h2>{{ with $.Params.sections.training_future_researchers_in_next_generation_materials.heading }}{{ $.RenderString . }}{{ end }}</h2>
+</div>
+<div class="camm-research-impact-text">
+{{ with $.Params.sections.training_future_researchers_in_next_generation_materials.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</div>
+</div>
+</section>
+<section class="camm-research-card camm-research-resources">
+<div class="camm-research-resources-header">
+<p class="camm-section-label body-label">{{ with $.Params.sections.resources_for_acknowledgments_onboarding_data_sharing_and.label }}{{ $.RenderString . }}{{ end }}</p>
+<h2>{{ with $.Params.sections.resources_for_acknowledgments_onboarding_data_sharing_and.heading }}{{ $.RenderString . }}{{ end }}</h2>
+</div>
+<div class="camm-research-resource-grid body-grid">
+<article class="camm-research-topic">
+<p class="camm-section-label body-label">{{ with $.Params.sections.acknowledge_mrsec_support.label }}{{ $.RenderString . }}{{ end }}</p>
+{{ with $.Params.sections.acknowledge_mrsec_support.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+{{ with $.Params.sections.acknowledge_mrsec_support.link }}<a class="action-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
+</article>
+<article class="camm-research-topic camm-research-topic-gray">
+<p class="camm-section-label body-label">{{ with $.Params.sections.how_to_videos_for_newcomers.label }}{{ $.RenderString . }}{{ end }}</p>
+{{ with $.Params.sections.how_to_videos_for_newcomers.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+{{ with $.Params.sections.how_to_videos_for_newcomers.link }}<a class="action-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
+</article>
+<article class="camm-research-topic">
+<p class="camm-section-label body-label">{{ with $.Params.sections.fair_data_code_sharing.label }}{{ $.RenderString . }}{{ end }}</p>
+{{ with $.Params.sections.fair_data_code_sharing.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</article>
+</div>
+</section>
+</div>
+</div>
+{{ end }}

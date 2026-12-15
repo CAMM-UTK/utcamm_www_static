@@ -1,0 +1,9 @@
+name: Jacob Fischer
+portrait: assets/wp-content/uploads/2025/08/Jacob-Fischer.jpg
+portrait_class: camm-img-contain
+email: jfisch22@vols.utk.edu
+groups:
+- directory: scholars-2
+  order: 200
+  role: Graduate Student
+  primary_advisor: Gilmer/seed

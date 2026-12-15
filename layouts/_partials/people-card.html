@@ -1,0 +1,62 @@
+{{- $person := .person -}}
+{{- $membership := .membership -}}
+{{- $name := $membership.name | default $person.name -}}
+{{- $image := $membership.portrait | default $person.portrait -}}
+{{- $email := $membership.email | default $person.email -}}
+{{- $website := $membership.website | default $person.website -}}
+{{- $scholar := hasPrefix .group "scholars-" -}}
+{{- $board := in (slice "scientific-board" "outreach-board") .group -}}
+{{- $cardClass := "camm-profile-card" -}}
+{{- $photoClass := "camm-profile-headshot" -}}
+{{- $infoClass := "camm-profile-info" -}}
+{{- if $scholar -}}
+  {{- $cardClass = "camm-scholar-card" -}}{{- $photoClass = "camm-scholar-photo" -}}{{- $infoClass = "camm-scholar-info" -}}
+{{- else if $board -}}
+  {{- $cardClass = "camm-advisory-card" -}}{{- $photoClass = "camm-advisory-photo" -}}{{- $infoClass = "camm-advisory-info" -}}
+{{- end -}}
+{{- if or $scholar (eq .group "seed-investigators") -}}
+  {{- with $image }}{{ $image = partial "scholar-portrait.html" . }}{{ end -}}
+{{- end -}}
+{{- if eq .style "outreach-legacy" -}}
+  {{- $cardClass = "profileCard" -}}{{- $photoClass = "profileHeadshot" -}}{{- $infoClass = "profileInfo" -}}
+  <div class="profileContainer">
+{{- end }}
+<article class="{{ $cardClass }} body-person">
+  <div class="{{ $photoClass }} body-headshot">
+    {{- with $image }}
+    {{- $card := printf "assets/portraits/cards/%s.jpg" (path.BaseName .) -}}
+    {{- $src := cond (fileExists (printf "static/%s" $card)) $card . -}}
+    <img src="{{ $src }}" alt="{{ if $scholar }}Photo of {{ end }}{{ $name }}"{{ with $person.portrait_class }} class="{{ . }}"{{ end }} loading="lazy">
+    {{- else }}
+    <span class="body-initials" aria-hidden="true">{{ range first 2 (split $name " ") }}{{ substr . 0 1 }}{{ end }}</span>
+    {{- end }}
+  </div>
+  <div class="{{ $infoClass }}">
+    <h3 id="{{ .id }}"{{ if eq .style "outreach-legacy" }} class="profileName wp-block-heading"{{ end }}>{{ $name }}</h3>
+    {{- if eq .style "outreach-legacy" }}
+    {{ with $membership.role }}<i>{{ . }}</i>{{ end }}
+    {{ range $membership.positions }}{{ . }}
+    {{ end }}
+    {{- else }}
+    {{- if $board }}
+    <div class="camm-card-rule" aria-hidden="true"></div>
+    {{ with $membership.role }}<p><em>{{ . }}</em></p>{{ end }}
+    {{- end }}
+    {{- if $scholar }}
+    {{ with $email }}<p><strong>Email:</strong> <a href="mailto:{{ . }}">{{ . }}</a></p>{{ end }}
+    {{ with $membership.role }}<p><strong>Role:</strong> {{ . }}</p>{{ end }}
+    {{ with $membership.primary_advisor }}<p><strong>Primary Advisor:</strong> {{ . }}</p>{{ end }}
+    {{ with $membership.secondary_advisor }}<p><strong>Secondary Advisor:</strong> {{ . }}</p>{{ end }}
+    {{- end }}
+    {{ range $membership.positions }}<p>{{ . }}</p>{{ end }}
+    {{- range .projects }}
+    <p>{{ with .Params.irg }}{{ . }} · {{ end }}<a class="action-link" href="seed-projects.html#{{ .File.ContentBaseName }}">{{ .Params.short_title | default .Title }}</a></p>
+    {{- end }}
+    {{- if and (not $board) (ne .group "seed-review") }}
+    {{ if not $scholar }}{{ with $email }}<p><a href="mailto:{{ . }}">Email {{ $membership.email_name | default $name }}</a></p>{{ end }}{{ end }}
+    {{ with $website }}<p><a class="action-link" href="{{ . }}" aria-label="Website for {{ $name }}">Website</a></p>{{ end }}
+    {{- end }}
+    {{- end }}
+  </div>
+</article>
+{{- if eq .style "outreach-legacy" }}</div>{{ end -}}

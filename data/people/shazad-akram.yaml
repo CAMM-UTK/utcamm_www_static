@@ -1,0 +1,9 @@
+name: Shahzad Akram
+portrait: assets/wp-content/uploads/2024/09/Shahzad-Akram.jpg
+portrait_class: camm-img-pos-25
+email: sakram@vols.utk.edu
+groups:
+- directory: scholars-1
+  order: 40
+  role: Graduate
+  primary_advisor: Kostas Vogiatzis

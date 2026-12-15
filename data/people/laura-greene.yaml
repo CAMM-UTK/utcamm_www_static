@@ -1,0 +1,10 @@
+name: Laura Greene
+portrait: assets/wp-content/uploads/2024/04/laura-greene-medium.jpg
+directory_feature: boards
+groups:
+- directory: scientific-board
+  order: 10
+  role: Chair
+  positions:
+  - Chief Scientist, MagLab
+  - MarieKrafft Professor of Physics, Florida State University

@@ -1,0 +1,17 @@
+title: Efficient simulations of Hartree–Fock equations by an accelerated gradient descent method
+authors: Y. Ohno, **Adrian Del Maestro**, and T. I. Lakoba
+journal: Physical Review E
+year: 2024
+doi: 10.1103/PhysRevE.110.055304
+irgs:
+- irg-1
+order: 20
+volume_pages: 110, 055304
+summary: This work reports a new accelerated relaxation method for identifying the ground state of light
+  atoms adsorbed on two-dimensional materials. The method supports IRG 1 goals by enabling more efficient
+  screening of materials relevant to two-dimensional superfluid tunneling barriers.
+image: assets/publications/2024-efficient-simulations-of-hartreefock-equations-by-an-accelerated-thumb.png
+image_alt: Two-dimensional density color map showing equilibrium helium particle density across a periodic
+  potential lattice.
+image_full: assets/publications/2024-efficient-simulations-of-hartreefock-equations-by-an-accelerated.png
+figure_caption: Equilibrium particle density from accelerated Hartree–Fock simulations in a periodic potential.

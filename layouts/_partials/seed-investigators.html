@@ -1,0 +1,18 @@
+{{- $projects := . -}}
+{{- $names := slice -}}
+{{- range $projects -}}
+  {{- with .Params.investigators }}{{ $names = union $names . }}{{ end -}}
+{{- end -}}
+{{- $profiles := dict -}}
+{{- range hugo.Data.people -}}
+  {{- $profiles = merge $profiles (dict .name .) -}}
+{{- end -}}
+{{- $members := slice -}}
+{{- range $name := $names -}}
+  {{- $person := index $profiles $name | default (dict "name" $name) -}}
+  {{- $awards := where $projects "Params.investigators" "intersect" (slice $name) -}}
+  {{- $members = $members | append (dict "id" (printf "seed-%s" (anchorize $name)) "person" $person "membership" dict "group" "seed-investigators" "style" "standard" "projects" $awards) -}}
+{{- end -}}
+{{- range partial "people-by-surname.html" $members -}}
+  {{- partial "people-card.html" . -}}
+{{- end -}}

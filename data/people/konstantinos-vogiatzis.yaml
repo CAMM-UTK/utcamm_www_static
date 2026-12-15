@@ -1,0 +1,16 @@
+name: Konstantinos Vogiatzis
+portrait: assets/wp-content/uploads/2024/01/Vogiatzis-Kostas.jpg
+email: kvogiatz@utk.edu
+website: https://vogiatzis.utk.edu/
+groups:
+- directory: leadership-irg-1
+  order: 20
+  positions:
+  - UTK-MRSEC IRG 1 Deputy Lead
+  - Associate Professor of Theoretical and Computational Chemistry
+- directory: investigators-1
+  order: 100
+  name: Kostas Vogiatzis
+  website: https://chem.utk.edu/people/konstantinos-vogiatzis/
+  positions:
+  - UTK-MRSEC IRG 1 Deputy Lead & Investigator

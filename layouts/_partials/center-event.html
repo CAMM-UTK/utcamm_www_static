@@ -1,0 +1,35 @@
+<li>
+  <div class="seminar-date center-event-date">
+    {{ with .date }}
+      {{ $start := . }}
+      {{ $end := $.end_date }}
+      {{ if and $end (ne (time.Format "2006-01" $start) (time.Format "2006-01" $end)) }}
+        <time datetime="{{ time.Format "2006-01-02" $start }}">{{ time.Format "Jan 2, 2006" $start }}</time>
+        <span>to</span>
+        <time datetime="{{ time.Format "2006-01-02" $end }}">{{ time.Format "Jan 2, 2006" $end }}</time>
+      {{ else }}
+        <span>{{ time.Format "Jan" $start }}</span>
+        <strong{{ if $end }} class="center-event-day-range"{{ end }}><time datetime="{{ time.Format "2006-01-02" $start }}">{{ time.Format "2" $start }}</time>{{ with $end }}–<time datetime="{{ time.Format "2006-01-02" . }}">{{ time.Format "2" . }}</time>{{ end }}</strong>
+        <span class="meeting-year">{{ time.Format "2006" $start }}</span>
+      {{ end }}
+    {{ else }}
+      {{ with .date_label }}<span class="center-event-date-label">{{ . }}</span>{{ end }}
+    {{ end }}
+  </div>
+  <div class="seminar-speaker center-event-details">
+    <h3>{{ .title }}</h3>
+    {{ if or .time .location }}
+      <p class="center-event-where">{{ with .time }}<span>{{ . }}</span>{{ end }}{{ with .location }}<span>{{ . }}</span>{{ end }}</p>
+    {{ end }}
+    {{ with .description }}<p class="center-event-description">{{ . }}</p>{{ end }}
+    {{ with .tags }}<p class="center-event-tags">{{ delimit . " · " }}</p>{{ end }}
+    {{ $lastDay := or .end_date .date }}
+    {{ $registrationOpen := false }}
+    {{ if and .registration_url $lastDay }}
+      {{ $closing := (time.AsTime (time.Format "2006-01-02" $lastDay) "America/New_York").AddDate 0 0 1 }}
+      {{ $registrationOpen = now.Before $closing }}
+    {{ end }}
+    {{ if $registrationOpen }}<p class="center-event-link"><a class="action-link" href="{{ .registration_url }}">{{ .registration_label | default "Register" }}</a></p>{{ end }}
+    {{ with .link }}<p class="center-event-link"><a class="action-link" href="{{ . }}">{{ $.link_text | default $.title }}</a></p>{{ end }}
+  </div>
+</li>

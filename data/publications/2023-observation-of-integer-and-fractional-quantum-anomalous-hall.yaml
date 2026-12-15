@@ -1,0 +1,21 @@
+title: Observation of integer and fractional quantum anomalous Hall effects in twisted bilayer MoTe<sub>2</sub>
+authors: F. Xu, Z. Sun, T. Jia, C. Liu, C. Xu, C. Li, Y. Gu, K. Watanabe, T. Taniguchi, B. Tong, J. Jia,
+  Z. Shi, S. Jiang, **Yang Zhang**, X. Liu, and T. Li
+journal: Physical Review X
+year: 2023
+doi: 10.1103/PhysRevX.13.031037
+irgs:
+- irg-1
+order: 10
+volume_pages: 13, 031037
+summary: This paper reports direct transport evidence for both integer and fractional quantum anomalous
+  Hall states in small-angle twisted bilayer MoTe<sub>2</sub> at zero magnetic field. The authors observe
+  quantized and nearly quantized Hall resistance at specific moiré filling factors and show that electric
+  fields can tune the system between topological, insulating, and metallic states. This supports IRG 1’s
+  focus on quantum materials by highlighting how moiré flat bands, strong electronic correlations, and
+  topology can combine to create emergent electronic phases in two-dimensional materials.
+image: assets/publications/2023-observation-of-integer-and-fractional-quantum-anomalous-hall-thumb.jpg
+image_alt: Magnetotransport plots showing quantized integer and fractional quantum anomalous Hall plateaus
+  at filling factors -1 and -2/3 in twisted bilayer MoTe2.
+image_full: assets/publications/2023-observation-of-integer-and-fractional-quantum-anomalous-hall.jpg
+figure_caption: Integer and fractional quantum anomalous Hall states in small-angle twisted bilayer MoTe<sub>2</sub>.

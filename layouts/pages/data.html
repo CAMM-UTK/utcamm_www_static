@@ -1,0 +1,68 @@
+{{ define "main" }}
+{{ with .Params.datasets }}
+<section class="site-width about-feature-grid data-published" aria-labelledby="published-datasets">
+  <div class="about-feature-copy">
+    <h2 id="published-datasets">{{ .heading }}</h2>
+    {{ $.Content }}
+    {{ with .link }}<div class="about-links"><a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a></div>{{ end }}
+  </div>
+  {{ with .image }}
+  <figure class="about-feature-media">
+    <img src="{{ .src }}" alt="{{ .alt }}">
+    {{ with $.Params.datasets.caption }}<figcaption>{{ $.RenderString . }}</figcaption>{{ end }}
+  </figure>
+  {{ end }}
+</section>
+{{ end }}
+
+{{ with .Params.sharing }}
+<section class="about-feature-band" id="data-sharing" aria-labelledby="sharing-heading">
+  <div class="site-width">
+    <div class="about-feature-grid data-sharing-intro">
+      <div class="about-section-head">
+        <h2 id="sharing-heading">{{ .heading }}</h2>
+        <p>{{ $.RenderString .introduction }}</p>
+      </div>
+      {{ with .image }}
+        <img class="data-sharing-image" src="{{ .src }}" alt="{{ .alt }}" width="748" height="305">
+      {{ end }}
+    </div>
+    <div class="about-grid data-tools">
+      {{ range .tools }}
+      <article class="about-card">
+        <h3>{{ .heading }}</h3>
+        <p>{{ $.RenderString .body }}</p>
+        {{ with .link }}<div class="about-links"><a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a></div>{{ end }}
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ with .Params.fair }}
+<section class="site-width about-section" id="fair-principles" aria-labelledby="fair-heading">
+  <div class="about-feature-grid data-fair">
+    <div class="about-feature-copy">
+      <h2 id="fair-heading">{{ .heading }}</h2>
+      <p>{{ $.RenderString .introduction }}</p>
+      {{ with .plan }}<div class="about-links" id="data-management"><a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a></div>{{ end }}
+    </div>
+    {{ with .image }}
+    <figure class="about-feature-media">
+      <img src="{{ .src }}" alt="{{ .alt }}" width="880" height="196">
+      {{ with $.Params.fair.credit }}<figcaption>{{ $.RenderString . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+  </div>
+  <div class="about-grid data-principles">
+    {{ range .principles }}
+    <div class="about-card">
+      <h3>{{ .heading }}</h3>
+      <p>{{ $.RenderString .body }}</p>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+{{ end }}

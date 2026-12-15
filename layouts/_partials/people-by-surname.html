@@ -1,0 +1,8 @@
+{{- $records := slice -}}
+{{- range . -}}
+  {{- $name := .membership.name | default .person.name -}}
+  {{- $surname := .person.family_name | default (replaceRE `^.*\s` "" $name) -}}
+  {{- $sortName := lower (printf "%s, %s" $surname $name) -}}
+  {{- $records = $records | append (merge . (dict "sortName" $sortName)) -}}
+{{- end -}}
+{{- return (sort $records "sortName") -}}

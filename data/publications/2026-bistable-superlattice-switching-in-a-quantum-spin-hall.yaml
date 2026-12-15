@@ -1,0 +1,21 @@
+title: Bistable superlattice switching in a quantum spin Hall insulator
+authors: J. Tang, T. S. Ding, S. Ding, J. Li, C. Yi, T. Tang, Z. Huang, X. Wu, Z. Huang, B. Singh, T.
+  Qian, V. Belosevich, M. Guo, A. Gao, N. Peshcherenko, Z. Sun, M. Shehabeldin, K. Watanabe, T. Taniguchi,
+  A. N. Pasupathy, C. Felser, K. S. Burch, N. Ni, Y. Wang, **Yang Zhang**, S.-Y. Xu, and Q. Ma
+journal: Nature
+year: 2026
+doi: 10.1038/s41586-026-10309-w
+irgs:
+- irg-1
+order: 50
+volume_pages: 652, 68
+summary: This paper reports bistable superlattice switching in monolayer TaIrTe<sub>4</sub>, a dual quantum
+  spin Hall insulator, where electrostatic tuning reversibly switches the system between two lattice configurations
+  with sharply different periodicities. By linking electronic and lattice instabilities through transport
+  measurements, Raman spectroscopy, and scanning tunnelling microscopy, the work contributes to IRG 1’s
+  focus on quantum materials and emergent electronic behavior.
+image: assets/publications/2026-bistable-superlattice-switching-in-a-quantum-spin-hall-thumb.png
+image_alt: Schematic of bistable superlattice on and off states and free-energy landscapes for electrostatic
+  write and erase switching in monolayer TaIrTe4.
+image_full: assets/publications/2026-bistable-superlattice-switching-in-a-quantum-spin-hall.png
+figure_caption: Schematic of superlattice switching in monolayer TaIrTe<sub>4</sub>.

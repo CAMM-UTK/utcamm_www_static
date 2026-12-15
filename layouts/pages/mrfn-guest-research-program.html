@@ -1,0 +1,37 @@
+{{ define "main" }}
+<div class="site-width guest-program">
+  {{ with .Content }}<div class="guest-intro">{{ . }}</div>{{ end }}
+
+  <section id="how-to-apply" class="about-section guest-application">
+    {{ with .Params.application }}
+      <div class="about-section-head">
+        <h2>{{ .heading }}</h2>
+        <ul class="guest-documents">
+          {{ range .documents }}
+            <li>
+              <strong>{{ .title }}</strong>
+              {{ with .description }}<p>{{ . }}</p>{{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      </div>
+    {{ end }}
+    {{ with .Params.submission }}
+      <div class="guest-submission">
+        <h3>{{ .heading }}</h3>
+        <p>{{ .instructions }}</p>
+        <a href="mailto:{{ .email }}">{{ .email }}</a>
+      </div>
+    {{ end }}
+  </section>
+
+  <div class="guest-notes">
+    {{ range .Params.notes }}
+      <section class="about-feature-copy">
+        <h2>{{ .heading }}</h2>
+        {{ $.RenderString (dict "display" "block") .body }}
+      </section>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

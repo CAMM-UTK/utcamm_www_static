@@ -1,0 +1,35 @@
+{{ $page := . }}
+{{ $hero := $page.Params.hero }}
+{{ if eq $hero.source "summit" }}
+  {{ $hero = merge $hero (dict "heading" (site.GetPage "/pages/3355-teams").Title) }}
+  {{ with partial "summit-editions.html" . }}
+    {{ $summit := (index . 0).Params }}
+    {{ $hero = merge $hero (dict "description" (or $summit.overview $summit.headline)) }}
+    {{ if $summit.feature_image }}
+      {{ $hero = merge $hero (dict "image" $summit.feature_image "image_alt" $summit.feature_alt "image_caption" $summit.feature_caption) }}
+    {{ else if $summit.poster }}
+      {{ $hero = merge $hero (dict "image" $summit.poster "image_alt" $summit.poster_alt) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+<section class="journal-program{{ with $hero.groups }} journal-research-feature{{ end }}{{ if not $hero.image }} journal-program--text{{ end }}">
+  <div class="journal-program-copy">
+    <h2>{{ with $hero.heading_url }}<a class="" href="{{ . }}">{{ $hero.heading }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ else }}{{ $hero.heading }}{{ end }}</h2>
+    {{ with $hero.description }}
+      {{ if eq $hero.source "summit" }}
+        {{ $page.RenderString . }}
+      {{ else }}
+        {{ $page.RenderString (dict "display" "block") . }}
+      {{ end }}
+    {{ end }}
+    {{ with $hero.groups }}
+      <nav aria-label="{{ $hero.groups_label }}"><ul>
+        {{ range . }}<li><a href="{{ .url }}"><span class="journal-irg-label">{{ .label }}</span><span class="journal-irg-topic">{{ .title }}&nbsp;<span class="hub-arrow" aria-hidden="true">→</span></span></a></li>{{ end }}
+      </ul></nav>
+    {{ end }}
+  </div>
+  {{- if eq $page.Layout "education-outreach" }}
+    {{- $hero = merge $hero (dict "responsive_sizes" "(max-width: 48rem) 90vw, min(47.15vw, 43rem)") }}
+  {{- end }}
+  {{ partial "hero-image.html" $hero }}
+</section>

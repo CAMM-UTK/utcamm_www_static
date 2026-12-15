@@ -1,0 +1,23 @@
+title: Probing interplay of topological properties and electron correlation in TaIrTe<sub>4</sub> via
+  nonlinear Hall effect
+authors: H. Jiang, T. Xi, J. Li, Y. He, H. Ma, Y. Mao, T. Taniguchi, K. Watanabe, D. A. Rhodes, **Yang
+  Zhang**, J. Xiao, and Y. Wang
+journal: Nature Communications
+year: 2025
+doi: 10.1038/s41467-025-61347-3
+irgs:
+- irg-1
+- irg-2
+order: 210
+volume_pages: 16, 6351
+summary: This paper uses nonlinear Hall measurements to probe the relationship between topology and electron
+  correlation in few-layer TaIrTe<sub>4</sub>. The authors report the emergence of a correlated state
+  below a critical temperature and bias current, with ultra-large nonlinear conductivity attributed to
+  charge-density-wave formation and Berry curvature redistribution. This supports CAMM’s broader materials
+  discovery goals by showing how electronic correlations can reshape nonlinear transport responses in
+  two-dimensional systems.
+image: assets/publications/2025-probing-interplay-of-topological-properties-and-electron-correlation-thumb.png
+image_alt: Gate-voltage and temperature-dependent nonlinear Hall measurements revealing a sharp phase
+  transition in few-layer TaIrTe4.
+image_full: assets/publications/2025-probing-interplay-of-topological-properties-and-electron-correlation.png
+figure_caption: Nonlinear Hall measurements revealing a correlated state in few-layer TaIrTe<sub>4</sub>.

@@ -1,0 +1,10 @@
+{{ with .image }}
+<figure>
+  {{ if $.responsive_sizes -}}
+    {{ partial "responsive-photo.html" (dict "image" (dict "src" . "alt" $.image_alt) "sizes" $.responsive_sizes "priority" true "position" $.image_position) }}
+  {{- else -}}
+    <img src="{{ strings.TrimPrefix "./" . }}" alt="{{ $.image_alt }}" fetchpriority="high"{{ with $.image_position }} style="object-position: {{ . | safeCSS }}"{{ end }}>
+  {{- end }}
+  {{ with $.image_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{ end }}

@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="camm-body camm-news-story">
+  <p class="news-dateline">{{ if .Params.highlight_url }}Featured by NSF MRSEC on {{ end }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>
+  {{ with .Params.opening }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+  {{ with .Params.image }}
+    {{ if .src }}
+      <figure class="news-story-image">
+        <a href="{{ .src }}" aria-label="View full-size graphic for {{ $.Title }}"><img{{ if .portrait }} class="news-headshot"{{ end }} src="{{ .src }}" alt="{{ .alt }}"></a>
+        {{ if or .caption .credit }}
+          <figcaption>{{ with .caption }}{{ $.RenderString . }}{{ end }}{{ with .credit }}<span>{{ $.RenderString . }}</span>{{ end }}</figcaption>
+        {{ end }}
+      </figure>
+    {{ end }}
+  {{ end }}
+  {{ with .Params.image_note }}<p><span class="body-image-alt">{{ . }}</span></p>{{ end }}
+  {{ .Content }}
+  {{ with .Params.highlight_url }}<p class="news-highlight-source"><a class="action-link" href="{{ . }}">Read the original NSF MRSEC highlight</a></p>{{ end }}
+</article>
+{{ end }}

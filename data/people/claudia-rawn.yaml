@@ -1,0 +1,13 @@
+name: Claudia Rawn
+portrait: assets/wp-content/uploads/2023/08/Claudia-Rawn.jpg
+email: crawn@utk.edu
+website: https://mse.utk.edu/people/claudia-j-rawn/
+groups:
+- directory: seed-review
+  order: 20
+  positions:
+  - UTK-MRSEC Education and Diversity Director
+  - Professor of Materials Science & Engineering
+- directory: alumni
+  currently: Retired
+  formerly: CAMM Deputy Director, Director of Education, Community, Outreach & Recruitment (ECOR), and IRG 2 Investigator

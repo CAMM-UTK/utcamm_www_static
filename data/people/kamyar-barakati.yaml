@@ -1,0 +1,9 @@
+name: Kamyar Barakati
+portrait: assets/portraits/kamyar-barakati.jpg
+portrait_class: camm-img-pos-25
+email: kbarakat@vols.utk.edu
+groups:
+- directory: scholars-2
+  order: 160
+  role: Graduate Student
+  primary_advisor: Kalinin

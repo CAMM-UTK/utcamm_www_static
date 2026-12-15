@@ -1,0 +1,13 @@
+{{- $url := urls.Parse .url -}}
+{{- $id := or ($url.Query.Get "v") (path.Base $url.Path) -}}
+<iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="{{ .title }}" width="560" height="315"
+  loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+  allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+{{ with .filePoster }}
+<template class="file-video-poster">
+  <a class="journal-video-poster" href="{{ $.url }}" aria-label="Watch {{ $.title }} on YouTube">
+    <img src="https://i.ytimg.com/vi/{{ $id }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+    <span>Play on YouTube</span>
+  </a>
+</template>
+{{ end }}

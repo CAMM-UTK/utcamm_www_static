@@ -1,0 +1,13 @@
+name: Tim Truster
+portrait: assets/wp-content/uploads/2023/12/Truster-Timothy.jpg
+email: ttruster@utk.edu
+website: https://cee.utk.edu/people/timothy-truster/
+groups:
+- directory: seed-review
+  order: 40
+  positions:
+  - IRG 2 Representative
+  - Associate Professor of Civil and Environmental Engineering
+- directory: alumni
+  currently: Research Professor, UTK
+  formerly: CAMM IRG 2 Investigator

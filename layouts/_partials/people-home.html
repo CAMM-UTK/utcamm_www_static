@@ -1,0 +1,18 @@
+{{- $routes := dict "leadership" "2794-leadership.html" "investigators" "2758-pi.html" "scholars" "1832-scholars.html" "boards" "2418-advisory-boards.html" -}}
+{{- $featured := slice -}}
+{{- range $id, $person := hugo.Data.people -}}
+  {{- with $person.homepage -}}
+    {{- $featured = $featured | append (dict "person" $person "id" $id "order" (.order | default 1000)) -}}
+  {{- end -}}
+{{- end -}}
+{{- range sort $featured "order" -}}
+  {{- $destination := index $routes .person.homepage.directory -}}
+  <li><a class="journal-person" href="{{ $destination }}#{{ .id }}">
+    {{ with .person.portrait }}
+      <img src="{{ . }}" alt="" loading="lazy">
+    {{ else }}
+      <span class="body-initials" aria-hidden="true">{{ range first 2 (split .person.name " ") }}{{ substr . 0 1 }}{{ end }}</span>
+    {{ end }}
+    <div><h3>{{ .person.name }}&nbsp;<span class="hub-arrow" aria-hidden="true">→</span></h3><p>{{ .person.homepage.description }}</p></div>
+  </a></li>
+{{- end -}}

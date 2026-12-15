@@ -1,0 +1,20 @@
+title: 'New ultrafast scintillators with core valence luminescence: Cs<sub>2</sub>MgCl<sub>4</sub> and
+  Cs<sub>3</sub>MgCl<sub>5</sub>'
+authors: D. J. Rutstrom, L. Stand, D. Windsor, **Haixuan Xu**, M. Kapusta, C. L. Melcher, and M. Zhuravleva
+journal: Journal of Materials Chemistry C
+year: 2024
+doi: 10.1039/d4tc00877d
+irgs:
+- irg-2
+order: 90
+volume_pages: 12, 6920–6931
+summary: This paper reports the growth and characterization of Cs<sub>2</sub>MgCl<sub>4</sub> and Cs<sub>3</sub>MgCl<sub>5</sub>
+  single crystals as new ultrafast scintillator materials. The authors observe core valence luminescence
+  in both compounds and measure fast scintillation behavior, including nanosecond-scale decay in Cs<sub>2</sub>MgCl<sub>4</sub>.
+  This supports IRG 2’s interest in advanced functional materials by connecting crystal growth, structure,
+  and radiation-response properties relevant to high-speed detection technologies.
+image: assets/publications/2024-new-ultrafast-scintillators-with-core-valence-luminescence-cs2mgcl4-thumb.jpg
+image_alt: Photographs of as-grown and polished single-crystal Cs2MgCl4 and Cs3MgCl5 scintillator boules
+  and slabs on millimeter grid paper.
+image_full: assets/publications/2024-new-ultrafast-scintillators-with-core-valence-luminescence-cs2mgcl4.jpg
+figure_caption: Single-crystal cesium magnesium chloride scintillators with ultrafast core valence luminescence.

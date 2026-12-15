@@ -1,0 +1,9 @@
+name: Myeesha Mostafa
+portrait: assets/wp-content/uploads/2025/08/Myeesha-Mostafa.webp
+portrait_class: camm-img-pos-15
+email: mmostaf2@vols.utk.edu
+groups:
+- directory: scholars-1
+  order: 120
+  role: Graduate
+  primary_advisor: Wonhee Ko

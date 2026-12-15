@@ -1,0 +1,53 @@
+{{- $identity := hugo.Data.site -}}
+{{- $pageTitle := .Title -}}
+{{- with .Params.archive_series }}{{ $pageTitle = printf "%s — %s" . $pageTitle }}{{ end -}}
+{{- $script := .Params.script -}}
+{{- $introVideo := and .IsHome .Params.intro_video.url -}}
+{{- if $introVideo }}{{ $script = "video-playback.js" }}{{ end -}}
+{{- $videos := eq $script "video-playback.js" -}}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="{{ if $videos }}strict-origin-when-cross-origin{{ else }}no-referrer{{ end }}">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' file: data:{{ if $introVideo }} https://i.ytimg.com{{ end }}; style-src 'self' file: 'unsafe-inline'; font-src 'self' file:; media-src 'self' file:; frame-src {{ if $videos }}https://www.youtube-nocookie.com{{ else }}'none'{{ end }}; script-src {{ if $script }}'self' file:{{ else }}'none'{{ end }}; connect-src 'none'">
+  <title>{{ $pageTitle }} | {{ if .IsHome }}{{ $identity.full_name }}{{ else }}{{ $identity.short_name }}{{ end }}</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  {{ range slice "shell.css" "content.css" "hubs.css" "journal.css" }}<link rel="stylesheet" href="{{ . }}?v={{ substr (sha256 (readFile (path.Join "static" .))) 0 12 }}">
+  {{ end }}{{ if eq $script "publications.js" }}<link rel="stylesheet" href="publications.css">{{ end }}
+  {{ with $script }}<script src="{{ . }}" defer></script>{{ end }}
+</head>
+<body class="layout-journal">
+  <a class="site-skip" href="#main">Skip to content</a>
+  {{ partial "navigation.html" . }}
+  <main id="main" class="site-main" tabindex="-1">
+    {{ if not .IsHome }}<div class="page-intro">
+      <div class="site-width page-intro-inner"><div class="site-title-copy">
+        {{ with .Params.breadcrumbs }}<nav class="site-crumbs" aria-label="Breadcrumb"><ol>
+          {{ range . }}<li><a href="{{ .url }}">{{ .label }}</a></li>{{ end }}
+        </ol></nav>{{ end }}
+        <h1>{{ $pageTitle }}</h1>
+      </div></div>
+    </div>{{ end }}
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer class="site-footer"><div class="site-width site-foot-row">
+    <div>
+      <strong>{{ $identity.short_name }}</strong>
+      <address>{{ $identity.address }}</address>
+      <div class="site-foot-links">
+        {{ range $identity.footer_links }}
+        <a href="{{ .url }}"{{ if eq (path.Base $.RelPermalink) .url }} aria-current="page"{{ end }}>{{ .label }}</a>
+        {{ end }}
+      </div>
+    </div>
+    <div class="site-funding">
+      <p>{{ $identity.funding }}</p>
+      <a class="action-link"{{ if .IsHome }} id="nsf-acknowledgment"{{ end }} href="{{ $identity.funding_link.url }}">{{ $identity.funding_link.label }}</a>
+    </div>
+  </div></footer>
+</body>
+</html>

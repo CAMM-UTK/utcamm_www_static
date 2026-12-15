@@ -1,0 +1,14 @@
+name: Stephen Puplampu
+portrait: assets/wp-content/uploads/2025/08/Stephen-Puplampu.jpeg
+portrait_class: camm-img-pos-25
+email: spuplampu@utk.edu
+homepage:
+  order: 20
+  directory: scholars
+  description: Postdoctoral researcher in alloys and ceramics
+groups:
+- directory: scholars-2
+  order: 10
+  role: Postdoc
+  primary_advisor: Penumadu
+  secondary_advisor: Truster

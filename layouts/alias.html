@@ -1,0 +1,20 @@
+{{- $destination := path.Base .Page.RelPermalink -}}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ .Page.Title }} | CAMM</title>
+  <link rel="canonical" href="{{ $destination }}">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ $destination }}">
+  <script>
+    if (location.search || location.hash) {
+      const destination = document.querySelector('link[rel="canonical"]').href;
+      location.replace(destination + location.search + location.hash);
+    }
+  </script>
+</head>
+<body>
+  <p><a href="{{ $destination }}">Continue to {{ .Page.Title }}</a></p>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{{ define "main" }}
+{{ $labels := .Params.labels }}
+<div class="site-width journal-section-feature">{{ partial "landing-hero.html" . }}</div>
+<div class="camm-body"><div class="wp-block-group camm-facilities-page">
+  {{ .Content }}
+  <section id="facilities-top" class="camm-facilities-tools" aria-label="{{ $labels.search_region }}">
+    <div class="camm-facility-search-box">
+      <label for="camm-facility-search">{{ $labels.search }}</label>
+      <input disabled id="camm-facility-search" type="search" placeholder="{{ $labels.search_placeholder }}">
+      <p id="camm-facility-search-count" class="camm-facility-search-count" aria-live="polite"></p>
+    </div>
+    <nav class="journal-page-links camm-facilities-jump-links" aria-label="{{ $labels.category_navigation }}">
+      <span class="journal-page-links-label">{{ $labels.category_navigation }}</span>
+      <div class="journal-page-links-list">
+        {{ range .Params.categories }}<a href="#{{ .anchor }}">{{ .menu_title | default .title }}</a>{{ end }}
+      </div>
+    </nav>
+  </section>
+
+  {{ range .Params.categories }}
+    <section class="camm-facility-section" id="{{ .anchor }}">
+      <div class="camm-facility-section-header">
+        <p class="camm-section-label body-label">{{ .label | default $labels.category }}</p>
+        <h2>{{ .title }}</h2>
+        {{ $.RenderString (dict "display" "block") .description }}
+      </div>
+      {{ if eq .style "summary" }}
+        <div class="camm-strategic-grid body-grid">
+          {{ range $i, $item := .items }}
+            <article class="camm-strategic-card{{ if modBool (add $i 1) 2 }} camm-strategic-card-gray{{ end }} camm-facility-search-item"{{ with .anchor }} id="{{ . }}"{{ end }}>
+              <p class="camm-facility-tag body-label">{{ .tag }}</p>
+              <h3>{{ .title }}</h3>
+              {{ $.RenderString (dict "display" "block") .description }}
+            </article>
+          {{ end }}
+        </div>
+      {{ else }}
+        <div class="camm-facility-grid body-grid">
+          {{ range .items }}
+            <article class="camm-facility-card camm-facility-search-item"{{ with .anchor }} id="{{ . }}"{{ end }}>
+              {{ if .image }}<img src="{{ .image }}" alt="{{ .image_alt }}" loading="lazy">{{ end }}
+              <div class="camm-facility-info">
+                <p class="camm-facility-tag body-label">{{ .tag }}</p>
+                <h3>{{ if .title_url }}<a class="action-link" href="{{ .title_url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+                {{ $.RenderString (dict "display" "block") .description }}
+                {{ with .investigators }}
+                  <div class="camm-pi-block">
+                    <h4>{{ $labels.investigators }}</h4>
+                    {{ $.RenderString (dict "display" "block") . }}
+                  </div>
+                {{ end }}
+              </div>
+            </article>
+          {{ end }}
+        </div>
+      {{ end }}
+      <p class="camm-back-to-top"><a href="#facilities-top">{{ $labels.back }}</a></p>
+    </section>
+  {{ end }}
+</div></div>
+{{ with .Params.related }}
+<nav class="site-width related-pages" aria-label="{{ .heading }}">
+  <h2>{{ .heading }}</h2>
+  <ul class="action-links">{{ range .links }}<li><a href="{{ .url }}">{{ .label }}</a></li>{{ end }}</ul>
+</nav>
+{{ end }}
+{{ end }}

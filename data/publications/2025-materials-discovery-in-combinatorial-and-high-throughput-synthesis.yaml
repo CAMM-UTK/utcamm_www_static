@@ -1,0 +1,20 @@
+title: 'Materials discovery in combinatorial and high-throughput synthesis and processing: A new frontier
+  for SPM'
+authors: B. N. Slautin, Y. Liu, K. Barakati, Y. Liu, R. Emery, S. Hong, A. Dubey, V. V. Shvartsman, D.
+  C. Lupascu, S. L. Sanchez, **Mahshid Ahmadi**, Y. Kim, E. Strelcov, K. A. Brown, **Philip D. Rack**,
+  and **Sergei V. Kalinin**
+journal: Applied Physics Reviews
+year: 2025
+doi: 10.1063/5.0259851
+irgs:
+- irg-2
+order: 150
+volume_pages: 12, 031321
+summary: This review connects scanning probe microscopy (SPM), combinatorial synthesis, and high-throughput
+  materials processing as tools for accelerated materials discovery. The work supports IRG 2’s focus on
+  autonomous and artificial intelligence-enabled characterization workflows for complex materials.
+image: assets/publications/2025-materials-discovery-in-combinatorial-and-high-throughput-synthesis-thumb.jpg
+image_alt: Four-target combinatorial sputtering photograph alongside crystal-phase wafer map, polarization
+  curves, and ternary hardness and elastic modulus maps.
+image_full: assets/publications/2025-materials-discovery-in-combinatorial-and-high-throughput-synthesis.jpg
+figure_caption: Combinatorial sputtering synthesis and high-throughput composition–property mapping.

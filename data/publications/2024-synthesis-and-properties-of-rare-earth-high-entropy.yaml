@@ -1,0 +1,21 @@
+title: Synthesis and properties of rare-earth high-entropy perovskite
+authors: R. Tanveer, D. Windsor, S. Drewry, **Katharine Page**, **Haixuan Xu**, V. Keppens, and W. J.
+  Weber
+journal: Applied Physics Letters
+year: 2024
+doi: 10.1063/5.0206254
+irgs:
+- irg-2
+order: 80
+volume_pages: 124, 061903
+summary: This work reports the synthesis, processing, and electronic and magnetic properties of rare-earth
+  high-entropy perovskites. Although the specific properties are not directly tied to extreme-environment
+  applications, the publication advances ceramic processing, characterization, and modeling needed for
+  IRG 2 research on compositionally complex oxides.
+image: assets/publications/2024-synthesis-and-properties-of-rare-earth-high-entropy-thumb.jpg
+image_alt: Surface energy-dispersive X-ray spectroscopy elemental maps of La, Pr, Nd, Sm, Eu, O, Gd, Sc,
+  Cr, Fe, and Ni demonstrating homogeneous cation distribution in the 11-cation rare-earth high-entropy
+  perovskite.
+image_full: assets/publications/2024-synthesis-and-properties-of-rare-earth-high-entropy.jpg
+figure_caption: Elemental EDS maps showing homogeneous cation distribution in an 11-cation rare-earth
+  high-entropy perovskite.

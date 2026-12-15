@@ -1,0 +1,3 @@
+{{ define "main" }}
+  {{ if eq .Section "news" }}<div class="camm-body">{{ .Content }}</div>{{ else }}{{ .Content }}{{ end }}
+{{ end }}

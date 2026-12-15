@@ -1,0 +1,9 @@
+name: Siwei Chen
+portrait: assets/portraits/siwei-chen.jpg
+portrait_class: camm-img-pos-25
+email: schen83@utk.edu
+groups:
+- directory: scholars-2
+  order: 30
+  role: Postdoc
+  primary_advisor: Zinkle

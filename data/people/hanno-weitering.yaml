@@ -1,0 +1,14 @@
+name: Hanno Weitering
+portrait: assets/wp-content/uploads/2024/01/Weitering-Hanno.jpg
+email: hanno@utk.edu
+website: https://physics.utk.edu/people/instructional-faculty/weitering-hanno/
+groups:
+- directory: leadership-facilities
+  order: 10
+  positions:
+  - UTK-MRSEC Facilities Director
+  - Chancellor's Professor of Experimental Condensed Matter Physics
+- directory: investigators-1
+  order: 120
+  positions:
+  - UTK-MRSEC IRG 1 Investigator

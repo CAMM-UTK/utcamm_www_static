@@ -1,0 +1,18 @@
+title: 'Accurate helium–benzene potential: From CCSD(T) to Gaussian process regression'
+authors: S. Akram, S. Paul, C. Kovacs, **Vasileios Maroulas**, **Adrian Del Maestro**, and **Konstantinos D.
+  Vogiatzis**
+journal: Journal of Chemical Physics
+year: 2026
+doi: 10.1063/5.0322444
+irgs:
+- irg-1
+order: 10
+volume_pages: 164, 114108
+summary: This paper develops a highly accurate model of the helium–benzene interaction, a prototype for understanding
+  helium behavior near graphene-like materials. By using Gaussian process regression to improve simulations
+  of low-dimensional quantum phenomena, the work contributes to IRG 1’s focus on data-driven approaches for
+  quantum materials.
+image: assets/wp-content/uploads/0a37c7c2-b3ff-481f-b1e2-17d8d6c58806-300x187.png
+image_alt: Comparison of calculated helium–benzene interaction energies with molecular density diagrams.
+image_full: assets/wp-content/uploads/0a37c7c2-b3ff-481f-b1e2-17d8d6c58806.png
+figure_caption: Comparison of helium density patterns around benzene.

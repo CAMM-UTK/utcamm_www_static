@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="camm-body">
+<div class="wp-block-group camm-speaker-interest-page">
+<section class="camm-speaker-intro">
+<h2>{{ with $.Params.sections.interested_in_giving_a_camm_related_talk.heading }}{{ $.RenderString . }}{{ end }}</h2>
+{{ $.Content }}
+</section>
+<section class="camm-speaker-section">
+<div class="camm-speaker-section-header">
+{{ with $.Params.sections.helpful_information_to_include.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</div>
+<div class="camm-speaker-info-list body-grid">
+<article class="camm-speaker-info-card">
+{{ with $.Params.sections.tell_us_what_your_talk_would_cover.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</article>
+<article class="camm-speaker-info-card">
+{{ with $.Params.sections.share_your_affiliation_and_availability.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</article>
+<article class="camm-speaker-info-card">
+{{ with $.Params.sections.submitting_interest_does_not_confirm_a_talk.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</article>
+</div>
+</section>
+</div>
+</div>
+{{ end }}

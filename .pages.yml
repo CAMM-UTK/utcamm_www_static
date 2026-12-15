@@ -1,0 +1,2176 @@
+# Pages CMS configuration for the standalone CAMM Hugo repository.
+media:
+- name: uploads
+  label: Photos and documents
+  input: static/assets
+  output: assets
+- name: features
+  label: Feature images and film
+  input: static
+  output: .
+  categories:
+  - image
+  - video
+components:
+  editor_link:
+    type: object
+    fields:
+    - {name: label, label: Link text, type: string}
+    - {name: url, label: Destination, type: string}
+  editor_image:
+    type: object
+    fields:
+    - {name: src, label: Image, type: image}
+    - {name: alt, label: Image description for screen readers, type: string}
+  education_metric:
+    type: object
+    fields:
+    - {name: value, label: Number, type: string, required: true, description: 'Use ≈ for an approximate figure.'}
+    - {name: label, label: What the number measures and when, type: text, required: true}
+  landing_hero:
+    label: Opening feature
+    type: object
+    fields:
+    - {name: heading, label: Headline, type: string}
+    - {name: heading_url, label: Headline link, type: string, description: 'Optional link destination, including a section bookmark if appropriate.'}
+    - {name: description, label: Opening text, type: rich-text}
+    - {name: image, label: Photograph or illustration, type: image}
+    - {name: image_alt, label: Image description for screen readers, type: text}
+    - {name: image_caption, label: Caption, type: text}
+    - {name: image_position, label: Crop position, type: string, description: 'Optional horizontal and vertical focus, such as 60% 35%.'}
+  research_hero:
+    label: Opening feature
+    type: object
+    fields:
+    - {name: heading, label: Headline, type: string}
+    - {name: description, label: Opening text, type: rich-text}
+    - name: image
+      label: Photograph or illustration
+      type: image
+      options:
+        media: features
+    - {name: image_alt, label: Image description for screen readers, type: text}
+    - {name: image_caption, label: Caption, type: text}
+    - {name: image_position, label: Crop position, type: string, description: 'Optional horizontal and vertical focus, such as 60% 35%.'}
+    - {name: groups_label, label: Accessibility label for the research links, type: string}
+    - name: groups
+      label: Research group links
+      type: object
+      fields:
+      - {name: label, label: Group label, type: string}
+      - {name: title, label: Link text, type: string}
+      - {name: url, label: Link destination, type: string}
+      list: true
+  summit_gallery:
+    label: Photo gallery
+    type: object
+    fields:
+    - {name: label, label: Section label, type: string}
+    - {name: heading, label: Heading, type: string}
+    - name: photos
+      label: Photos
+      type: object
+      fields:
+      - {name: image, label: Photo, type: image}
+      - {name: alt, label: Photo description, type: string}
+      list: true
+  summit_feature:
+    label: Opening feature
+    type: object
+    fields:
+    - {name: heading_url, label: Headline link, type: string, description: 'Optional link destination, including a section bookmark if appropriate.'}
+    - {name: image_position, label: Crop position, type: string, description: 'Optional horizontal and vertical focus, such as 60% 35%.'}
+    - name: source
+      label: Shared hero source
+      type: string
+      description: The value summit selects the latest published TEAMS edition.
+      hidden: true
+    description: The latest published TEAMS edition supplies the overview and feature image.
+content:
+- name: homepage
+  label: Homepage
+  type: file
+  path: content/_index.md
+  format: yaml-frontmatter
+  fields:
+  - {name: title, label: Browser title, type: string, description: Appears before the center name on the browser tab.}
+  - name: hero
+    label: Opening feature
+    type: object
+    fields:
+    - {name: heading, label: Headline, type: text, description: Use a new line where the headline should break.}
+    - name: button
+      label: Main link
+      type: object
+      fields:
+      - {name: label, label: Link text, type: string}
+      - {name: url, label: Link destination, type: string}
+    - {name: education_link, label: Education and outreach link, component: editor_link}
+    - name: secondary_link
+      label: Secondary link
+      type: object
+      fields:
+      - {name: label, label: Link text, type: string}
+      - {name: url, label: Link destination, type: string}
+    - {name: image, label: Photograph or illustration, type: image}
+    - {name: image_alt, label: Image description for screen readers, type: text}
+    - {name: image_caption, label: Caption, type: text}
+    - {name: image_position, label: Crop position, type: string, description: 'Optional horizontal and vertical focus, such as 60% 35%.'}
+  - {name: body, label: Opening paragraph, type: rich-text}
+  - name: campus
+    label: IAMM feature
+    type: object
+    fields:
+    - {name: heading, label: Heading, type: string}
+    - {name: description, label: Description, type: rich-text}
+    - name: link
+      label: Facilities link
+      type: object
+      fields:
+      - {name: label, label: Link text, type: string}
+      - {name: url, label: Link destination, type: string}
+    - name: video
+      label: Video file
+      type: file
+      options:
+        media: features
+    - name: video_poster
+      label: Video poster
+      type: image
+      options:
+        media: features
+    - {name: video_label, label: Video accessibility label, type: string}
+    - {name: video_fallback, label: Link text for browsers without a video player, type: string}
+    - {name: video_caption, label: Video caption, type: text}
+  - name: intro_video
+    label: CAMM introduction video
+    type: object
+    fields:
+    - {name: heading, label: Section heading, type: string, required: true}
+    - {name: description, label: Introduction, type: rich-text}
+    - {name: title, label: Video title for screen readers, type: string, required: true}
+    - {name: url, label: YouTube video link, type: string, required: true}
+  - name: people
+    label: People at CAMM
+    type: object
+    fields:
+    - {name: heading, label: Heading, type: string}
+    - name: link
+      label: People directory link
+      type: object
+      fields:
+      - {name: label, label: Link text, type: string}
+      - {name: url, label: Link destination, type: string}
+  - name: news
+    label: News
+    type: object
+    fields:
+    - {name: heading, label: Heading, type: string}
+    - name: link
+      label: News and events link
+      type: object
+      fields:
+      - {name: label, label: Link text, type: string}
+      - {name: url, label: Link destination, type: string}
+- name: people
+  label: People
+  type: collection
+  path: data/people
+  format: yaml
+  filename: '{primary}.yaml'
+  view:
+    primary: name
+    fields:
+    - name
+    - email
+  fields:
+  - {name: name, label: Display name, type: string, required: true}
+  - {name: family_name, label: Family name for sorting, type: string, description: Enter the full family name for a compound surname such as Del Maestro or a name with a suffix.}
+  - {name: portrait, label: Portrait, type: image}
+  - {name: email, label: Email, type: string}
+  - {name: website, label: Website, type: string}
+  - name: groups
+    label: Directory memberships
+    description: Add one entry for each directory where this person should appear.
+    type: object
+    list: true
+    fields:
+    - name: directory
+      label: Directory
+      type: select
+      required: true
+      options:
+        values:
+        - value: leadership
+          label: Leadership · Center director
+        - value: leadership-ecor
+          label: Leadership · ECOR
+        - value: leadership-irg-1
+          label: Leadership · IRG 1
+        - value: leadership-irg-2
+          label: Leadership · IRG 2
+        - value: leadership-facilities
+          label: Leadership · Facilities
+        - value: leadership-staff
+          label: Leadership · Staff
+        - value: investigators-1
+          label: IRG 1 investigators
+        - value: investigators-2
+          label: IRG 2 investigators
+        - value: scholars-1
+          label: IRG 1 scholars
+        - value: scholars-2
+          label: IRG 2 scholars
+        - value: scientific-board
+          label: Scientific advisory board
+        - value: outreach-board
+          label: ECOR advisory board
+        - value: alumni
+          label: Alumni
+        - value: seed-review
+          label: Seed grant review board (historical)
+    - {name: order, label: Display order, type: number, description: 'Sets the order for leadership and seed grant review roles. Investigator, scholar, advisory board, and alumni directories are alphabetical by family name.'}
+    - {name: positions, label: Titles and affiliations, type: string, list: true}
+    - {name: role, label: Scholar or board role, type: string}
+    - {name: primary_advisor, label: Primary advisor, type: string}
+    - {name: secondary_advisor, label: Secondary advisor, type: string}
+    - {name: currently, label: Currently (alumni), type: string, description: Current role or affiliation for alumni.}
+    - {name: formerly, label: Formerly (alumni), type: string, description: Former CAMM roles for alumni.}
+    - {name: bio, label: Biography (alumni), type: rich-text, description: Optional biography paragraph for alumni.}
+    - {name: name, label: Directory-specific display name, type: string}
+    - {name: portrait, label: Directory-specific portrait, type: image}
+    - {name: email, label: Directory-specific email, type: string}
+    - {name: website, label: Directory-specific website, type: string}
+    - {name: email_name, label: Name shown on the email link, type: string}
+  - name: directory_feature
+    label: People landing page portrait
+    description: Select one person per directory to illustrate its link on the People page.
+    type: select
+    options:
+      values:
+      - leadership
+      - investigators
+      - scholars
+      - boards
+  - name: homepage
+    label: Homepage feature
+    type: object
+    fields:
+    - name: directory
+      label: Link to directory
+      type: select
+      options:
+        values:
+        - leadership
+        - investigators
+        - scholars
+        - boards
+    - {name: description, label: Short description, type: string}
+    - {name: order, label: Feature order, type: number}
+  - name: portrait_class
+    label: Scholar portrait framing
+    type: select
+    options:
+      values:
+      - value: camm-img-pos-15
+        label: Crop toward the top
+      - value: camm-img-pos-25
+        label: Crop slightly above center
+      - value: camm-img-contain
+        label: Show the full portrait
+- name: publications
+  label: Publications
+  type: collection
+  path: data/publications
+  format: yaml
+  filename: '{fields.year}-{primary}.yaml'
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - journal
+    - year
+    sort:
+    - year
+    - title
+    default:
+      sort: year
+      order: desc
+  fields:
+  - {name: title, label: Paper title, type: string, required: true}
+  - name: authors
+    label: Authors in citation order
+    type: text
+    required: true
+    description: Use the author line as published. Mark CAMM investigators with paired asterisks, e.g. `**Jane Smith**`.
+  - {name: journal, label: Journal, type: string, required: true}
+  - {name: year, label: Publication year, type: number, required: true}
+  - {name: doi, label: DOI, type: string, description: 'Enter the identifier, e.g. 10.1063/5.0322444.'}
+  - name: irgs
+    label: Research groups
+    type: select
+    required: true
+    options:
+      multiple: true
+      min: 1
+      values:
+      - value: irg-1
+        label: IRG 1 · AI and quantum materials
+      - value: irg-2
+        label: IRG 2 · Alloys and ceramics for extremes
+  - name: order
+    label: Order within the year
+    type: number
+    default: 0
+    description: Lower numbers appear first.
+  - {name: volume_pages, label: Volume and pages or article number, type: string}
+  - name: citation_details
+    label: Alternative journal citation details
+    type: string
+    description: Optional for nonstandard citations. Include the publication year, e.g. 4, Jan. 2025.
+  - {name: summary, label: How this connects to CAMM, type: text}
+  - {name: image, label: Figure, type: image}
+  - {name: image_alt, label: Figure alt text, type: string}
+  - {name: image_full, label: Full-size figure, type: image}
+  - {name: figure_caption, label: Figure caption or description, type: text}
+- name: news
+  label: News stories
+  type: collection
+  path: content/news
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  fields:
+  - {name: title, label: Title, type: string, required: true}
+  - name: date
+    label: Date
+    type: date
+    required: true
+    options:
+      format: yyyy-MM-dd
+  - {name: summary, label: Summary, type: text, required: true}
+  - {name: short_title, label: Short title, type: string, description: Optional shorter headline for the homepage and News & Events.}
+  - {name: highlight_url, label: Original NSF MRSEC highlight, type: string, description: 'For an adapted highlight, enter its URL and use its posting date in the Date field.'}
+  - name: image
+    label: Story graphic
+    type: object
+    fields:
+    - {name: src, label: Image, type: image}
+    - {name: portrait, label: Use headshot framing, type: boolean}
+    - {name: alt, label: Image description for screen readers, type: string}
+    - {name: caption, label: Caption, type: text}
+    - {name: credit, label: Credit, type: string}
+  - name: topics
+    label: Topics
+    type: select
+    options:
+      multiple: true
+      values:
+      - value: awards-recognition
+        label: Awards & Recognition
+      - value: research
+        label: Research
+      - value: outreach
+        label: Outreach
+      - value: updates
+        label: Updates
+      - value: partnerships
+        label: Partnerships
+      - value: events
+        label: Events
+      - value: student-success
+        label: Student Success
+      - value: uncategorized
+        label: Uncategorized
+  - name: draft
+    label: Draft
+    type: boolean
+    default: true
+    description: Draft stories are omitted from the published site.
+  - {name: url, label: Url, type: string, hidden: true}
+  - {name: opening, label: Opening paragraph, description: Optional introduction shown above the story body., type: rich-text}
+  - name: image_note
+    label: Missing image caption
+    description: Optional caption for an unavailable photograph, shown between the opening paragraph and the story.
+    type: string
+  - {name: body, label: Body, type: rich-text, required: true, options: {preserve: [hugo-shortcodes]}}
+- name: website-pages
+  type: group
+  label: Website pages
+  items:
+  - name: pages-research
+    label: Research
+    type: group
+    items:
+    - name: page-80-research
+      label: Research
+      type: file
+      path: content/pages/80-research.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: hero, component: research_hero}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: page_details
+          type: object
+          label: Page details
+          fields:
+          - {name: image, label: Image, component: editor_image}
+          - {name: image_2, label: Image 2, component: editor_image}
+          - {name: image_3, label: Image 3, component: editor_image}
+        - name: ai_for_quantum_magnetic_materials_and_engineered
+          type: object
+          label: AI for quantum magnetic materials and engineered quantum systems
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: link, label: Learn About IRG1, component: editor_link}
+        - name: high_performance_structural_materials_for_future_technologies
+          type: object
+          label: High-performance structural materials for future technologies
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: body, label: High-performance structural materials for future technologies, type: rich-text}
+          - {name: link, label: Learn About IRG2, component: editor_link}
+        - name: ai_for_quantum_magnetic_materials_and_engineered_2
+          type: object
+          label: AI for quantum magnetic materials and engineered quantum systems
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: body, label: 'The IRGs work together through integrated experiment, theory, and AI.', type: rich-text}
+        - name: camm_research_images
+          type: object
+          label: CAMM research images
+          fields:
+          - {name: image, label: Image, component: editor_image}
+          - {name: image_2, label: Image 2, component: editor_image}
+          - {name: image_3, label: Image 3, component: editor_image}
+        - name: training_future_researchers_in_next_generation_materials
+          type: object
+          label: Training future researchers in next-generation materials discovery
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: heading, label: Heading, type: string}
+          - {name: body, label: Text, type: rich-text}
+        - name: resources_for_acknowledgments_onboarding_data_sharing_and
+          type: object
+          label: Resources for acknowledgments, onboarding, data sharing, and code.
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: heading, label: Heading, type: string}
+        - name: acknowledge_mrsec_support
+          type: object
+          label: Acknowledge MRSEC support
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: body, label: Acknowledge MRSEC support, type: rich-text}
+          - {name: link, label: View NSF Acknowledgment, component: editor_link}
+        - name: how_to_videos_for_newcomers
+          type: object
+          label: How-to videos for newcomers
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: body, label: How-to videos for newcomers, type: rich-text}
+          - {name: link, label: View onboarding videos, component: editor_link}
+        - name: fair_data_code_sharing
+          type: object
+          label: Research data and code
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: body, label: Research data and code, type: rich-text}
+    - name: page-data
+      label: Data
+      type: file
+      path: content/pages/data.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: aliases, type: string, list: true, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: body, label: Introduction to published datasets, type: rich-text}
+      - name: datasets
+        label: Published datasets
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: link, label: Zenodo collection, component: editor_link}
+        - {name: image, label: Featured figure, component: editor_image}
+        - {name: caption, label: Figure caption and dataset link, type: rich-text}
+      - name: sharing
+        label: Data Sharing
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: introduction, label: Introduction, type: text}
+        - {name: image, label: Data sharing graphic, component: editor_image}
+        - name: tools
+          label: Catalog and tools
+          type: object
+          list: true
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: body, label: Description and access instructions, type: text}
+          - {name: link, label: Destination, component: editor_link}
+      - name: fair
+        label: FAIR principles and plan
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: introduction, label: Introduction, type: text}
+        - {name: image, label: FAIR illustration, component: editor_image}
+        - {name: credit, label: Illustration credit and license, type: rich-text}
+        - name: principles
+          label: FAIR principles
+          type: object
+          list: true
+          fields:
+          - {name: heading, label: Principle, type: string}
+          - {name: body, label: CAMM practice, type: text}
+        - {name: plan, label: Data management plan, component: editor_link}
+    - name: page-data-management-plan
+      label: Data Management Plan
+      type: file
+      path: content/pages/data-management-plan.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: breadcrumbs, label: Breadcrumb links, component: editor_link, list: true}
+      - {name: body, label: Plan text and section headings, type: rich-text}
+    - name: page-software
+      label: Software
+      type: file
+      path: content/pages/software.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: body, label: Introduction to CAMM on GitHub, type: rich-text}
+      - name: organization
+        label: CAMM on GitHub
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string, required: true}
+        - {name: link, label: Organization link, component: editor_link}
+        - {name: image, label: Featured figure, component: editor_image}
+        - {name: caption, label: Figure caption and credit, type: rich-text}
+      - name: projects
+        label: Open-source projects
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string, required: true}
+        - {name: introduction, label: Introduction, type: text}
+        - name: items
+          label: Project cards
+          type: object
+          list: true
+          fields:
+          - {name: name, label: Project name, type: string, required: true}
+          - {name: description, label: Description, type: rich-text, required: true}
+          - {name: repository, label: GitHub repository URL, type: string, required: true}
+    - name: nsf-acknowledgment
+      label: NSF Acknowledgment
+      type: file
+      path: content/pages/1214-nsf-acknowledgment.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, label: Url, type: string, hidden: true}
+      - {name: menu_group, label: Menu group, type: string, hidden: true}
+      - {name: layout, label: Layout, type: string, hidden: true}
+      - {name: branch, label: Branch, type: string, hidden: true}
+      - {name: body, label: Acknowledgment guidance, type: rich-text, options: {preserve: [hugo-shortcodes]}}
+    - name: seed-projects-page
+      label: Seed Projects page
+      type: file
+      path: content/pages/seed-projects.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: breadcrumbs, label: Breadcrumb links, component: editor_link, list: true}
+      - {name: body, label: Page introduction, type: rich-text}
+    - name: seed-project-cards
+      label: Seed project cards
+      type: collection
+      path: content/seed-projects
+      format: yaml-frontmatter
+      filename: '{primary}.md'
+      subfolders: false
+      exclude: [_index.md]
+      view:
+        primary: title
+        fields: [short_title, investigators, weight]
+        sort: [weight, title]
+        default: {sort: weight, order: asc}
+      fields:
+      - {name: title, label: Full award title, type: string, required: true}
+      - {name: short_title, label: Short card heading, type: string}
+      - {name: investigators, label: Investigators, type: string, list: true, required: true}
+      - name: irg
+        label: Research group
+        type: select
+        options: {values: [IRG 1, IRG 2]}
+      - {name: summary, label: Card summary, type: text, required: true}
+      - {name: body, label: Project details, type: rich-text}
+      - {name: keywords, label: Research topics or methods, type: string, list: true}
+      - name: image
+        label: Project image
+        type: object
+        fields:
+        - {name: src, label: Image, type: image}
+        - {name: alt, label: Image description for screen readers, type: string}
+        - {name: caption, label: Caption and credit, type: text}
+      - {name: weight, label: Display order, type: number, description: Lower numbers appear first.}
+      - {name: draft, label: Keep as draft, type: boolean, default: true}
+    - name: publications-page
+      label: Publications page
+      type: file
+      path: content/pages/4850-publications.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, label: Url, type: string, hidden: true}
+      - {name: menu_group, label: Menu group, type: string, hidden: true}
+      - {name: layout, label: Layout, type: string, hidden: true}
+      - {name: script, label: Script, type: string, hidden: true}
+      - {name: body, label: Introductory text, type: rich-text}
+      - name: groups
+        label: Research groups
+        type: object
+        fields:
+        - name: id
+          label: Group number
+          type: number
+          description: Matches the group number on the publication records.
+          required: true
+        - {name: heading, label: Heading, type: string, required: true}
+        - {name: url, label: Link to this research group, type: string, required: true}
+        list: true
+      - name: filters
+        label: Search and filter labels
+        type: object
+        fields:
+        - {name: search, label: Search label, type: string}
+        - {name: search_hint, label: Placeholder text, type: string}
+        - {name: group, label: Group filter, type: string}
+        - {name: all_groups, label: All groups option, type: string}
+        - {name: year, label: Year filter, type: string}
+        - {name: all_years, label: All years option, type: string}
+        - {name: reset, label: Reset button, type: string}
+        - {name: empty, label: Empty results, type: text}
+    - name: research-areas
+      label: Research Focus
+      type: file
+      path: content/pages/5588-research-areas-2.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, label: Url, type: string, hidden: true}
+      - {name: menu_group, label: Menu group, type: string, hidden: true}
+      - {name: layout, label: Layout, type: string, hidden: true}
+      - name: hero
+        label: Introduction
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: image, label: Photo, type: image}
+        - {name: alt, label: Photo description, type: string}
+      - {name: body, label: Introductory paragraphs, type: rich-text}
+      - name: groups
+        label: Interdisciplinary research groups
+        type: object
+        fields:
+        - {name: label, label: Group label, type: string}
+        - name: anchor
+          label: Bookmark
+          type: string
+          description: This name is part of the address of the section. Keep existing bookmarks when changing a heading.
+        - {name: menu_title, label: On this page link text, type: string}
+        - {name: title, label: Title, type: string, required: true}
+        - name: divider
+          label: Photo above this section
+          type: object
+          fields:
+          - {name: image, label: Photo, type: image}
+          - {name: alt, label: Photo description, type: string}
+          - {name: label, label: Accessible section label, type: string}
+        - {name: description, label: Description, type: rich-text}
+        - {name: lead, label: Group lead, type: string}
+        - {name: deputy, label: Deputy lead, type: string}
+        - name: thrusts
+          label: Illustrated research thrusts
+          type: object
+          fields:
+          - {name: title, label: Title, type: string, required: true}
+          - name: icon
+            label: Thrust illustration
+            type: image
+            options:
+              media: features
+          - {name: description, label: Description, type: rich-text}
+          list: true
+        - {name: progress_heading, label: Recent progress heading, type: string}
+        - name: publications
+          label: Featured publications
+          type: object
+          fields:
+          - {name: title, label: Title, type: string, required: true}
+          - {name: summary, label: Summary, type: rich-text}
+          - {name: url, label: Publication URL, type: string}
+          list: true
+        list: true
+      - name: connected
+        label: Connected research
+        type: object
+        fields:
+        - {name: label, label: Section label, type: string}
+        - {name: title, label: Heading, type: string}
+        - name: anchor
+          label: Bookmark
+          type: string
+          description: This name is part of the address of the section. Keep existing bookmarks when changing a heading.
+        - name: divider
+          label: Photo above this section
+          type: object
+          fields:
+          - {name: image, label: Photo, type: image}
+          - {name: alt, label: Photo description, type: string}
+          - {name: label, label: Accessible section label, type: string}
+        - {name: description, label: Description, type: rich-text}
+      - name: closing_image
+        label: Closing photo
+        type: object
+        fields:
+        - {name: image, label: Photo, type: image}
+        - {name: alt, label: Photo description, type: string}
+        - {name: label, label: Accessible section label, type: string}
+      - name: labels
+        label: Shared labels
+        type: object
+        fields:
+        - {name: on_this_page, label: Page navigation, type: string}
+        - {name: lead, label: Lead, type: string}
+        - {name: deputy, label: Deputy lead, type: string}
+        - {name: progress, label: Recent progress, type: string}
+        - {name: publication, label: Publication link, type: string}
+  - name: pages-people
+    label: People
+    type: group
+    items:
+    - name: page-1290-people
+      label: People
+      type: file
+      path: content/pages/1290-people.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: hero, component: landing_hero}
+      - {name: body, type: rich-text, label: Additional text below the directory}
+    - name: page-2418-advisory-boards
+      label: Advisory Boards
+      type: file
+      path: content/pages/2418-advisory-boards.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: page_details
+          type: object
+          label: Page details
+          fields:
+          - {name: label, label: Label, type: rich-text}
+        - name: external_scientific_advisory_board
+          type: object
+          label: External Scientific Advisory Board
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: body, label: External Scientific Advisory Board, type: rich-text}
+        - name: ecor_external_advisory_committee
+          type: object
+          label: ECOR External Advisory Committee
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: body, label: ECOR External Advisory Committee, type: rich-text}
+    - name: page-2758-pi
+      label: Investigators
+      type: file
+      path: content/pages/2758-pi.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: irg_1
+          type: object
+          label: IRG 1
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: text, label: Text, type: rich-text}
+        - name: irg_2
+          type: object
+          label: IRG 2
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: text, label: Text, type: rich-text}
+        - name: seed
+          type: object
+          label: Seed Investigators
+          fields:
+          - {name: heading, label: Heading, type: string}
+    - name: page-2794-leadership
+      label: Leadership
+      type: file
+      path: content/pages/2794-leadership.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: rosters
+        label: Leadership sections
+        description: The list order sets the order on the page. Edit people and their positions in the People collection.
+        type: object
+        list: true
+        fields:
+        - {name: heading, label: Section heading, type: string, required: true}
+        - name: directory
+          label: Directory membership to display
+          type: select
+          required: true
+          options:
+            values:
+            - {value: leadership, label: Center director}
+            - {value: leadership-ecor, label: ECOR}
+            - {value: leadership-irg-1, label: IRG 1}
+            - {value: leadership-irg-2, label: IRG 2}
+            - {value: leadership-facilities, label: Facilities}
+            - {value: leadership-staff, label: Staff}
+    - name: page-1832-scholars
+      label: Scholars
+      type: file
+      path: content/pages/1832-scholars.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: irg_1
+          type: object
+          label: IRG 1
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: text, label: Text, type: rich-text}
+        - name: irg_2
+          type: object
+          label: IRG 2
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: text, label: Text, type: rich-text}
+    - name: alumni-page
+      label: Alumni page
+      type: file
+      path: content/pages/alumni.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: body, label: Page introduction, type: rich-text}
+  - name: pages-education-outreach
+    label: Education & Outreach
+    type: group
+    items:
+    - name: page-278-education-outreach
+      label: Education & Outreach
+      type: file
+      path: content/pages/278-education-outreach.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: hero, component: landing_hero}
+      - {name: programs_heading, label: Programs heading, type: string}
+      - name: programs
+        label: Featured programs
+        type: object
+        list: true
+        fields:
+        - {name: title, label: Program title, type: string}
+        - {name: description, label: Introduction, type: text}
+        - {name: image, label: Program photograph, component: editor_image}
+        - {name: links, label: Program links, component: editor_link, list: true}
+      - {name: impact_heading, label: Outcomes heading, type: string}
+      - {name: impact_note, label: Source and reporting period, type: text}
+      - {name: metrics, label: Outcomes, component: education_metric, list: true}
+      - {name: body, label: Closing links, type: rich-text}
+    - name: page-5711-student-early-career-development
+      label: Mentoring & careers
+      type: file
+      path: content/pages/5711-student-early-career-development.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, label: Introduction, type: rich-text}
+      - name: feature
+        label: Opening feature
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: image, label: Opening photograph, component: editor_image}
+      - name: outcomes
+        label: Participation figures
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - name: items
+          label: Figures
+          type: object
+          list: true
+          fields:
+          - {name: value, label: Number, type: string, description: 'For an estimate use ≈, for example ≈100.'}
+          - {name: label, label: Description and reporting period, type: string}
+      - name: sections
+        label: Activities
+        type: object
+        list: true
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: description, label: Description, type: rich-text}
+        - name: photos
+          label: Photographs
+          type: object
+          list: true
+          fields:
+          - {name: src, label: Photograph, type: image}
+          - {name: alt, label: Image description for screen readers, type: string}
+          - {name: caption, label: Caption, type: string}
+          - {name: position, label: Crop position, type: string, description: 'Optional horizontal and vertical focus, for example 50% 38%.'}
+    - name: onboarding-videos
+      label: Onboarding videos
+      type: file
+      path: content/pages/1760-onboarding.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, label: Url, type: string, hidden: true}
+      - {name: menu_group, label: Menu group, type: string, hidden: true}
+      - {name: layout, label: Layout, type: string, hidden: true}
+      - {name: script, label: Script, type: string, hidden: true}
+      - {name: body, label: Optional introduction, type: rich-text}
+      - name: videos
+        label: Videos
+        type: object
+        fields:
+        - {name: title, label: Title, type: string, required: true}
+        - name: category
+          label: Training topic
+          type: select
+          options:
+            values:
+            - Sample preparation and synthesis
+            - Computation and research data
+            - Mechanical testing
+        - name: url
+          label: YouTube URL
+          type: string
+          description: Paste a YouTube watch or share link. Its video ID supplies the embedded player.
+          required: true
+        list: true
+    - name: page-5786-outreach-signature-events
+      label: School & community outreach
+      type: file
+      path: content/pages/5786-outreach-signature-events.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, label: Introduction, type: rich-text}
+      - name: feature
+        label: Opening feature
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: image, label: Opening photograph, component: editor_image}
+      - name: outcomes
+        label: Participation figures
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - name: items
+          label: Figures
+          type: object
+          list: true
+          fields:
+          - {name: value, label: Number, type: string, description: 'For an estimate use ≈, for example ≈100.'}
+          - {name: label, label: Description and reporting period, type: string}
+      - name: sections
+        label: Activities
+        type: object
+        list: true
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: description, label: Description, type: rich-text}
+        - name: photos
+          label: Photographs
+          type: object
+          list: true
+          fields:
+          - {name: src, label: Photograph, type: image}
+          - {name: alt, label: Image description for screen readers, type: string}
+          - {name: caption, label: Caption, type: string}
+      - name: opportunities
+        label: Other opportunities
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - name: items
+          label: Opportunities
+          type: object
+          list: true
+          fields:
+          - {name: heading, label: Name, type: string}
+          - {name: description, label: Description and links, type: rich-text}
+    - name: page-5693-education-training
+      label: Courses & research training
+      type: file
+      path: content/pages/5693-education-training.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: training_heading, label: Research training heading, type: string}
+      - name: training
+        label: Training activities
+        type: object
+        list: true
+        fields:
+        - {name: title, label: Activity, type: string}
+        - {name: body, label: Description and links, type: rich-text}
+      - name: photos
+        label: Photographs
+        type: object
+        list: true
+        fields:
+        - {name: src, label: Photograph, type: image}
+        - {name: alt, label: Image description for screen readers, type: string}
+        - {name: caption, label: Caption, type: text}
+      - {name: impact_heading, label: Outcomes heading, type: string}
+      - {name: impact_note, label: Source and reporting period, type: text}
+      - {name: metrics, label: Outcomes, component: education_metric, list: true}
+    - name: university-courses
+      label: University course tiles
+      type: file
+      path: data/education_courses.yaml
+      format: yaml
+      fields:
+      - {name: heading, label: Course section heading, type: string}
+      - {name: intro, label: Introduction, type: text}
+      - {name: catalog, label: University catalog link, component: editor_link}
+      - name: courses
+        label: Course tiles
+        type: object
+        list: true
+        fields:
+        - {name: code, label: Course number, type: string, required: true}
+        - {name: title, label: Course title, type: string, required: true}
+        - {name: instructor, label: Instructor, type: string}
+        - {name: summary, label: Description, type: text}
+        - {name: image, label: Course artwork, type: image}
+        - {name: credit, label: Artwork credit, type: rich-text}
+        - name: materials
+          label: Flyers and course materials
+          type: object
+          list: true
+          fields:
+          - {name: label, label: Term and document title, type: string, required: true}
+          - {name: file, label: PDF, type: file, required: true}
+    - name: page-4285-reu
+      label: Summer research (REU)
+      type: file
+      path: content/pages/4285-reu.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - name: breadcrumbs
+        label: Parent pages
+        list: true
+        component: editor_link
+      - {name: introduction, label: Introduction, type: rich-text}
+      - {name: photo, label: Opening photograph, component: editor_image}
+      - {name: caption, label: Photo caption, type: string}
+      - name: application
+        label: Internship dates, availability and support
+        type: object
+        fields:
+        - {name: heading, label: Program year heading, type: string}
+        - {name: body, label: Application status and program link, type: rich-text}
+        - {name: support_heading, label: Support heading, type: string}
+        - {name: support, label: Stipend, type: rich-text, description: Include housing and travel details for this year.}
+      - {name: body, label: Research and mentoring, type: rich-text}
+      - name: metrics
+        label: Participation and outcomes
+        type: object
+        list: true
+        fields:
+        - {name: value, label: Number, type: string, required: true}
+        - {name: label, label: Description and period covered, type: text, required: true}
+      - {name: interviews_heading, label: Interview section heading, type: string}
+      - name: interviews
+        label: Student video interviews
+        type: object
+        list: true
+        fields:
+        - {name: name, label: Student name, type: string}
+        - {name: topic, label: Interview description, type: text}
+        - {name: url, label: YouTube link, type: string}
+      - {name: partners, label: Partner logos, component: editor_image, list: true}
+    - name: page-5750-undergraduate-research
+      label: Undergraduate research
+      type: file
+      path: content/pages/5750-undergraduate-research.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: introduction, label: Introduction, type: rich-text}
+      - {name: photo, label: Opening photograph, component: editor_image}
+      - {name: photo_position, label: Photo crop position, type: string, description: 'Horizontal and vertical focus, for example 50% 25%.'}
+      - {name: caption, label: Photo caption, type: string}
+      - name: pathways
+        label: Ways to participate
+        type: object
+        list: true
+        fields:
+        - {name: title, label: Heading, type: string}
+        - {name: body, label: Description, type: rich-text}
+        - {name: link, label: Next step, component: editor_link}
+      - name: metrics
+        label: Participation and outcomes
+        type: object
+        list: true
+        fields:
+        - {name: value, label: Number, type: string, required: true}
+        - {name: label, label: Description and period covered, type: text, required: true}
+      - {name: body, label: Questions for a first meeting, type: rich-text}
+  - name: pages-facilities
+    label: Facilities
+    type: group
+    items:
+    - name: facilities
+      label: Facilities
+      type: file
+      path: content/pages/74-facilities.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, label: Page address, type: string, hidden: true}
+      - {name: layout, label: Layout, type: string, hidden: true}
+      - {name: menu_group, label: Navigation group, type: string, hidden: true}
+      - {name: script, label: Search script, type: string, hidden: true}
+      - name: hero
+        label: Opening feature
+        type: object
+        fields:
+        - {name: heading, label: Headline, type: string}
+        - {name: heading_url, label: Headline link, type: string, description: 'Optional link destination, including a section bookmark if appropriate.'}
+        - {name: description, label: Opening text, type: rich-text}
+        - {name: image, label: Photograph or illustration, type: image}
+        - {name: image_alt, label: Image description for screen readers, type: text}
+        - {name: image_caption, label: Caption, type: text}
+        - {name: image_position, label: Crop position, type: string, description: 'Optional horizontal and vertical focus, such as 60% 35%.'}
+      - {name: body, label: Introduction, type: rich-text}
+      - name: labels
+        label: Directory labels
+        type: object
+        fields:
+        - {name: search_region, label: Search region accessibility label, type: string}
+        - {name: search, label: Search field label, type: string}
+        - {name: search_placeholder, label: Search field placeholder, type: string}
+        - {name: category_navigation, label: Category navigation label, type: string}
+        - {name: category, label: Default category label, type: string}
+        - {name: investigators, label: Investigator heading, type: string}
+        - {name: back, label: Back to category navigation link, type: string}
+      - name: categories
+        label: Categories
+        type: object
+        fields:
+        - {name: title, label: Heading, type: string, required: true}
+        - name: anchor
+          label: Bookmark
+          type: string
+          required: true
+          description: Keep existing bookmarks so visitors can follow saved links.
+        - {name: menu_title, label: Short title in jump links, type: string, description: The heading is used when this field is empty.}
+        - {name: label, label: Category label, type: string, description: Overrides the default category label.}
+        - name: style
+          label: Card style
+          type: select
+          options:
+            values:
+            - value: equipment
+              label: Facilities with photographs
+            - value: summary
+              label: Capability summaries
+        - {name: description, label: Category introduction, type: rich-text}
+        - name: items
+          label: Facilities and capabilities
+          type: object
+          fields:
+          - {name: title, label: Name, type: string, required: true}
+          - {name: anchor, label: Facility bookmark, type: string}
+          - {name: tag, label: Topic label, type: string}
+          - {name: title_url, label: Name link, type: string}
+          - {name: image, label: Photograph, type: image}
+          - {name: image_alt, label: Image description for screen readers, type: string}
+          - {name: description, label: Description, type: rich-text}
+          - name: investigators
+            label: Investigators and affiliations
+            type: rich-text
+            description: Use one paragraph per research group, with links on individual names.
+          list: true
+        list: true
+      - name: related
+        label: Related links
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - name: links
+          label: Links
+          type: object
+          fields:
+          - {name: label, label: Link text, type: string}
+          - {name: url, label: Link destination, type: string}
+          list: true
+    - name: page-iamm
+      label: CAMM at IAMM
+      type: file
+      path: content/pages/iamm.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: opening_photo
+          type: object
+          label: Opening photograph
+          fields:
+          - {name: image, label: Image, component: editor_image}
+          - {name: caption, label: Caption, type: rich-text}
+        - name: work_in_the_shared_labs
+          type: object
+          label: Work in the shared labs
+          fields:
+          - {name: body, label: Work in the shared labs, type: rich-text}
+        - name: visit_cherokee_farm
+          type: object
+          label: Visit Cherokee Farm
+          fields:
+          - {name: body, label: Visit Cherokee Farm, type: rich-text}
+    - name: page-1868-mrfn-guest-research-program
+      label: MRFN Guest Research Program
+      type: file
+      path: content/pages/1868-mrfn-guest-research-program.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, label: Funding summary, type: rich-text}
+      - name: application
+        label: Application checklist
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - name: documents
+          label: Required documents
+          type: object
+          list: true
+          fields:
+          - {name: title, label: Document, type: string, required: true}
+          - {name: description, label: Instructions, type: text}
+      - name: submission
+        label: Email submission
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: instructions, label: Instructions, type: text}
+        - {name: email, label: Application email address, type: string, required: true}
+      - name: notes
+        label: Program information
+        type: object
+        list: true
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: body, label: Text, type: rich-text}
+  - name: pages-get-involved
+    label: Get Involved
+    type: group
+    items:
+    - name: page-opportunities
+      label: Get Involved
+      type: file
+      path: content/pages/opportunities.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: aliases, type: string, list: true, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: hero, component: landing_hero}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: facilities_and_guest_research
+          type: object
+          label: Facilities and guest research
+          fields:
+          - {name: body, label: Facilities and guest research, type: rich-text}
+        - name: give_a_seminar
+          type: object
+          label: Give a seminar
+          fields:
+          - {name: body, label: Give a seminar, type: rich-text}
+        - name: summer_research
+          type: object
+          label: Summer research
+          fields:
+          - {name: body, label: Summer research, type: rich-text}
+    - name: page-5654-guest-speaker-interest
+      label: Guest Speaker Interest
+      type: file
+      path: content/pages/5654-guest-speaker-interest.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: interested_in_giving_a_camm_related_talk
+          type: object
+          label: Interested in giving a CAMM-related talk?
+          fields:
+          - {name: heading, label: Heading, type: string}
+        - name: helpful_information_to_include
+          type: object
+          label: Helpful information to include
+          fields:
+          - {name: body, label: Helpful information to include, type: rich-text}
+        - name: tell_us_what_your_talk_would_cover
+          type: object
+          label: Tell us what your talk would cover.
+          fields:
+          - {name: body, label: Tell us what your talk would cover., type: rich-text}
+        - name: share_your_affiliation_and_availability
+          type: object
+          label: Share your affiliation and availability.
+          fields:
+          - {name: body, label: Share your affiliation and availability., type: rich-text}
+        - name: submitting_interest_does_not_confirm_a_talk
+          type: object
+          label: Submitting interest does not confirm a talk.
+          fields:
+          - {name: body, label: Submitting interest does not confirm a talk., type: rich-text}
+    - name: page-2103-seed
+      label: Seed funding
+      type: file
+      path: content/pages/2103-seed.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: aliases, type: string, list: true, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - name: intro
+        label: Overview and call status
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: body, label: Description, type: rich-text}
+        - {name: image, label: Tier graphic, type: image}
+        - {name: image_alt, label: Image description for screen readers, type: text}
+        - {name: links, label: Key links, component: editor_link, list: true}
+      - name: tiers
+        label: Funding tiers
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: description, label: Introduction, type: text}
+        - name: items
+          label: Tiers
+          type: object
+          list: true
+          fields:
+          - {name: id, label: Anchor ID, type: string}
+          - {name: title, label: Tier name, type: string}
+          - {name: body, label: Description, type: rich-text}
+      - name: guidelines
+        label: Eligibility, budget, and reporting
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - name: items
+          label: Guideline cards
+          type: object
+          list: true
+          fields:
+          - {name: title, label: Heading, type: string}
+          - {name: body, label: Description, type: rich-text}
+      - name: contacts
+        label: Contact note
+        type: object
+        fields:
+        - {name: body, label: Text, type: rich-text}
+  - name: pages-news-events
+    label: News & Events
+    type: group
+    items:
+    - name: page-news-events
+      label: News & Events
+      type: file
+      path: content/pages/news-events.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: hero, component: summit_feature}
+      - {name: body, type: rich-text, label: Page introduction}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: center_news
+          type: object
+          label: Center news
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: link, label: Browse all news, component: editor_link}
+    - name: irg1-seminar-schedules
+      label: IRG1 Seminar schedules
+      type: collection
+      path: content/irg1-seminars
+      format: yaml-frontmatter
+      filename: '{primary}.md'
+      subfolders: false
+      exclude: [_index.md]
+      view:
+        primary: title
+        fields: [title, semester_start, draft]
+        sort: [semester_start, title]
+        default: {sort: semester_start, order: desc}
+      fields:
+      - {name: title, label: Semester, type: string, required: true, description: 'For example, Fall 2026.'}
+      - name: semester_start
+        label: Semester start
+        type: date
+        required: true
+        description: The published semester with the latest start date appears on the IRG1 Seminar page.
+        options: {format: yyyy-MM-dd}
+      - {name: meeting_time, label: Usual day and time, type: string}
+      - {name: room, label: Usual location, type: string}
+      - {name: body, label: Semester announcement, type: rich-text}
+      - name: seminars
+        label: Seminars
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: '{date} · {speaker}'}
+        fields:
+        - name: date
+          label: Seminar date
+          type: date
+          required: true
+          options: {format: yyyy-MM-dd}
+        - {name: speaker, label: Speaker, type: string, required: true}
+        - {name: institution, label: Institution, type: string, required: true}
+        - {name: talk_title, label: Talk title, type: string}
+        - {name: note, label: Schedule note, type: string, description: 'For example, a special Friday seminar or a room change.'}
+      - {name: draft, label: Keep as draft, type: boolean, default: true}
+    - name: page-irg1-seminar
+      label: IRG1 Seminar introduction
+      type: file
+      path: content/pages/irg1-seminar.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: body, label: Page text, type: rich-text}
+      - name: header_photo
+        label: Seminar header photograph
+        type: object
+        fields:
+        - {name: image, label: Photograph, type: image}
+        - {name: image_alt, label: Image description for screen readers, type: string}
+        - {name: image_caption, label: Caption, type: string}
+    - name: irg1-meeting-schedules
+      label: Friday IRG1 Meeting schedules
+      type: collection
+      path: content/irg1-meetings
+      format: yaml-frontmatter
+      filename: '{primary}.md'
+      subfolders: false
+      exclude: [_index.md]
+      view:
+        primary: title
+        fields: [title, year_start, draft]
+        sort: [year_start, title]
+        default: {sort: year_start, order: desc}
+      fields:
+      - {name: title, label: Academic year, type: string, required: true, description: 'For example, AY 2026–2027.'}
+      - name: year_start
+        label: Start of the academic year
+        type: date
+        required: true
+        description: Use August 1 of the first year. The published year with the latest start date appears on the meeting page.
+        options: {format: yyyy-MM-dd}
+      - {name: meeting_time, label: Usual day and time, type: string, default: 'Fridays, noon–1:30 p.m.'}
+      - {name: room, label: Meeting room for this academic year, type: string}
+      - {name: lunch_provided, label: Lunch is provided, type: boolean, default: true}
+      - {name: body, label: Academic year announcement, type: rich-text}
+      - name: meetings
+        label: Meetings
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: '{date} · {speaker} {category}'}
+        fields:
+        - name: date
+          label: Meeting date
+          type: date
+          required: true
+          options: {format: yyyy-MM-dd}
+        - {name: speaker, label: Speaker or speakers, type: string}
+        - {name: institution, label: Affiliation, type: string, default: CAMM, description: Enter a visitor’s affiliation when known or clear this field if unknown.}
+        - {name: talk_title, label: Talk title or meeting topic, type: string}
+        - {name: category, label: Category, type: string, description: Copy the IRG1 theme from the schedule. Leave blank when unknown.}
+        - {name: note, label: Meeting note, type: string}
+      - {name: draft, label: Keep as draft, type: boolean, default: true}
+    - name: page-irg1-meeting
+      label: IRG1 Meeting
+      type: file
+      path: content/pages/irg1-meeting.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: body, label: Page text, type: rich-text}
+    - name: page-irg2-meeting
+      label: IRG2 Meeting
+      type: file
+      path: content/pages/irg2-meeting.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: body, label: Page text, type: rich-text}
+    - name: page-6032-new-news
+      label: CAMM News
+      type: file
+      path: content/pages/6032-new-news.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: aliases, type: string, list: true, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - name: share
+        label: Submit news
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: link, label: Contact link, component: editor_link}
+      - {name: body, type: rich-text, label: Submission instructions}
+    - name: center-events-by-year
+      label: Center Events by academic year
+      type: collection
+      path: content/center-events
+      format: yaml-frontmatter
+      filename: '{primary}.md'
+      subfolders: false
+      exclude: [_index.md]
+      view:
+        primary: title
+        fields: [title, year_start, draft]
+        sort: [year_start, title]
+        default: {sort: year_start, order: desc}
+      fields:
+      - {name: title, label: Academic year, type: string, required: true, description: 'For example, AY 2026–2027.'}
+      - name: year_start
+        label: Start of the academic year
+        type: date
+        required: true
+        description: Use August 1 of the first year. The latest published academic year appears on the Event directory.
+        options: {format: yyyy-MM-dd}
+      - name: events
+        label: Center Events
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: '{title}'}
+        fields:
+        - {name: title, label: Event title, type: string, required: true}
+        - name: date
+          label: Start date
+          type: date
+          description: Enter the exact date when known. For an approximate date use the date label below.
+          options: {format: yyyy-MM-dd}
+        - name: end_date
+          label: End date
+          type: date
+          description: Use for events spanning several days.
+          options: {format: yyyy-MM-dd}
+        - {name: date_label, label: Approximate date, type: string, description: 'Use when the exact day is unknown, for example July 2026 or Summer 2026.'}
+        - {name: sort_month, label: Month for sorting, type: string, description: 'For approximate dates with a known month, enter YYYY-MM.'}
+        - {name: description, label: Short description, type: text}
+        - {name: time, label: Time, type: string}
+        - {name: location, label: Location, type: string}
+        - {name: tags, label: Categories, type: string, list: true}
+        - {name: link, label: 'Program, recap, or event link', type: string, description: 'Stays visible after the event (for example, an agenda PDF, announcement, or recap).'}
+        - {name: link_text, label: Link text, type: string}
+        - {name: registration_url, label: Registration link, type: string, description: 'Shown while the event is upcoming and hidden automatically on rebuilds after the final day.'}
+        - {name: registration_label, label: Registration link text, type: string, description: 'Optional label, for example Register for the lecture. Defaults to Register.'}
+      - {name: draft, label: Keep as draft, type: boolean, default: true}
+    - name: page-3042-event-directory
+      label: Event directory
+      type: file
+      path: content/pages/3042-event-directory.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Weekly research and community events text}
+      - name: sections
+        label: Page sections
+        type: object
+        fields:
+        - name: recurring
+          label: Recurring events
+          type: object
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - name: events
+            label: Events
+            type: object
+            list:
+              collapsible: {collapsed: true, summary: '{title}'}
+            fields:
+            - {name: title, label: Event title, type: string, required: true}
+            - {name: cadence, label: Day and frequency, type: string}
+            - {name: time, label: Time, type: string}
+            - {name: location, label: Location, type: string}
+            - {name: description, label: Description, type: text}
+            - {name: tags, label: Categories, type: string, list: true}
+            - {name: link, label: Link destination, type: string}
+            - {name: link_text, label: Link text, type: string}
+            - {name: contact_name, label: Contact name, type: string}
+            - {name: contact_email, label: Contact email, type: string}
+        - name: irg_schedules
+          label: IRG schedules
+          type: object
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - name: links
+            label: Schedule links
+            type: object
+            list:
+              collapsible: {collapsed: true, summary: '{label}'}
+            fields:
+            - {name: label, label: Schedule name, type: string, required: true}
+            - {name: url, label: Schedule page, type: string, required: true}
+            - {name: description, label: Description, type: text}
+        - name: events_support_research_community_student_training_outreach
+          type: object
+          label: Events support research community, student training, outreach, and collaboration.
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: heading, label: Heading, type: string}
+        - name: camm_students_and_researchers_gathered_during_a
+          type: object
+          label: CAMM students and researchers gathered during a Tea Time event.
+          fields:
+          - {name: image, label: Image, component: editor_image}
+          - {name: caption, label: Caption, type: rich-text}
+        - name: a_dog_visiting_camm_students_and_researchers
+          type: object
+          label: A dog visiting CAMM students and researchers during a community event.
+          fields:
+          - {name: image, label: Image, component: editor_image}
+          - {name: caption, label: Caption, type: rich-text}
+        - name: training_outreach_and_professional_development
+          type: object
+          label: Training, outreach, and professional development
+          fields:
+          - {name: body, label: 'Training, outreach, and professional development', type: rich-text}
+        - name: interested_in_getting_involved
+          type: object
+          label: Interested in getting involved?
+          fields:
+          - {name: label, label: Label, type: rich-text}
+          - {name: heading, label: Heading, type: string}
+          - {name: body, label: Text, type: rich-text}
+    - name: summit-editions
+      label: TEAMS summit editions
+      type: collection
+      path: content/summits
+      format: yaml-frontmatter
+      filename: '{fields.year}.md'
+      subfolders: false
+      exclude: [_index.md]
+      view:
+        primary: title
+        fields: [title, year, draft]
+        sort: [year, title]
+        default: {sort: year, order: desc}
+      fields:
+      - {name: title, label: Edition title, type: string, required: true, description: 'For example, TEAMS 2026.'}
+      - {name: year, label: Summit year, type: number, required: true, description: 'Use the four-digit year. The highest published year appears on the TEAMS landing page.'}
+      - {name: draft, label: Keep as draft, type: boolean, default: true}
+      - {name: headline, label: Summit headline, type: string}
+      - {name: overview, label: Short overview, type: text, description: 'The current edition also supplies the overview on News & Events.'}
+      - {name: start_date, label: First day, type: date, options: {format: yyyy-MM-dd}}
+      - {name: end_date, label: Last day, type: date, options: {format: yyyy-MM-dd}}
+      - {name: venue, label: Venue, type: string}
+      - {name: address, label: Street address, type: string}
+      - {name: city, label: City and state, type: string}
+      - {name: agenda, label: Program file, type: file}
+      - {name: agenda_label, label: Program link text, type: string}
+      - {name: registration_url, label: Registration URL, type: string, description: 'Add this link when registration opens. Clear it if registration closes early.'}
+      - {name: registration_label, label: Registration link text, type: string}
+      - {name: poster, label: Summit poster, type: image}
+      - {name: poster_alt, label: Poster description for screen readers, type: string}
+      - {name: feature_image, label: News & Events feature image, type: image}
+      - {name: feature_alt, label: Feature image description for screen readers, type: string}
+      - {name: feature_caption, label: Feature image caption, type: text}
+      - {name: body, label: Edition introduction, type: rich-text}
+      - name: overview_cards
+        label: Overview cards
+        type: object
+        fields:
+        - {name: label, label: Section label, type: string}
+        - {name: heading, label: Heading, type: string}
+        - {name: description, label: Description, type: rich-text}
+        list: true
+      - name: sections
+        label: Summit topics and program sections
+        type: object
+        fields:
+        - {name: label, label: Section label, type: string}
+        - {name: heading, label: Heading, type: string}
+        - name: cards
+          label: Cards
+          type: object
+          fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: description, label: Description, type: rich-text}
+          list: true
+        list: true
+      - {name: gallery, label: Edition photo gallery, component: summit_gallery}
+    - name: summit-page
+      label: TEAMS landing page
+      type: file
+      path: content/pages/3355-teams.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, label: Url, type: string, hidden: true}
+      - {name: menu_group, label: Menu group, type: string, hidden: true}
+      - {name: layout, label: Layout, type: string, hidden: true}
+      - name: breadcrumbs
+        label: Breadcrumb links
+        type: object
+        fields:
+        - {name: label, label: Link text, type: string}
+        - {name: url, label: Destination, type: string}
+        list: true
+      - name: top_logo
+        label: Logo above the introduction
+        type: object
+        fields:
+        - {name: image, label: Photo, type: image}
+        - {name: alt, label: Photo description, type: string}
+      - {name: gallery, label: Shared summit photo gallery, component: summit_gallery}
+      - name: bottom_logo
+        label: Logo beneath the gallery
+        type: object
+        fields:
+        - {name: image, label: Photo, type: image}
+        - {name: alt, label: Photo description, type: string}
+    - name: page-category-awards-recognition
+      label: News archive · Awards & Recognition
+      type: file
+      path: content/pages/category-awards-recognition.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: topic, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Archive introduction}
+    - name: page-category-events
+      label: News archive · Events
+      type: file
+      path: content/pages/category-events.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: topic, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Archive introduction}
+    - name: page-category-outreach
+      label: News archive · Outreach
+      type: file
+      path: content/pages/category-outreach.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: topic, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Archive introduction}
+    - name: page-category-partnerships
+      label: News archive · Partnerships
+      type: file
+      path: content/pages/category-partnerships.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: topic, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Archive introduction}
+    - name: page-category-research
+      label: News archive · Research
+      type: file
+      path: content/pages/category-research.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: topic, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Archive introduction}
+    - name: page-category-student-success
+      label: News archive · Student Success
+      type: file
+      path: content/pages/category-student-success.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: topic, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Archive introduction}
+    - name: page-category-uncategorized
+      label: News archive · Uncategorized
+      type: file
+      path: content/pages/category-uncategorized.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: topic, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Archive introduction}
+    - name: page-category-updates
+      label: News archive · Updates
+      type: file
+      path: content/pages/category-updates.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: branch, type: string, hidden: true}
+      - {name: topic, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Archive introduction}
+  - name: pages-about-camm
+    label: About CAMM
+    type: group
+    items:
+    - name: page-53-about-camm
+      label: About CAMM
+      type: file
+      path: content/pages/53-about-camm.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: aliases, type: string, list: true, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: hero, component: landing_hero}
+      - name: mission
+        label: Mission and research
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: description, label: Introduction, type: text}
+        - name: cards
+          label: Research cards
+          type: object
+          list: true
+          fields:
+          - {name: kicker, label: Kicker, type: string}
+          - {name: title, label: Heading, type: string}
+          - {name: body, label: Summary, type: text}
+          - {name: links, label: Links, component: editor_link, list: true}
+      - name: outreach
+        label: Education and outreach
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: body, label: Description, type: rich-text}
+        - {name: image, label: Photo, type: image}
+        - {name: image_alt, label: Image description for screen readers, type: text}
+        - {name: image_caption, label: Caption, type: text}
+        - {name: image_position, label: Crop position, type: string}
+        - {name: links, label: Links, component: editor_link, list: true}
+      - name: partnerships
+        label: Facilities, partnerships, and governance
+        type: object
+        fields:
+        - {name: heading, label: Heading, type: string}
+        - {name: description, label: Introduction, type: text}
+        - name: cards
+          label: Pillar cards
+          type: object
+          list: true
+          fields:
+          - {name: kicker, label: Kicker, type: string}
+          - {name: title, label: Heading, type: string}
+          - {name: body, label: Summary, type: text}
+          - {name: links, label: Links, component: editor_link, list: true}
+    - name: page-995-contact-us
+      label: Contact Us
+      type: file
+      path: content/pages/995-contact-us.md
+      format: yaml-frontmatter
+      fields:
+      - {name: title, label: Page title, type: string, required: true}
+      - {name: url, type: string, hidden: true}
+      - {name: layout, type: string, hidden: true}
+      - {name: menu_group, type: string, hidden: true}
+      - {name: body, type: rich-text, label: Contact details}
+  - name: site-index
+    label: Site index
+    type: file
+    path: content/pages/site-index.md
+    format: yaml-frontmatter
+    fields:
+    - {name: title, label: Page title, type: string, required: true}
+    - {name: url, label: Url, type: string, hidden: true}
+    - {name: layout, label: Layout, type: string, hidden: true}
+    - name: breadcrumbs
+      label: Breadcrumb links
+      type: object
+      fields:
+      - {name: label, label: Link text, type: string}
+      - {name: url, label: Destination, type: string}
+      list: true
+    - name: groups
+      label: Sections
+      type: object
+      fields:
+      - name: url
+        label: Page address
+        type: string
+        description: Use the page filename, e.g. 80-research.html.
+        required: true
+      - {name: label, label: Custom link text, type: string, description: Leave empty to use the destination page title. Provide a label for an external link.}
+      - name: links
+        label: Pages
+        type: object
+        fields:
+        - name: url
+          label: Page address
+          type: string
+          description: Use the page filename, e.g. 80-research.html.
+          required: true
+        - {name: label, label: Custom link text, type: string, description: Leave empty to use the destination page title. Provide a label for an external link.}
+        list: true
+      - {name: include_news, label: Insert published news stories and their topic archives, type: boolean}
+      - name: archive_links
+        label: Links after news stories
+        type: object
+        fields:
+        - name: url
+          label: Page address
+          type: string
+          description: Use the page filename, e.g. 80-research.html.
+          required: true
+        - {name: label, label: Custom link text, type: string, description: Leave empty to use the destination page title. Provide a label for an external link.}
+        list: true
+      list: true
+- name: site-settings
+  type: group
+  label: Site settings
+  items:
+  - name: site_identity
+    label: Site identity and footer
+    type: file
+    path: data/site.yaml
+    format: yaml
+    fields:
+    - {name: short_name, label: Center abbreviation, type: string}
+    - {name: full_name, label: Full center name, type: string}
+    - {name: logo, label: Header logo, type: image}
+    - {name: address, label: Postal address, type: string}
+    - name: footer_links
+      label: Footer links
+      type: object
+      fields:
+      - {name: label, label: Link text, type: string}
+      - {name: url, label: Link destination, type: string}
+      list: true
+    - {name: funding, label: Funding acknowledgment, type: text}
+    - name: funding_link
+      label: Acknowledgment link
+      type: object
+      fields:
+      - {name: label, label: Link text, type: string}
+      - {name: url, label: Link destination, type: string}
+  - name: navigation
+    label: Navigation menus
+    type: file
+    path: data/navigation.yaml
+    format: yaml
+    fields:
+    - name: sections
+      label: Navigation sections
+      type: object
+      list: true
+      description: Arrange the sections in menu order. Each section begins with its landing page, followed by the links listed underneath.
+      fields:
+      - name: name
+        label: Section identifier
+        description: Page records use this name to select a menu. Keep it stable when changing the displayed label.
+        type: string
+        required: true
+      - {name: label, label: Menu label, type: string, required: true}
+      - {name: url, label: Landing page address, type: string, required: true}
+      - {name: main_menu, label: Show in top navigation, type: boolean}
+      - name: links
+        label: Subpages
+        type: object
+        list: true
+        fields:
+        - {name: label, label: Menu label, type: string, required: true}
+        - {name: url, label: Page address, type: string, required: true}
+  - name: people-directory-links
+    label: People directory links
+    type: file
+    path: data/people_directories.yaml
+    format: yaml
+    fields:
+    - name: directories
+      label: Directory cards
+      type: object
+      fields:
+      - name: id
+        label: Portrait category
+        type: select
+        options:
+          values:
+          - leadership
+          - investigators
+          - scholars
+          - boards
+          - alumni
+        description: Matches the People landing page portrait selection on each person’s record.
+      - {name: title, label: Directory heading, type: string}
+      - {name: url, label: Directory page address, type: string}
+      list: true

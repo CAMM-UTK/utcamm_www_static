@@ -1,0 +1,13 @@
+name: Emily Chambers
+portrait: assets/wp-content/uploads/2024/09/Emily-Chambers.jpg
+portrait_class: camm-img-pos-25
+email: echamb13@vols.utk.edu
+homepage:
+  order: 10
+  directory: scholars
+  description: Graduate scholar in quantum materials
+groups:
+- directory: scholars-1
+  order: 50
+  role: Graduate
+  primary_advisor: Yishu Wang

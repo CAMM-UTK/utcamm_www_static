@@ -1,0 +1,27 @@
+{{ define "main" }}
+<div class="education-page site-width">
+  <div class="education-photo-pair">
+    <div>
+      <div class="education-lead">{{ .RenderString (dict "display" "block") .Params.introduction }}</div>
+      {{ with .Params.metrics }}{{ partial "education-metrics.html" . }}{{ end }}
+    </div>
+    {{ with .Params.photo }}
+    <figure class="education-photo">
+      {{ partial "responsive-photo.html" (dict "image" . "priority" true "position" $.Params.photo_position "sizes" "(max-width: 800px) 100vw, 42vw") }}
+      {{ with $.Params.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+  </div>
+
+  <div class="education-section education-columns">
+    {{ range .Params.pathways }}
+    <section>
+      <h2>{{ .title }}</h2>
+      {{ $.RenderString (dict "display" "block") .body }}
+      {{ with .link }}<p><a class="action-link" href="{{ .url }}">{{ .label }}</a></p>{{ end }}
+    </section>
+    {{ end }}
+  </div>
+  <section class="education-section">{{ .Content }}</section>
+</div>
+{{ end }}

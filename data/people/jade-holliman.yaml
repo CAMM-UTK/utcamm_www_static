@@ -1,0 +1,10 @@
+name: Jade Holliman
+portrait: assets/wp-content/uploads/2024/09/Jade-Holliman.jpg
+portrait_class: camm-img-pos-25
+email: jhollim1@vols.utk.edu
+groups:
+- directory: scholars-2
+  order: 70
+  role: Graduate Student
+  primary_advisor: Page
+  secondary_advisor: Rack

@@ -1,0 +1,18 @@
+title: Dislocation properties in BCC refractory compositionally complex alloys from atomistic simulations
+authors: J. Li and **Haixuan Xu**
+journal: Computational Materials Science
+year: 2025
+doi: 10.1016/j.commatsci.2025.113859
+irgs:
+- irg-2
+order: 180
+volume_pages: 253, 113859
+summary: This publication uses density functional theory (DFT) and machine-learned interatomic potentials
+  to study dislocation behavior in body-centered cubic refractory compositionally complex alloys. The
+  results provide guidance for IRG 2 alloy design within refractory compositionally complex alloy spaces.
+image: assets/publications/2025-dislocation-properties-in-bcc-refractory-compositionally-complex-alloys-thumb.jpg
+image_alt: Graphical abstract showing yield strength trends, atomistic dislocation core and slip-plane
+  simulation geometry, and screw versus edge dislocation shear stress results.
+image_full: assets/publications/2025-dislocation-properties-in-bcc-refractory-compositionally-complex-alloys.jpg
+figure_caption: Atomistic dislocation modeling and temperature-dependent shear stress in BCC refractory
+  compositionally complex alloys.

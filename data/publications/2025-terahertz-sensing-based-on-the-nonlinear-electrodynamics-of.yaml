@@ -1,0 +1,23 @@
+title: Terahertz sensing based on the nonlinear electrodynamics of the two-dimensional correlated topological
+  semimetal TaIrTe<sub>4</sub>
+authors: T. Xi, H. Jiang, J. Li, Y. He, Y. Gu, C. Fox, L. Primeau, Y. Mao, J. Rollins, T. Taniguchi, K.
+  Watanabe, D. van der Weide, D. Rhodes, **Yang Zhang**, Y. Wang, and J. Xiao
+journal: Nature Electronics
+year: 2025
+doi: 10.1038/s41928-025-01397-z
+irgs:
+- irg-1
+order: 70
+volume_pages: 8, 578–586
+summary: This paper demonstrates a terahertz detector based on the nonlinear electrodynamics of two-dimensional
+  tantalum iridium telluride (TaIrTe<sub>4</sub>), a correlated topological semimetal. The authors show
+  that TaIrTe<sub>4</sub> can sense terahertz radiation at room temperature with high sensitivity, broadband
+  response, zero-bias operation, and ultrafast intrinsic response times. This supports IRG 1’s focus on
+  quantum and topological materials by showing how nonlinear electronic behavior in a two-dimensional
+  material can enable next-generation sensing technologies.
+image: assets/publications/2025-terahertz-sensing-based-on-the-nonlinear-electrodynamics-of-thumb.png
+image_alt: Room-temperature terahertz rectification measurements and broadband detector responsivity of
+  a few-layer TaIrTe4 device.
+image_full: assets/publications/2025-terahertz-sensing-based-on-the-nonlinear-electrodynamics-of.png
+figure_caption: Room-temperature terahertz rectification and broadband detector response in few-layer
+  TaIrTe<sub>4</sub>.

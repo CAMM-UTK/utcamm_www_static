@@ -1,0 +1,10 @@
+name: Yulin Shen
+portrait: assets/wp-content/uploads/2025/08/Yulen-Shen.webp
+portrait_class: camm-img-pos-25
+email: yshen31@vols.utk.edu
+directory_feature: scholars
+groups:
+- directory: scholars-1
+  order: 10
+  role: Graduate
+  primary_advisor: Yang Zhang

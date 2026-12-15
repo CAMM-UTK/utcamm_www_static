@@ -1,0 +1,18 @@
+title: Automation of nanoindentation targeting control using machine vision
+authors: V. Chawla, **Dayakar Penumadu**, and **Sergei V. Kalinin**
+journal: Review of Scientific Instruments
+year: 2026
+doi: 10.1063/5.0307893
+irgs:
+- irg-2
+order: 80
+volume_pages: 97, 043901
+summary: This paper presents an automated nanoindentation framework that uses machine vision to target
+  specific microstructural features more precisely than traditional grid-based workflows. By linking image-based
+  feature recognition with Python-based instrument control, the work contributes to IRG 2’s focus on AI-enabled
+  characterization and autonomous experimentation workflows for advanced materials.
+image: assets/publications/2026-automation-of-nanoindentation-targeting-control-using-machine-vision-thumb.png
+image_alt: Automated nanoindentation workflow illustrating optical target selection, NanoBlitz Z-contour
+  scanning over a reference indent, and sub-micrometer alignment.
+image_full: assets/publications/2026-automation-of-nanoindentation-targeting-control-using-machine-vision.png
+figure_caption: High-accuracy nanoindentation workflow using reference-indent alignment.

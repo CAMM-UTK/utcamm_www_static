@@ -1,0 +1,39 @@
+{{ $directory := site.GetPage "/pages/3042-event-directory" }}
+{{ $years := sort (where site.RegularPages "Section" "center-events") "Params.year_start" "desc" }}
+<section class="site-width center-events" id="center-events" aria-labelledby="center-events-heading">
+  {{ if $years }}
+    {{ $current := index $years 0 }}
+    {{ $landing := eq . $directory }}
+    {{ $year := cond $landing $current . }}
+    {{ $archiveHeading := cond (eq $year $current) "Previous academic years" "Academic years" }}
+    <div class="seminar-columns">
+      <div>
+        <header class="seminar-heading">
+          <h2 id="center-events-heading">Center Events</h2>
+          {{ if $landing }}<p>{{ $year.Title }}</p>{{ end }}
+          {{ if gt (len $years) 1 }}
+            <a class="seminar-archive-jump" href="#seminar-archive-title">{{ $archiveHeading }} <span class="hub-arrow" aria-hidden="true">↓</span></a>
+          {{ end }}
+        </header>
+        {{ with $year.Params.events }}
+          {{/* A month sorts after its known days. A label without a known month sorts last. */}}
+          {{ $rows := slice }}
+          {{ range . }}
+            {{ $key := .sort_month | default "" }}
+            {{ with .date }}{{ $key = time.Format "2006-01-02" . }}{{ end }}
+            {{ $rows = $rows | append (dict "key" $key "event" .) }}
+          {{ end }}
+          <ol class="seminar-list center-event-list" role="list">
+            {{ range sort $rows "key" "desc" }}{{ partial "center-event.html" .event }}{{ end }}
+          </ol>
+        {{ else }}
+          <p>No Center Events have been listed for this academic year.</p>
+        {{ end }}
+      </div>
+      {{ partial "schedule-archive.html" (dict "terms" $years "selected" $year "current" $current "series" $directory "heading" $archiveHeading "landingFragment" "#center-events") }}
+    </div>
+  {{ else }}
+    <h2 id="center-events-heading">Center Events</h2>
+    <p>No Center Events have been listed yet.</p>
+  {{ end }}
+</section>

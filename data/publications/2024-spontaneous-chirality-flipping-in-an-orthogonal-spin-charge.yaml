@@ -1,0 +1,21 @@
+title: Spontaneous chirality flipping in an orthogonal spin-charge ordered topological magnet
+authors: H. Miao, J. Bouaziz, G. Fabbris, W. R. Meier, F. Z. Yang, H. X. Li, C. Nelson, E. Vescovo, S.
+  Zhang, A. D. Christianson, H. N. Lee, **Yang Zhang**, **Cristian D. Batista**, and S. Blügel
+journal: Physical Review X
+year: 2024
+doi: 10.1103/PhysRevX.14.011053
+irgs:
+- irg-1
+order: 50
+volume_pages: 14, 011053
+summary: This paper reports experimental evidence for spontaneous chirality flipping in the topological
+  magnet EuAl<sub>4</sub>, where spin density waves and charge density waves are strongly coupled. Using
+  circular dichroism of Bragg peaks in resonant magnetic X-ray scattering, the authors show that the chirality
+  of a helical spin density wave flips through a first-order phase transition as temperature changes.
+  This supports IRG 1’s focus on quantum materials by revealing how spin, charge, lattice, and topological
+  degrees of freedom can combine to produce switchable emergent behavior.
+image: assets/publications/2024-spontaneous-chirality-flipping-in-an-orthogonal-spin-charge-thumb.png
+image_alt: Circular-dichroism resonant x-ray magnetic scattering geometry and temperature-dependent measurements
+  showing chirality sign reversal in EuAl4 between 9 K and 11 K.
+image_full: assets/publications/2024-spontaneous-chirality-flipping-in-an-orthogonal-spin-charge.png
+figure_caption: Temperature-driven chirality flipping in the spin-charge ordered topological magnet EuAl<sub>4</sub>.

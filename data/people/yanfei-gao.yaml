@@ -1,0 +1,18 @@
+name: Yanfei Gao
+portrait: assets/portraits/yanfei-gao.jpg
+email: ygao7@utk.edu
+website: https://tickle.utk.edu/mse/faculty/yanfei-gao/
+homepage:
+  order: 30
+  directory: leadership
+  description: ECOR Director
+groups:
+- directory: leadership-ecor
+  order: 10
+  positions:
+  - Education, Community, Outreach & Recruitment (ECOR) Director
+  - Professor and Associate Department Head of Materials Science and Engineering
+- directory: investigators-2
+  order: 80
+  positions:
+  - UTK-MRSEC IRG 2 Investigator

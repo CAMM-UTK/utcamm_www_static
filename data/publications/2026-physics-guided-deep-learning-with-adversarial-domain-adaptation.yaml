@@ -1,0 +1,18 @@
+title: 'Physics-guided deep learning with adversarial domain adaptation: Applications to STM image denoising'
+authors: J. Xie, **Wonhee Ko**, **Rui-Xing Zhang**, and B. Yao
+journal: Journal of Applied Physics
+year: 2026
+doi: 10.1063/5.0316661
+irgs:
+- irg-1
+order: 40
+volume_pages: 139, 144303
+summary: This paper introduces PDA-Net, a physics-guided deep learning framework for denoising scanning
+  tunneling microscopy (STM) images without paired clean and noisy experimental data. By using simulated
+  STM images and adversarial domain adaptation to improve real STM image quality, the work contributes
+  to IRG 1’s focus on data-driven tools for interpreting quantum material properties.
+image: assets/publications/2026-physics-guided-deep-learning-with-adversarial-domain-adaptation-thumb.png
+image_alt: Grid comparing raw experimental scanning tunneling microscopy images in the top row with denoised
+  outputs from CycleGAN variants and PDA-Net below.
+image_full: assets/publications/2026-physics-guided-deep-learning-with-adversarial-domain-adaptation.png
+figure_caption: Input scanning tunneling microscopy images compared with PDA-Net denoising results.

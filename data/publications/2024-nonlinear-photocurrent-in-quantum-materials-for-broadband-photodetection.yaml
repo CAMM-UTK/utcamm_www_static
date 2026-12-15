@@ -1,0 +1,19 @@
+title: Nonlinear photocurrent in quantum materials for broadband photodetection
+authors: Y. Shen, L. Primeau, J. Li, T.-D. Nguyen, **David Mandrus**, Y. C. Lin, and **Yang Zhang**
+journal: Progress in Quantum Electronics
+year: 2024
+doi: 10.1016/j.pquantelec.2024.100535
+irgs:
+- irg-1
+order: 40
+volume_pages: 97, 100535
+summary: This review highlights advances in nonlinear photocurrents in topological quantum materials and
+  their use in fast, sensitive, broadband photodetection without conventional p–n junctions. The work
+  connects to IRG 1 quantum-device goals and supports future artificial intelligence-guided identification
+  of promising material systems.
+image: assets/publications/2024-nonlinear-photocurrent-in-quantum-materials-for-broadband-photodetection-thumb.png
+image_alt: Comparison plots of room-temperature detectivity versus frequency and response time for topological
+  quantum-material photodetectors.
+image_full: assets/publications/2024-nonlinear-photocurrent-in-quantum-materials-for-broadband-photodetection.png
+figure_caption: Broadband photodetection detectivity and response speed of topological quantum materials
+  compared with conventional detectors.

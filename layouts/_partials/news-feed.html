@@ -1,0 +1,55 @@
+{{ $page := .page }}
+{{ $landing := site.GetPage "/pages/6032-new-news" }}
+{{ $years := .stories.GroupByDate "2006" "desc" }}
+<div class="site-width news-archive-layout"{{ if eq $page $landing }} id="news-top"{{ end }}>
+  <section class="news-feed" id="latest-news" aria-labelledby="news-feed-heading">
+    <div class="news-feed-heading">
+      <h2 id="news-feed-heading">Latest stories</h2>
+      {{ if eq $page $landing }}
+        <a class="seminar-archive-jump" href="#featured-topics">Browse by topic{{ if gt (len $years) 1 }} or year{{ end }} <span class="hub-arrow" aria-hidden="true">↓</span></a>
+      {{ end }}
+    </div>
+    {{ range $years }}
+      <section class="news-year" aria-labelledby="news-{{ .Key }}">
+        <h3 id="news-{{ .Key }}">{{ .Key }}</h3>
+        <ol class="news-stories" role="list">
+          {{ range .Pages }}
+            <li>
+              <article class="news-story{{ with .Params.image.src }} news-story-illustrated{{ end }}">
+                <div>
+                  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2" }}</time>
+                  <h4><a class="action-link" href="{{ path.Base .RelPermalink }}">{{ .Title }}</a></h4>
+                  {{ with .Summary }}<p>{{ . | plainify }}</p>{{ end }}
+                </div>
+                {{ with .Params.image }}{{ if .src }}<img{{ if .portrait }} class="news-headshot"{{ end }} src="{{ .src }}" alt="{{ .alt }}" loading="lazy">{{ end }}{{ end }}
+              </article>
+            </li>
+          {{ end }}
+        </ol>
+      </section>
+    {{ else }}
+      <p>No stories have been published here yet.</p>
+    {{ end }}
+  </section>
+  <aside class="news-browse">
+    <nav class="seminar-archive" id="featured-topics" aria-labelledby="news-topics-title">
+      <h2 id="news-topics-title">Browse by topic</h2>
+      <ul>
+        {{ if ne $page $landing }}
+          <li><a href="{{ path.Base $landing.RelPermalink }}">All CAMM news <span class="hub-arrow" aria-hidden="true">→</span></a></li>
+        {{ end }}
+        {{ range partial "news-topic-pages.html" (dict "stories" .allStories "current" $page) }}
+          <li><a href="{{ path.Base .RelPermalink }}"{{ if eq . $page }} aria-current="page"{{ end }}>
+            {{ strings.TrimPrefix "News archive · " .LinkTitle }} <span class="hub-arrow" aria-hidden="true">→</span>
+          </a></li>
+        {{ end }}
+      </ul>
+    </nav>
+    {{ if gt (len $years) 1 }}
+      <nav class="seminar-archive news-year-nav" aria-labelledby="news-year-title">
+        <h2 id="news-year-title">Browse by year</h2>
+        <ul>{{ range $years }}<li><a href="#news-{{ .Key }}">{{ .Key }}</a></li>{{ end }}</ul>
+      </nav>
+    {{ end }}
+  </aside>
+</div>

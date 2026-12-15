@@ -1,0 +1,34 @@
+{{ define "main" }}
+<div class="site-width seed-projects">
+  {{ with .Content }}<div class="seed-projects-intro">{{ . }}</div>{{ end }}
+  <div class="seed-projects-grid">
+    {{ range (where site.RegularPages "Section" "seed-projects").ByWeight }}
+      {{ $heading := .Params.short_title | default .Title }}
+      <article class="seed-project" id="{{ .File.ContentBaseName }}">
+        <h2>{{ $heading }}</h2>
+        <p class="seed-project-byline">
+          {{ with .Params.investigators }}<strong>{{ delimit . ", " " and " }}</strong>{{ end }}
+          {{ with .Params.irg }}<span>{{ . }}</span>{{ end }}
+        </p>
+        {{ with .Params.image }}
+          {{ if .src }}
+            <figure>
+              <img src="{{ .src }}" alt="{{ .alt }}" loading="lazy">
+              {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+            </figure>
+          {{ end }}
+        {{ end }}
+        {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+        {{ if or (ne $heading .Title) .Content .Keywords }}
+          <details>
+            <summary aria-label="Project details for {{ $heading }}">Project details</summary>
+            {{ if ne $heading .Title }}<p><strong>Project title</strong><br>{{ .Title }}</p>{{ end }}
+            {{ .Content }}
+            {{ with .Keywords }}<p class="seed-project-methods">{{ delimit . " · " }}</p>{{ end }}
+          </details>
+        {{ end }}
+      </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

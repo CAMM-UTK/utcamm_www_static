@@ -1,0 +1,6 @@
+{{- $label := .label -}}
+{{- if not $label -}}
+  {{- $target := site.GetPage (printf "/pages/%s" (strings.TrimSuffix ".html" .url)) -}}
+  {{- with $target }}{{ $label = .Title }}{{ else }}{{ errorf "Site index link %q needs a target page or a custom label" .url }}{{ end -}}
+{{- end -}}
+<a href="{{ .url }}">{{ $label }}</a>

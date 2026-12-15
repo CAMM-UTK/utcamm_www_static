@@ -1,0 +1,9 @@
+name: Maik Lang
+portrait: assets/wp-content/uploads/2023/12/Lang-Maik-214x300.jpg
+email: mlang2@utk.edu
+website: https://faculty.utk.edu/Maik.Lang
+groups:
+- directory: investigators-2
+  order: 30
+  positions:
+  - UTK-MRSEC IRG 2 Investigator

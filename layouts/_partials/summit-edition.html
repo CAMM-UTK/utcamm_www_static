@@ -1,0 +1,106 @@
+{{ $series := site.GetPage "/pages/3355-teams" }}
+{{ $editions := partial "summit-editions.html" . }}
+{{ if $editions }}
+  {{ $current := index $editions 0 }}
+  {{ $landing := eq . $series }}
+  {{ $edition := cond $landing $current . }}
+  {{ $info := $edition.Params }}
+  {{ $archiveHeading := cond (eq $edition $current) "Previous summits" "Summit archive" }}
+  <div class="site-width seminar-columns summit-top">
+    <header class="summit-header">
+      <div class="summit-header-copy">
+        {{ if and $landing $info.headline }}<p class="summit-name">{{ $edition.Title }}</p>{{ end }}
+        <h2>{{ $info.headline | default $edition.Title }}</h2>
+        {{ with $info.start_date }}
+          {{ $start := . }}
+          {{ $end := $info.end_date }}
+          <p class="summit-dates">
+            {{- if and $end (ne (time.Format "2006-01-02" $start) (time.Format "2006-01-02" $end)) -}}
+              {{- $sameYear := eq (time.Format "2006" $start) (time.Format "2006" $end) -}}
+              {{- $sameMonth := eq (time.Format "2006-01" $start) (time.Format "2006-01" $end) -}}
+              <time datetime="{{ time.Format "2006-01-02" $start }}">{{ time.Format (cond $sameYear "January 2" "January 2, 2006") $start }}</time>–<time datetime="{{ time.Format "2006-01-02" $end }}">{{ time.Format (cond $sameMonth "2, 2006" "January 2, 2006") $end }}</time>
+            {{- else -}}
+              <time datetime="{{ time.Format "2006-01-02" $start }}">{{ time.Format "January 2, 2006" $start }}</time>
+            {{- end -}}
+          </p>
+        {{ end }}
+        {{ with $info.venue }}<p>{{ . }}</p>{{ end }}
+        {{ if or $info.address $info.city }}
+          <p class="summit-address">{{ with $info.address }}{{ . }}{{ if $info.city }}, {{ end }}{{ end }}{{ $info.city }}</p>
+        {{ end }}
+        {{ $lastDay := or $info.end_date $info.start_date }}
+        {{ $registrationOpen := false }}
+        {{ if and $info.registration_url $lastDay }}
+          {{ $closing := (time.AsTime (time.Format "2006-01-02" $lastDay) "America/New_York").AddDate 0 0 1 }}
+          {{ $registrationOpen = now.Before $closing }}
+        {{ end }}
+        {{ if or $info.agenda $registrationOpen }}
+          <div class="summit-actions action-links">
+            {{ if $registrationOpen }}<a href="{{ $info.registration_url }}">{{ $info.registration_label | default "Register for the summit" }}</a>{{ end }}
+            {{ with $info.agenda }}<a href="{{ . }}">{{ $info.agenda_label | default "View the agenda" }}</a>{{ end }}
+          </div>
+        {{ end }}
+        {{ if gt (len $editions) 1 }}<a class="seminar-archive-jump" href="#seminar-archive-title">{{ $archiveHeading }} <span class="hub-arrow" aria-hidden="true">↓</span></a>{{ end }}
+      </div>
+      {{ with $info.poster }}
+        <a class="summit-poster" href="{{ . }}" aria-label="View the full {{ $edition.Title }} poster">
+          <img src="{{ . }}" alt="{{ $info.poster_alt | default (printf "%s poster" $edition.Title) }}">
+        </a>
+      {{ end }}
+    </header>
+    <div class="summit-sidebar">
+      {{ partial "schedule-archive.html" (dict "terms" $editions "selected" $edition "current" $current "series" $series "heading" $archiveHeading) }}
+      {{ with $series.Params.top_logo }}<img class="summit-wordmark" src="{{ .image }}" alt="{{ .alt }}">{{ end }}
+    </div>
+  </div>
+
+  <div class="camm-body summit-content">
+    {{ with $edition.Content }}<div class="summit-intro">{{ . }}</div>{{ else }}{{ with $info.overview }}<p class="body-lead">{{ . }}</p>{{ end }}{{ end }}
+    {{ with $info.overview_cards }}
+      <div class="body-grid summit-overview">
+        {{ range . }}
+          <article>
+            {{ with .label }}<p class="body-label">{{ . }}</p>{{ end }}
+            <h2>{{ .heading }}</h2>
+            {{ with .description }}{{ $edition.RenderString (dict "display" "block") . }}{{ end }}
+          </article>
+        {{ end }}
+      </div>
+    {{ end }}
+    {{ with $info.sections }}
+      <section class="summit-program">
+        <h2>Program details</h2>
+        {{ range . }}
+          <details{{ if eq (len $info.sections) 1 }} open{{ end }}>
+            <summary>{{ or .label .heading }}</summary>
+            {{ if and .label .heading }}<p class="body-lead">{{ .heading }}</p>{{ end }}
+            {{ with .cards }}
+              <div class="body-grid">
+                {{ range . }}
+                  <article>
+                    <h3>{{ .heading }}</h3>
+                    {{ with .description }}{{ $edition.RenderString (dict "display" "block") . }}{{ end }}
+                  </article>
+                {{ end }}
+              </div>
+            {{ end }}
+          </details>
+        {{ end }}
+      </section>
+    {{ end }}
+    {{ $gallery := $info.gallery }}
+    {{ if and (eq $edition $current) (not $gallery.photos) }}{{ $gallery = $series.Params.gallery }}{{ end }}
+    {{ with $gallery.photos }}
+      <section class="summit-gallery">
+        {{ with $gallery.label }}<p class="body-label">{{ . }}</p>{{ end }}
+        <h2>{{ $gallery.heading | default "Summit photos" }}</h2>
+        <div class="summit-gallery-grid">
+          {{ range . }}<a href="{{ .image }}"><img src="{{ .image }}" alt="{{ .alt }}" loading="lazy"></a>{{ end }}
+        </div>
+      </section>
+    {{ end }}
+    {{ with $series.Params.bottom_logo }}<img class="summit-bottom-logo" src="{{ .image }}" alt="{{ .alt }}" loading="lazy">{{ end }}
+  </div>
+{{ else }}
+  <p class="site-width">Summit details will be posted here.</p>
+{{ end }}

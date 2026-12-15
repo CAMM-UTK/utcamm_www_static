@@ -1,0 +1,22 @@
+title: Validation of Profilometry-based Indentation Plastometry (PIP) testing for rapid qualification
+  of Electron Beam-Powder-Bed Fusion (EB-PBF) with Ti–6Al–4V builds
+authors: A. T. Wood, S. Puplampu, K. McNulty, B. H. Jared, S. Babu, and **Dayakar Penumadu**
+journal: Advanced Engineering Materials
+year: 2026
+doi: 10.1002/adem.202502047
+irgs:
+- irg-2
+order: 110
+volume_pages: e202502047
+summary: This paper validates profilometry-based indentation plastometry as a faster method for evaluating
+  mechanical properties in Ti–6Al–4V components made by electron beam-powder bed fusion. By connecting
+  rapid mechanical testing with multiscale characterization and high-temperature property measurements,
+  the work contributes to IRG 2’s focus on efficient qualification of advanced materials for demanding
+  manufacturing and extreme-environment applications.
+image: assets/publications/2026-validation-of-profilometry-based-indentation-plastometry-pip-testing-thumb.png
+image_alt: Nominal stress versus nominal strain curves comparing profilometry-based indentation plastometry
+  across three build orientations at room temperature and 600 degrees Celsius with room-temperature tensile
+  tests of EB-PBF Ti-6Al-4V.
+image_full: assets/publications/2026-validation-of-profilometry-based-indentation-plastometry-pip-testing.png
+figure_caption: Comparison of profilometry-based indentation plastometry and tensile stress–strain curves
+  for EB-PBF Ti–6Al–4V at room temperature and 600 °C.

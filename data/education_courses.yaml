@@ -1,0 +1,33 @@
+heading: University courses
+intro: Explore machine learning and statistical physics through courses taught by CAMM investigators at UT Knoxville.
+catalog:
+  label: Browse the UT Knoxville course catalogs
+  url: https://registrar.utk.edu/calendars-and-catalog/
+courses:
+  - code: MSE 404/504
+    title: Machine Learning & AI for Materials Science
+    instructor: Sergei V. Kalinin
+    summary: Students work with materials data and study how models can guide experiments. The two offerings cover topics from principal component analysis and language models to Bayesian optimization and autonomous laboratories.
+    image: assets/courses/mse-404-504.webp
+    materials:
+      - label: Fall 2026 flyer
+        file: assets/courses/mse-404-504-fall-2026.pdf
+      - label: Fall 2024 flyer — From PCA to LLMs
+        file: assets/courses/mse-404-504-fall-2024.pdf
+  - code: PHYS 494/594
+    title: Introduction to Machine Learning
+    instructor: Adrian Del Maestro
+    summary: Students train neural networks to recognize patterns and explore how those methods can predict material properties and identify phase transitions.
+    image: assets/courses/phys-494-594.webp
+    credit: 'Plots cropped from the course flyer. Image credits include Florian Marquardt’s *Machine Learning for Physicists* ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).'
+    materials:
+      - label: Spring flyer
+        file: assets/courses/phys-494-594.pdf
+  - code: PHYS 642
+    title: 'Statistical Physics II: Phase Transitions & Critical Phenomena'
+    instructor: Adrian Del Maestro
+    summary: Students use models, Monte Carlo methods and renormalization group techniques to explain how matter changes phase and how it behaves near a critical point.
+    image: assets/courses/phys-642.webp
+    materials:
+      - label: Spring 2026 flyer
+        file: assets/courses/phys-642-spring-2026.pdf

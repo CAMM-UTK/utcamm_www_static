@@ -1,0 +1,9 @@
+name: Jackson W. Dendy
+portrait: assets/wp-content/uploads/2025/08/Jackson-Dendy.jpeg
+portrait_class: camm-img-pos-25
+email: jdendy@vols.utk.edu
+groups:
+- directory: scholars-1
+  order: 160
+  role: Undergraduate
+  primary_advisor: Yang Zhang

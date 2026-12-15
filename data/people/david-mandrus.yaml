@@ -1,0 +1,14 @@
+name: David Mandrus
+portrait: assets/wp-content/uploads/2024/01/Mandrus-David.jpg
+email: dmandrus@utk.edu
+website: https://mse.utk.edu/people/david-mandrus/
+groups:
+- directory: investigators-1
+  order: 60
+  positions:
+  - UTK-MRSEC IRG 1 Investigator
+- directory: seed-review
+  order: 30
+  positions:
+  - IRG 1 Representative
+  - Professor of Materials Science & Engineering

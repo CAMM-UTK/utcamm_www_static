@@ -1,0 +1,196 @@
+.camm-home, .camm-hub {
+  container-type: inline-size;
+  color: #000;
+  background: #fff;
+}
+.hub-frame {
+  width: min(90%, 82rem);
+  margin-inline: auto;
+}
+.camm-home :is(h1,h2,h3,p,ul,figure),
+.camm-hub :is(h2,h3,p,ul,figure) {
+  margin: 0;
+}
+.camm-home a, .camm-hub a {
+  color: inherit;
+  text-decoration-color: currentColor;
+  text-underline-offset: .2em;
+}
+.camm-home a:focus-visible, .camm-hub a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.camm-home :is(h1,h2,h3), .camm-hub :is(h2,h3) {
+  font-family: inherit;
+  line-height: 1.08;
+  text-wrap: balance;
+  color: inherit;
+}
+.camm-home h1 {
+  font-size: clamp(2.9rem, 5.4vw, 5.5rem);
+  font-weight: 730;
+  letter-spacing: -.06em;
+}
+.camm-home h2, .camm-hub h2 {
+  font-size: clamp(1.8rem, 3.2vw, 3.2rem);
+  font-weight: 680;
+  letter-spacing: -.048em;
+}
+.camm-home h3, .camm-hub h3 {
+  font-size: clamp(1.25rem, 2.15vw, 2rem);
+  font-weight: 650;
+  letter-spacing: -.035em;
+}
+.camm-home p, .camm-hub p { line-height: 1.6 }
+.camm-home img, .camm-hub img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+.camm-home figcaption, .camm-hub figcaption {
+  border-top: 2px solid #FF8200;
+  padding-top: .5rem;
+  font-size: .83rem;
+  color: #4B4B4B;
+  text-align: left;
+}
+.camm-home .hub-identity {
+  color: #4B4B4B;
+  font-weight: 640;
+  font-size: .95rem;
+  line-height: 1.35;
+  margin-bottom: 1.3rem;
+}
+.camm-home .hub-lede, .camm-hub .hub-lede {
+  color: #4B4B4B;
+  font-size: clamp(1.02rem, 1.32vw, 1.24rem);
+  max-width: 55ch;
+  margin-top: 1.35rem;
+}
+.hub-block { padding-block: clamp(2.7rem, 5vw, 4.8rem) }
+.hub-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+.hub-heading > a, .hub-actions > a, .hub-secondary a, .hub-footlinks a {
+  font-size: .93rem;
+  font-weight: 650;
+}
+.hub-actions, .camm-home .hub-secondary, .camm-hub .hub-secondary {
+  margin-top: 1.4rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem 1.5rem;
+}
+.camm-home .hub-button {
+  display: inline-flex;
+  gap: .9rem;
+  align-items: baseline;
+  background: #000;
+  color: #fff;
+  padding: .82rem 1.06rem;
+  text-decoration: none;
+}
+.camm-home .hub-button:hover { background: #4B4B4B }
+.hub-journal-lead {
+  display: grid;
+  grid-template-columns: minmax(0, .98fr) minmax(0, 1.02fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 6rem);
+  padding-block: clamp(2.8rem, 5.2vw, 5.75rem);
+}
+.hub-journal-lead h1 { max-width: 14ch }
+.hub-journal-lead .hub-lede { max-width: 46ch }
+.hub-journal-lead figure img { aspect-ratio: 1.22 }
+.hub-research-band {
+  background: #000;
+  color: #fff;
+}
+.hub-irgs, .hub-newsroom, .hub-feature {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+.hub-irg { margin: 0; min-width: 0 }
+.hub-irg > a {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+}
+.hub-irg > a:hover h3 { text-decoration: underline }
+.hub-irg-copy {
+  padding-top: 1rem;
+  border-top: 2px solid #FF8200;
+}
+.hub-kicker {
+  display: inline-block;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .075em;
+  margin-bottom: .6rem;
+}
+.hub-research-band .hub-kicker { color: #FF8200 }
+.hub-irg p { padding-top: .6rem; max-width: 47ch }
+.hub-paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1.3rem 2rem;
+}
+.hub-paths article { padding-top: 1.05rem; border-top: 1px solid #4B4B4B }
+.hub-paths h3 a, .hub-stories a, .hub-event h3 a { text-decoration: none }
+.hub-paths h3 a:hover, .hub-stories a:hover, .hub-event h3 a:hover { text-decoration: underline }
+.hub-paths p, .hub-event p { color: #4B4B4B; padding-top: .6rem; max-width: 48ch }
+.hub-newsroom { border-top: 1px solid #4B4B4B }
+.hub-stories, .hub-directory { list-style: none; padding: 0 }
+.hub-stories li, .hub-event {
+  border-top: 1px solid #4B4B4B;
+  padding-block: .9rem 1rem;
+}
+.hub-stories time, .hub-event time { color: #4B4B4B; font-size: .88rem }
+.hub-stories h3, .hub-event h3 { font-size: clamp(1.2rem,1.8vw,1.6rem); margin-top: .3rem }
+.hub-footlinks {
+  border-top: 1px solid #4B4B4B;
+  padding-block: 1.3rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem 1.9rem;
+}
+.hub-tools { border-block: 1px solid #4B4B4B }
+.hub-tools h2 { margin-bottom: 1rem }
+.hub-directory {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  column-gap: 2rem;
+}
+.hub-directory a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .75rem;
+  border-block-start: 1px solid #4B4B4B;
+  padding-block: .84rem;
+  text-decoration: none;
+  font-weight: 620;
+}
+.hub-directory a:hover { text-decoration: underline }
+.camm-hub .hub-index { margin-block: .75rem 2rem }
+.camm-hub .hub-feature { align-items: start }
+.camm-hub .hub-feature img, .camm-hub .hub-news-photo img { aspect-ratio: 1.75 }
+.camm-hub .hub-feature p, .camm-hub .hub-feature ul { margin-top: 1rem }
+.camm-hub .hub-newsroom h2 { margin-bottom: 1.2rem }
+.camm-hub .hub-news-photo { margin-bottom: 1rem }
+@container (max-width: 48rem) {
+  .hub-journal-lead, .hub-newsroom, .hub-feature { grid-template-columns: 1fr }
+  .hub-journal-lead figure img { aspect-ratio: 2.05 }
+  .hub-research-band .hub-irgs { gap: 1.2rem }
+}
+@container (max-width: 33rem) {
+  .hub-research-band .hub-irgs { grid-template-columns: 1fr }
+  .hub-heading { align-items: start; flex-direction: column; gap: .45rem }
+}

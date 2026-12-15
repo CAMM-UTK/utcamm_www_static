@@ -1,0 +1,9 @@
+name: Collin Kovacs
+portrait: assets/wp-content/uploads/2024/09/Collin-Kovacs.jpg
+portrait_class: camm-img-pos-25
+email: ckovacs2@vols.utk.edu
+groups:
+- directory: scholars-1
+  order: 60
+  role: Graduate
+  primary_advisor: Vasileios Maroulas

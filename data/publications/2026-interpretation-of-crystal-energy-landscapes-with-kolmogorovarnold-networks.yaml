@@ -1,0 +1,18 @@
+title: Interpretation of Crystal Energy Landscapes with Kolmogorov–Arnold Networks
+authors: G. Zu, N. Mao, C. Felser, and **Yang Zhang**
+journal: Nano Letters
+year: 2026
+doi: 10.1021/acs.nanolett.6c00039
+irgs:
+- irg-1
+order: 30
+volume_pages: 26, 5036
+summary: This paper introduces Kolmogorov–Arnold Networks as an interpretable machine-learning framework
+  for predicting crystalline properties including formation energy, band gap, and work function. By revealing
+  chemical trends connected to periodic-table patterns and quantum mechanical principles, the work contributes
+  to IRG 1’s focus on transparent, data-driven materials discovery.
+image: assets/publications/2026-interpretation-of-crystal-energy-landscapes-with-kolmogorovarnold-networks-thumb.png
+image_alt: Side-by-side periodic table heat maps comparing the primary latent component learned by the
+  Kolmogorov–Arnold network with normalized Pauling electronegativity.
+image_full: assets/publications/2026-interpretation-of-crystal-energy-landscapes-with-kolmogorovarnold-networks.png
+figure_caption: Periodic-table maps of learned chemical trends.

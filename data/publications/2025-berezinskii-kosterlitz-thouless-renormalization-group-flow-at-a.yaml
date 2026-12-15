@@ -1,0 +1,21 @@
+title: Berezinskii-Kosterlitz-Thouless Renormalization Group Flow at a Quantum Phase Transition
+authors: M. Thamm, H. Radhakrishnan, H. Barghathi, C. M. Herdman, **Arpan Biswas**, B. Rosenow, and **Adrian
+  Del Maestro**
+journal: Physical Review Letters
+year: 2025
+doi: 10.1103/4xdz-5vq7
+irgs:
+- irg-1
+order: 10
+volume_pages: 135, 116002
+summary: This paper studies the Berezinskii-Kosterlitz-Thouless (BKT) transition in the one-dimensional
+  Bose-Hubbard model, a benchmark system for low-dimensional quantum physics. By combining numerical simulations,
+  finite-size scaling, and Bayesian analysis, the work resolves earlier challenges in identifying the
+  transition’s universal scaling behavior. This supports IRG 1’s focus on computational and data-driven
+  approaches to quantum phase transitions and emergent behavior in quantum materials.
+image: assets/publications/2025-berezinskii-kosterlitz-thouless-renormalization-group-flow-at-a-thumb.png
+image_alt: Plot of renormalization-group flow parameter versus interaction strength U/J with a Gaussian
+  process fit identifying the critical interaction strength Uc/J = 3.276.
+image_full: assets/publications/2025-berezinskii-kosterlitz-thouless-renormalization-group-flow-at-a.png
+figure_caption: Scaling analysis used to identify the critical interaction strength for the Berezinskii-Kosterlitz-Thouless
+  transition.

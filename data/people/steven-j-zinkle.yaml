@@ -1,0 +1,17 @@
+name: Steven J. Zinkle
+portrait: assets/wp-content/uploads/2023/12/Zinkle-Steven.jpg
+email: szinkle@utk.edu
+website: https://zrg.utk.edu/
+groups:
+- directory: leadership-irg-2
+  order: 10
+  positions:
+  - UTK-MRSEC Technical Director
+  - UTK-MRSEC IRG 2 Lead
+  - Governor’s Chair for Nuclear Materials, Professor
+- directory: investigators-2
+  order: 110
+  name: Steve Zinkle
+  positions:
+  - UTK-MRSEC IRG 2 Lead & Investigator
+  - Research Theme 3 Lead

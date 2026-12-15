@@ -1,0 +1,21 @@
+title: 'POLARIS: perovskite optimization using LLM-assisted refinement and intelligent screening'
+authors: J. Marshall, S. L. Sanchez, R. Desai, E. Foadian, U. Pratiush, A. Mannodi-Kanakkithodi, **Sergei
+  V. Kalinin**, and **Mahshid Ahmadi**
+journal: Digital Discovery
+year: 2026
+doi: 10.1039/D5DD00378D
+irgs:
+- irg-2
+order: 130
+volume_pages: 5, 1765–1782
+summary: This paper presents POLARIS, a reproducible pipeline that combines literature mining, large language
+  model (LLM)-assisted data extraction, molecular graph generation, and uncertainty-aware predictive modeling
+  to identify organic spacer cations for two-dimensional halide perovskites. By turning fragmented literature
+  into structured, actionable design data, the work contributes to IRG 2’s focus on AI-enabled materials
+  discovery and screening workflows for advanced functional materials.
+image: assets/publications/2026-polaris-perovskite-optimization-using-llm-assisted-refinement-and-thumb.jpg
+image_alt: POLARIS schematic linking large-language-model literature mining and deep-kernel learning for
+  perovskite spacer selection with high-throughput synthesis and autonomous machine-learning analysis.
+image_full: assets/publications/2026-polaris-perovskite-optimization-using-llm-assisted-refinement-and.jpg
+figure_caption: Large-language-model-assisted data mining and deep-kernel learning workflow for perovskite
+  spacer discovery.

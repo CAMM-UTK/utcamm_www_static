@@ -1,0 +1,9 @@
+name: Yajie Zhao
+portrait: assets/portraits/yajie-zhao.jpg
+portrait_class: camm-img-pos-25
+email: yzhao65@utk.edu
+groups:
+- directory: scholars-2
+  order: 40
+  role: Postdoc
+  primary_advisor: Zinkle

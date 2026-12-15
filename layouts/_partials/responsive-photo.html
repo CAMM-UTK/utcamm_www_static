@@ -1,0 +1,29 @@
+{{- with .image.src -}}
+{{- $src := . -}}
+{{- $candidates := slice -}}
+{{- $width := 0 -}}
+{{- $height := 0 -}}
+{{- $url := urls.Parse $src -}}
+{{- if and (not $url.Scheme) (not $url.Host) -}}
+  {{- with resources.Get (path.Join "thumbnails" $url.Path) -}}
+    {{- if in (slice "image/jpeg" "image/png" "image/webp") .MediaType.Type -}}
+      {{- $photo := .Filter images.AutoOrient -}}
+      {{- with $.cropRatio -}}
+        {{- $w := math.Max 1 (math.Min $photo.Width (mul $photo.Height .)) -}}
+        {{- $h := math.Max 1 (math.Min $photo.Height (div $photo.Width .)) -}}
+        {{- $photo = $photo.Crop (printf "%dx%d Center" (int $w) (int $h)) -}}
+      {{- end -}}
+      {{- $width = $photo.Width -}}
+      {{- $height = $photo.Height -}}
+      {{- range (default (slice 320 480 768 960 1280 1600) $.widths) -}}
+        {{- $copy := $photo.Resize (printf "%dx webp q82" (int (math.Min . $width))) -}}
+        {{- $path := strings.TrimPrefix (relURL "") $copy.RelPermalink -}}
+        {{- $candidates = $candidates | append (printf "%s %dw" $path $copy.Width) -}}
+        {{- if le . 960 }}{{ $src = $path }}{{ end -}}
+        {{- if ge . $width }}{{ break }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<img {{ if $.priority }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} src="{{ $src }}" alt="{{ $.image.alt }}"{{ with $.position }} style="object-position: {{ . | safeCSS }}"{{ end }}{{ with $candidates }} srcset="{{ delimit . ", " }}" sizes="{{ $.sizes }}" width="{{ $width }}" height="{{ $height }}"{{ end }}>
+{{- end -}}

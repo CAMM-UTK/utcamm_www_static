@@ -1,0 +1,22 @@
+title: Persistence of small polarons into the superconducting doping range of Ba<sub>1−x</sub>K<sub>x</sub>BiO<sub>3</sub>
+authors: M. Naamneh, E. C. O’Quinn, E. Paris, D. McNally, Y. Tseng, W. R. Pudelko, D. J. Gawryluk, J.
+  Shamblin, B. Cohen-Stead, M. Shi, M. Radovic, **Maik Lang**, T. Schmitt, **Steven Johnston**, and N.
+  C. Plumb
+journal: Physical Review Research
+year: 2025
+doi: 10.1103/s3p1-cy1s
+irgs:
+- irg-1
+- irg-2
+order: 190
+volume_pages: 7, 043082
+summary: This paper investigates how small polarons persist into the superconducting doping range of Ba<sub>1−x</sub>K<sub>x</sub>BiO<sub>3</sub>.
+  By combining resonant inelastic X-ray scattering, neutron total scattering, and modeling, the authors
+  show that short-range breathing distortions and strong electron–phonon coupling remain present in the
+  superconducting regime. This supports CAMM’s broader materials discovery goals by connecting local lattice
+  distortions, electron–phonon interactions, and superconducting behavior.
+image: assets/publications/2025-persistence-of-small-polarons-into-the-superconducting-doping-thumb.png
+image_alt: Doping–temperature phase diagram of Ba1-xKxBiO3 alongside schematics of long-range ordered
+  and disordered local oxygen breathing distortions.
+image_full: assets/publications/2025-persistence-of-small-polarons-into-the-superconducting-doping.png
+figure_caption: Local lattice distortions and electron–phonon coupling in doped Ba<sub>1−x</sub>K<sub>x</sub>BiO<sub>3</sub>.

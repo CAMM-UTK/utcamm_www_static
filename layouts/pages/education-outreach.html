@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="site-width journal-section-feature">{{ partial "landing-hero.html" . }}</div>
+<div class="education-page site-width">
+  <section class="education-section" aria-labelledby="education-programs">
+    <h2 id="education-programs">{{ .Params.programs_heading }}</h2>
+    <div class="education-pathways">
+      {{ range .Params.programs }}
+        <article class="education-pathway">
+          {{ with .image }}{{ partial "responsive-photo.html" (dict "image" . "sizes" "(max-width: 48rem) 94vw, (max-width: 80rem) 30vw, 25rem") }}{{ end }}
+          <h3>{{ .title }}</h3>
+          <p>{{ .description }}</p>
+          <ul class="education-links">
+            {{ range .links }}<li><a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a></li>{{ end }}
+          </ul>
+        </article>
+      {{ end }}
+    </div>
+  </section>
+  <section class="education-section" aria-labelledby="education-impact">
+    <h2 id="education-impact">{{ .Params.impact_heading }}</h2>
+    <p>{{ .Params.impact_note }}</p>
+    {{ partial "education-metrics.html" .Params.metrics }}
+    {{ .Content }}
+  </section>
+</div>
+{{ end }}

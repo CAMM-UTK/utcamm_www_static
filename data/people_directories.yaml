@@ -1,0 +1,13 @@
+directories:
+  - id: leadership
+    title: Leadership
+    url: 2794-leadership.html
+  - id: investigators
+    title: Investigators
+    url: 2758-pi.html
+  - id: scholars
+    title: Scholars
+    url: 1832-scholars.html
+  - id: boards
+    title: Advisory Boards
+    url: 2418-advisory-boards.html

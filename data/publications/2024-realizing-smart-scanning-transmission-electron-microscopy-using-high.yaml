@@ -1,0 +1,19 @@
+title: Realizing smart scanning transmission electron microscopy using high performance computing
+authors: U. Pratiush, A. Houston, **Sergei V. Kalinin**, and G. Duscher
+journal: Review of Scientific Instruments
+year: 2024
+doi: 10.1063/5.0225401
+irgs:
+- irg-2
+order: 70
+volume_pages: 95, 103701
+summary: This publication reports the integration of machine-learning algorithms into a scanning transmission
+  electron microscopy (STEM) and electron energy loss spectroscopy framework. The autonomous and active-learning
+  approach directly supports IRG 2 characterization goals involving advanced microscopy and high-performance
+  computing.
+image: assets/publications/2024-realizing-smart-scanning-transmission-electron-microscopy-using-high-thumb.png
+image_alt: Architecture diagram connecting a scanning transmission electron microscope computer to a remote
+  high-performance computing system running Python and machine-learning models.
+image_full: assets/publications/2024-realizing-smart-scanning-transmission-electron-microscopy-using-high.png
+figure_caption: Server–client–algorithm framework connecting scanning transmission electron microscopy
+  with high-performance computing.

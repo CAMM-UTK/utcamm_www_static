@@ -1,0 +1,77 @@
+{{ define "main" }}
+{{ $sections := .Params.sections }}
+<div class="camm-body event-directory-lead" id="events-top">
+  {{ with $sections.recurring }}
+    <section id="recurring-events" aria-labelledby="recurring-heading">
+      <h2 id="recurring-heading">{{ .heading }}</h2>
+      <div class="directory-recurring-grid">
+        {{ range $event := .events }}
+          <article class="directory-recurring-card">
+            <h3>{{ .title }}</h3>
+            <div class="directory-recurring-meta">
+              {{ with .cadence }}<strong>{{ . }}</strong>{{ end }}
+              {{ with .time }}<span>{{ . }}</span>{{ end }}
+              {{ with .location }}<span>{{ . }}</span>{{ end }}
+            </div>
+            {{ with .description }}<p>{{ . }}</p>{{ end }}
+            {{ with .tags }}<p class="directory-tags">{{ delimit . " · " }}</p>{{ end }}
+            {{ with .link }}<p><a class="action-link" href="{{ . }}">{{ $event.link_text | default . }}</a></p>{{ end }}
+            {{ with .contact_email }}
+              <p class="directory-contact">Contact {{ with $event.contact_name }}{{ . }} at {{ end }}<a href="mailto:{{ . }}">{{ . }}</a></p>
+            {{ end }}
+          </article>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+
+  {{ with $sections.irg_schedules }}
+    <nav class="directory-irg" id="weekly-events" aria-labelledby="irg-schedules-heading">
+      <h2 id="irg-schedules-heading">{{ .heading }}</h2>
+      <ul class="directory-irg-list">
+        {{ range .links }}
+          <li>
+            <a class="action-link" href="{{ .url }}">{{ .label }}</a>
+            {{ with .description }}<p>{{ . }}</p>{{ end }}
+          </li>
+        {{ end }}
+      </ul>
+    </nav>
+  {{ end }}
+  <section id="about-events">
+    {{ with $sections.events_support_research_community_student_training_outreach }}
+      <header>
+        <p class="body-label">{{ .label }}</p>
+        <h2>{{ .heading }}</h2>
+      </header>
+    {{ end }}
+    <div class="camm-about-events-grid body-grid">
+      <article class="camm-about-events-card">{{ .Content }}</article>
+      {{ range slice $sections.camm_students_and_researchers_gathered_during_a $sections.a_dog_visiting_camm_students_and_researchers }}
+        <figure class="camm-about-events-image">
+          {{ with .image }}<img loading="lazy" src="{{ .src }}" alt="{{ .alt }}">{{ end }}
+          {{ with .caption }}<figcaption>{{ $.RenderString . }}</figcaption>{{ end }}
+        </figure>
+      {{ end }}
+      <article class="camm-about-events-card camm-about-events-card-gray">
+        {{ with $sections.training_outreach_and_professional_development.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+      </article>
+    </div>
+  </section>
+</div>
+
+{{ partial "center-event-year.html" . }}
+
+<div class="camm-body">
+  {{ with $sections.interested_in_getting_involved }}
+    <section id="event-contact">
+      {{ with .label }}<p class="body-label">{{ . }}</p>{{ end }}
+      <h2>{{ .heading }}</h2>
+      <div class="camm-contact-box">
+        {{ with .body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+      </div>
+    </section>
+  {{ end }}
+
+</div>
+{{ end }}

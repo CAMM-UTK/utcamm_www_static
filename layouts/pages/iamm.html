@@ -1,0 +1,19 @@
+{{ define "main" }}
+<div class="site-width journal-landing">
+  {{ with .Params.sections.opening_photo.image }}
+  <figure class="about-feature-media iamm-aerial">
+    <img src="{{ .src }}" alt="{{ .alt }}" fetchpriority="high">
+    {{ with $.Params.sections.opening_photo.caption }}<figcaption>{{ $.RenderString . }}</figcaption>{{ end }}
+  </figure>
+  {{ end }}
+  <section class="about-section-head">{{ .Content }}</section>
+<div class="journal-participate">
+<section>
+{{ with $.Params.sections.work_in_the_shared_labs.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</section>
+<section>
+{{ with $.Params.sections.visit_cherokee_farm.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</section>
+</div>
+</div>
+{{ end }}

@@ -1,0 +1,11 @@
+{{- $src := . -}}
+{{- $url := urls.Parse $src -}}
+{{- if and (not $url.Scheme) (not $url.Host) -}}
+  {{- with resources.Get (path.Join "thumbnails" $url.Path) -}}
+    {{- if in (slice "image/jpeg" "image/png" "image/webp") .MediaType.Type -}}
+      {{- $thumbnail := .Filter images.AutoOrient (images.Process "fit 320x480 webp q82") -}}
+      {{- $src = strings.TrimPrefix (relURL "") $thumbnail.RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $src -}}

@@ -1,0 +1,21 @@
+title: Superhard refractory high-entropy diborides
+authors: M. D. Hossain, N. S. McIlwaine, N. O. Marquez-Rios, A. C. Feltrin, V. Chawla, R. A. Mayonovic,
+  W. G. Fahrenholtz, **Dayakar Penumadu**, E. Zurek, D. W. Brenner, D. E. Wolfe, S. Divilov, H. Eckert,
+  S. Curtarolo, and J.-P. Maria
+journal: Physical Review Materials
+year: 2026
+doi: 10.1103/hqlp-dcvl
+irgs:
+- irg-2
+order: 120
+volume_pages: 10, 033604
+summary: This paper shows that valence electron concentration (VEC) can be used to predict bonding and
+  hardness in high-entropy diborides, identifying a VEC of 10.0 per formula unit as the point where these
+  materials become superhard. By combining first-principles calculations with experimental synthesis and
+  mechanical characterization, the work contributes to IRG 2’s focus on designing advanced ceramics with
+  strong thermomechanical performance for extreme environments.
+image: assets/publications/2026-superhard-refractory-high-entropy-diborides-thumb.png
+image_alt: Measured Knoop, Vickers, and Berkovich hardness of high-entropy diboride thin films compared
+  with reference ceramics and theoretical predictions as a function of valence electron concentration.
+image_full: assets/publications/2026-superhard-refractory-high-entropy-diborides.png
+figure_caption: Hardness of high-entropy diborides as a function of valence electron concentration.

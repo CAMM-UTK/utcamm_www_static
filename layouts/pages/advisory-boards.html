@@ -1,0 +1,29 @@
+{{ define "main" }}
+<div class="camm-body">
+<div class="wp-block-group camm-advisory-page">
+<section class="camm-advisory-intro">
+<p class="camm-section-label body-label">{{ with $.Params.sections.page_details.label }}{{ $.RenderString . }}{{ end }}</p>
+<div aria-hidden="true" class="camm-orange-rule"></div>
+{{ $.Content }}
+</section>
+<section class="camm-advisory-section" id="external-scientific-advisory-board">
+<div class="camm-advisory-section-header">
+<p class="camm-section-label body-label">{{ with $.Params.sections.external_scientific_advisory_board.label }}{{ $.RenderString . }}{{ end }}</p>
+{{ with $.Params.sections.external_scientific_advisory_board.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</div>
+<div class="camm-advisory-card-list body-people">
+{{ partial "people-roster.html" (dict "group" "scientific-board" "style" "standard") }}
+</div>
+</section>
+<section class="camm-advisory-section" id="ecor-external-advisory-committee">
+<div class="camm-advisory-section-header">
+<p class="camm-section-label body-label">{{ with $.Params.sections.ecor_external_advisory_committee.label }}{{ $.RenderString . }}{{ end }}</p>
+{{ with $.Params.sections.ecor_external_advisory_committee.body }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+</div>
+<div class="camm-advisory-card-list body-people">
+{{ partial "people-roster.html" (dict "group" "outreach-board" "style" "standard") }}
+</div>
+</section>
+</div>
+</div>
+{{ end }}

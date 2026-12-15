@@ -1,0 +1,19 @@
+title: 'Beyond Optimization: Exploring Novelty Discovery in Autonomous Experiments'
+authors: R. Bulanadi, J. Chowdhury, H. Funakubo, M. Ziatdinov, R. Vasudevan, **Arpan Biswas**, and Y.
+  Liu
+journal: ACS Nanoscience Au
+year: 2025
+doi: 10.1021/acsnanoscienceau.5c00106
+irgs:
+- irg-1
+order: 100
+volume_pages: 6, 86–94
+summary: This paper introduces INS2ANE, an autonomous microscopy framework designed to discover novel
+  phenomena rather than only optimize a predefined target. By combining novelty scoring with strategic
+  exploration of under-sampled regions, the work contributes to IRG 1’s focus on artificial intelligence-guided
+  experimentation and discovery in complex materials systems.
+image: assets/publications/2025-beyond-optimization-exploring-novelty-discovery-in-autonomous-experiments-thumb.jpg
+image_alt: Schematic of an active-learning microscopy loop combining image patches, spectroscopy, deep-kernel
+  learning, and novelty scoring.
+image_full: assets/publications/2025-beyond-optimization-exploring-novelty-discovery-in-autonomous-experiments.jpg
+figure_caption: Autonomous microscopy workflow for novelty discovery beyond standard optimization.

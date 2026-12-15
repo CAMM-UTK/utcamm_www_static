@@ -1,0 +1,37 @@
+{{- $doiURL := "" -}}
+{{- with .doi }}{{ $doiURL = printf "https://doi.org/%s" . }}{{ end -}}
+{{- $authorLine := replace .authors "**" "" -}}
+{{- $byline := $authorLine -}}
+{{- $authors := replaceRE "\\*\\*([^*]+)\\*\\*" "<strong>$1</strong>" (.authors | htmlEscape) | safeHTML -}}
+{{- $names := split $authorLine "," -}}
+{{- if or (gt (len $names) 3) (and (gt (len $names) 1) (strings.HasSuffix (strings.TrimSuffix "." $authorLine) "et al")) -}}
+  {{- $byline = printf "%s et al." (index $names 0) -}}
+{{- else if strings.HasSuffix $byline "et al" -}}
+  {{- $byline = printf "%s." $byline -}}
+{{- end -}}
+<article class="pub-record{{ if .image }} pub-record-illustrated{{ end }}" data-pub-record data-doi="{{ or $doiURL (.title | plainify) }}">
+  <div class="pub-record-top">
+    <div class="pub-record-copy">
+      <p class="pub-venue">{{ .journal }}</p>
+      <h4 class="pub-record-title">{{ if $doiURL }}<a href="{{ $doiURL }}">{{ .title | safeHTML }}<span class="pub-doi-arrow hub-arrow" aria-hidden="true">↗</span></a>{{ else }}{{ .title | safeHTML }}{{ end }}</h4>
+      <p class="pub-byline">{{ $byline }}</p>
+    </div>
+    {{ if .image }}
+    <div class="pub-figure"><figure>
+      {{ if .image_full }}<a href="{{ .image_full }}" aria-label="Open full-size figure for {{ .title | plainify }}">{{ end }}
+      <img src="{{ .image }}" alt="{{ .image_alt | default "" }}" loading="lazy">
+      {{ if .image_full }}</a>{{ end }}
+      {{ with .figure_caption }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}
+    </figure></div>
+    {{ end }}
+  </div>
+  <details class="pub-details">
+    <summary>{{ if .summary }}Citation &amp; CAMM summary{{ else }}Full citation{{ end }}</summary>
+    <div class="pub-detail-copy">
+      <h5>Full citation</h5>
+      <p class="pub-citation">{{ $authors }}{{ if not (strings.HasSuffix $authorLine ".") }}.{{ end }} “{{ .title | safeHTML }}.” <em>{{ .journal }}</em> {{ if .citation_details }}{{ .citation_details }}{{ else }}{{ with .volume_pages }}{{ . }} {{ end }}({{ .year }}){{ end }}.{{ with $doiURL }} DOI: <a href="{{ . }}">{{ . }}</a>{{ end }}</p>
+      {{ with .summary }}<h5>How this connects to CAMM</h5><div class="pub-note"><p>{{ . | safeHTML }}</p></div>{{ end }}
+      {{ if and .figure_caption (not .image) }}<h5>Figure description</h5><p class="pub-figure-note">{{ .figure_caption | safeHTML }}</p>{{ end }}
+    </div>
+  </details>
+</article>

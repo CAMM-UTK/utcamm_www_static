@@ -1,0 +1,22 @@
+title: Universal Fabrication of Graphene/Perovskite Oxide Hybrid Heterostructures
+authors: Y. Choi, S. Lee, D. Shin, S. Sim, M. Jung, D. Wulferding, M. Kim, J. Eom, M. Mostafa, **Wonhee
+  Ko**, S. Cha, J. Hwang, H. Y. Jeong, K. K. Kim, and W. S. Choi
+journal: Small Structures
+year: 2025
+doi: 10.1002/sstr.202500613
+irgs:
+- irg-1
+order: 50
+volume_pages: '202500613'
+summary: This paper presents a transfer-free method for directly growing graphene on insulating perovskite
+  oxide substrates, avoiding the defects and complexity that can come from transferring graphene grown
+  on metals. Using atmospheric chemical vapor deposition, the authors demonstrate uniform monolayer graphene
+  growth on several oxide substrates and show that growth temperature is critical for controlling graphene
+  quality. This supports IRG 1’s focus on quantum and functional materials by advancing reproducible fabrication
+  routes for graphene/perovskite oxide heterostructures and enabling studies of interfacial electronic
+  and phonon coupling.
+image: assets/publications/2025-universal-fabrication-of-graphene-perovskite-oxide-hybrid-heterostructures-thumb.jpg
+image_alt: Scanning electron, atomic force, and cross-sectional transmission electron microscopy images
+  showing monolayer graphene grown directly on SrTiO3 and LaAlO3 substrates.
+image_full: assets/publications/2025-universal-fabrication-of-graphene-perovskite-oxide-hybrid-heterostructures.jpg
+figure_caption: Microscopy images showing monolayer graphene grown directly on perovskite oxide substrates.

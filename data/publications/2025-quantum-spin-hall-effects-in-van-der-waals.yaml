@@ -1,0 +1,21 @@
+title: Quantum spin Hall effects in van der Waals materials
+authors: J. Tang, T. S. Ding, C. Wang, N. Mao, V. Belosevich, **Yang Zhang**, X. Qian, and Q. Ma
+journal: Advanced Quantum Technologies
+year: 2025
+doi: 10.1002/qute.202500327
+irgs:
+- irg-1
+order: 110
+volume_pages: 8, e00327
+summary: This review examines quantum spin Hall effects in van der Waals materials, where exposed surfaces,
+  mechanical stacking, and moiré engineering create new opportunities to study topology, spin–orbit coupling,
+  electronic interactions, and correlated quantum states. The paper highlights material families such
+  as WTe<sub>2</sub> and TaIrTe<sub>4</sub>, along with related phases including charge density waves,
+  superconductivity, nonlinear Hall responses, and quantum anomalous Hall states. This supports IRG 1’s
+  focus on quantum materials by connecting two-dimensional topological systems with emergent electronic
+  behavior and possible future device applications.
+image: assets/publications/2025-quantum-spin-hall-effects-in-van-der-waals-thumb.jpg
+image_alt: Crystal structure and electronic band inversion diagrams for van der Waals 1T'-MX2 quantum
+  spin Hall insulators.
+image_full: assets/publications/2025-quantum-spin-hall-effects-in-van-der-waals.jpg
+figure_caption: Crystal structure and band inversion in van der Waals quantum spin Hall insulators.

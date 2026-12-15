@@ -1,0 +1,14 @@
+name: Yishu Wang
+portrait: assets/portraits/yishu-wang.jpg
+email: wangyishu@utk.edu
+website: https://tickle.utk.edu/mse/faculty/yishu-wang/
+groups:
+- directory: leadership-ecor
+  order: 20
+  positions:
+  - UTK-MRSEC Education, Community, Outreach, & Recruitment (ECOR) Deputy Director
+  - Assistant Professor of Materials Science & Engineering
+- directory: investigators-1
+  order: 110
+  positions:
+  - UTK-MRSEC IRG 1 Investigator

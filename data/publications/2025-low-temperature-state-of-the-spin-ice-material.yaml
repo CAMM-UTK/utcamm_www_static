@@ -1,0 +1,21 @@
+title: 'Low-temperature state of the spin-ice material: Reverse Monte Carlo investigation'
+authors: M. M. Bermudez, R. A. Borzi, **Alan Tennant**, and S. A. Grigera
+journal: Physical Review B
+year: 2025
+doi: 10.1103/8xtq-tfx3
+irgs:
+- irg-1
+order: 80
+volume_pages: 112, 094431
+summary: This paper investigates the low-temperature magnetic state of the spin-ice material Dy<sub>2</sub>Ti<sub>2</sub>O<sub>7</sub>,
+  where neutron scattering experiments show diffuse patterns rather than the sharp Bragg peaks expected
+  for a fully ordered ground state. Using a reverse Monte Carlo approach, the authors identify compatible
+  spin configurations and examine whether short-range antiferromagnetic spin chains can help explain the
+  observed correlations. This supports IRG 1’s focus on quantum and correlated materials by using computational
+  analysis to interpret complex magnetic behavior in frustrated spin systems.
+image: assets/publications/2025-low-temperature-state-of-the-spin-ice-material-thumb.png
+image_alt: Reverse Monte Carlo diffuse neutron scattering intensity maps and residual comparisons for
+  spin-chain and monopole-free models of Dy2Ti2O7.
+image_full: assets/publications/2025-low-temperature-state-of-the-spin-ice-material.png
+figure_caption: Diffuse neutron scattering and reverse Monte Carlo analysis of the low-temperature spin-ice
+  state.

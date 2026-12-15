@@ -1,0 +1,22 @@
+title: Direct visualization of a disorder driven electronic smectic phase in nonsymmorphic square-net
+  semimetal GdSbTe
+authors: B. Venkatesan, S.-Y. Guan, J.-T. Chang, S.-B. Chiu, P.-Y. Yang, C.-C. Su, T.-R. Chang, K. Raju,
+  R. Sankar, S. Fongchaiya, M.-W. Chu, C.-S. Chang, G. Chang, H. Lin, **Adrian Del Maestro**, Y.-J. Kao,
+  and T.-M. Chuang
+journal: npj Quantum Materials
+year: 2025
+doi: 10.1038/s41535-025-00779-y
+irgs:
+- irg-1
+order: 40
+volume_pages: 10, 56
+summary: This paper reports the direct visualization of an electronic smectic phase in the nonsymmorphic
+  square-net semimetal GdSbTe. Using spectroscopic imaging–scanning tunneling microscopy, the authors
+  identify incommensurate smectic charge modulation and local unidirectional nanostructures that coexist
+  with Dirac fermions. This supports IRG 1’s focus on quantum materials by showing how disorder, electronic
+  symmetry breaking, and correlated behavior can emerge in a weakly correlated material platform.
+image: assets/publications/2025-direct-visualization-of-a-disorder-driven-electronic-smectic-thumb.jpg
+image_alt: Scanning tunneling microscopy conductance maps and Fourier transforms revealing electronic
+  liquid crystal and smectic stripe order in GdSbTe.
+image_full: assets/publications/2025-direct-visualization-of-a-disorder-driven-electronic-smectic.jpg
+figure_caption: Scanning tunneling microscopy images showing electronic liquid crystal phases in GdSbTe.

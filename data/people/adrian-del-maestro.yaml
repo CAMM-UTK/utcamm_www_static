@@ -1,0 +1,17 @@
+name: Adrian Del Maestro
+family_name: Del Maestro
+portrait: assets/wp-content/uploads/2023/08/adrian-maestro.jpg
+email: adrian.delmaestro@utk.edu
+website: https://delmaestro.org/adrian/
+groups:
+- directory: leadership-irg-1
+  order: 10
+  positions:
+  - UTK-MRSEC IRG 1 Lead
+  - Professor and Department Head of Physics & Astronomy
+  - Professor, Min H. Kao Department of Electrical Engineering & Computer Science
+- directory: investigators-1
+  order: 30
+  email: agdelma@utk.edu
+  positions:
+  - UTK-MRSEC IRG 1 Lead & Investigator

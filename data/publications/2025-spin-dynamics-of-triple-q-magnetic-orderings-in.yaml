@@ -1,0 +1,24 @@
+title: 'Spin Dynamics of Triple-q Magnetic Orderings in a Triangular Lattice: Implications for Multi-Q
+  Orderings in General Two-Dimensional Lattices'
+authors: P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, **Cristian D. Batista**,
+  and J.-G. Park
+journal: Physical Review X
+year: 2025
+doi: 10.1103/y9ly-4kld
+irgs:
+- irg-1
+order: 20
+volume_pages: 15, 031032
+summary: This paper studies how spin dynamics can distinguish topological triple-Q magnetic order from
+  more conventional single- or double-Q magnetic order in two-dimensional triangular lattice systems.
+  Using the triangular-lattice antiferromagnet Co<sub>0.325</sub>TaS<sub>2</sub>, the authors combine
+  inelastic neutron scattering with spin dynamics simulations to show that the Goldstone-mode velocities
+  are strongly anisotropic in the single-Q phase but nearly isotropic in the triple-Q phase. This supports
+  IRG 1’s focus on quantum materials by providing a diagnostic tool for identifying topological magnetic
+  order and understanding emergent spin behavior in two-dimensional materials.
+image: assets/publications/2025-spin-dynamics-of-triple-q-magnetic-orderings-in-thumb.png
+image_alt: Real-space triangular-lattice spin schematics and long-wavelength magnon dispersion cones comparing
+  anisotropic single-Q and isotropic triple-Q magnetic orders.
+image_full: assets/publications/2025-spin-dynamics-of-triple-q-magnetic-orderings-in.png
+figure_caption: Comparison of single-Q and triple-Q magnetic ordering and their long-wavelength magnon
+  profiles on a triangular lattice.

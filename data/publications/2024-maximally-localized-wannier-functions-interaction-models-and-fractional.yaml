@@ -1,0 +1,22 @@
+title: Maximally localized Wannier functions, interaction models, and fractional quantum anomalous Hall
+  effect in twisted bilayer MoTe<sub>2</sub>
+authors: C. Xu, J. Li, Y. Xu, Z. Bi, and **Yang Zhang**
+journal: Proceedings of the National Academy of Sciences of the United States of America
+year: 2024
+doi: 10.1073/pnas.2316749121
+irgs:
+- irg-1
+- irg-2
+order: 100
+volume_pages: 121, Article e2316749121
+summary: This paper develops realistic models for twisted bilayer MoTe<sub>2</sub>, a moiré quantum material
+  where strong correlations and topology can produce fractional quantum anomalous Hall states. Using large-scale
+  first-principles calculations, maximally localized Wannier functions, and interaction modeling, the
+  authors derive simplified models that capture Coulomb repulsion, correlated hopping, and spin exchange
+  in the top moiré bands. This supports CAMM’s broader materials discovery goals by providing theoretical
+  tools for understanding and predicting correlated topological phases in two-dimensional moiré systems.
+image: assets/publications/2024-maximally-localized-wannier-functions-interaction-models-and-fractional-thumb.jpg
+image_alt: Hartree–Fock phase diagrams and real-space spin and charge ordering schematics across twist
+  angle and displacement field in twisted bilayer MoTe2.
+image_full: assets/publications/2024-maximally-localized-wannier-functions-interaction-models-and-fractional.jpg
+figure_caption: Moiré band modeling and interaction effects in twisted bilayer MoTe<sub>2</sub>.

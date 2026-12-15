@@ -1,0 +1,25 @@
+title: Thin film combinatorial sputtering of TaTiHfZr refractory compositionally complex alloys for rapid
+  materials discovery
+authors: R. Emery, S. B. Puplampu, A. Wood, **Dayakar Penumadu**, **Eric Lass**, J. Lasseter, K. A. Unocic,
+  S. Chen, Y. Zhao, **Steve Zinkle**, T. Liang, **Haixuan Xu**, D. A. Gilbert, C. C. Buchanan, P. K. Liaw,
+  and **Philip D. Rack**
+journal: Materials & Design
+year: 2025
+doi: 10.1016/j.matdes.2025.113643
+irgs:
+- irg-1
+- irg-2
+order: 240
+volume_pages: 250, 113643
+summary: This paper uses thin-film combinatorial sputtering to rapidly explore mechanical and thermal
+  properties across TaTiHfZr refractory compositionally complex alloy compositions. Guided by atomistic
+  and thermodynamic calculations, the study maps a broad alloy space and identifies transformation-induced
+  plasticity linked to a stress-induced phase transformation in the nanogranular microstructure. This
+  supports CAMM’s broader materials discovery goals by connecting high-throughput synthesis, property
+  mapping, and scalable materials design.
+image: assets/publications/2025-thin-film-combinatorial-sputtering-of-tatihfzr-refractory-compositionally-thumb.jpg
+image_alt: Simulated and experimentally measured atomic-percent composition gradient maps for Ta, Ti,
+  Hf, and Zr across a 100-millimeter combinatorial wafer.
+image_full: assets/publications/2025-thin-film-combinatorial-sputtering-of-tatihfzr-refractory-compositionally.jpg
+figure_caption: Combinatorial thin-film synthesis and property mapping of TaTiHfZr refractory compositionally
+  complex alloys.

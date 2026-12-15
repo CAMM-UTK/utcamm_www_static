@@ -1,0 +1,7 @@
+/public/
+/resources/_gen/
+/.hugo_build.lock
+/SCIENCE_JOURNAL_AUDIT.md
+.DS_Store
+*.swp
+*.swo

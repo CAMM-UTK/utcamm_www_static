@@ -1,0 +1,24 @@
+title: Enhancing anomalous Hall effect with suppressed ferromagnetism in the SrTiO<sub>3</sub>-confined
+  bilayer heterostructure of ultrathin SrRuO<sub>3</sub> and SrIrO<sub>3</sub>
+authors: P. Siwakoti, D. Gong, S. Pandey, J. Li, L. Primeau, U. Lamichhane, B. R. Sankhi, Y. Xin, E. Karapetrova,
+  J. Strempfer, Y. Choi, **Yang Zhang**, D. Meyers, and J. Liu
+journal: Applied Materials Today
+year: 2025
+doi: 10.1016/j.apmt.2025.102960
+irgs:
+- irg-1
+- irg-2
+order: 200
+volume_pages: 47, 102960
+summary: This paper studies a confined bilayer heterostructure made from ultrathin SrRuO<sub>3</sub> and
+  SrIrO<sub>3</sub> separated by SrTiO<sub>3</sub> spacers. The authors show that the anomalous Hall effect
+  can be enhanced even as ferromagnetism and perpendicular magnetic anisotropy are suppressed, with the
+  behavior attributed to interfacial Ru–Ir hybridization near the Fermi level. This supports CAMM’s broader
+  materials discovery goals by showing how interface design can tune spin–orbit-coupled transport properties
+  for future oxide spintronics.
+image: assets/publications/2025-enhancing-anomalous-hall-effect-with-suppressed-ferromagnetism-in-thumb.jpg
+image_alt: Atomic layer schematics, cross-sectional STEM images, X-ray diffraction patterns, and reciprocal
+  space maps of SrTiO3-confined SrRuO3/SrIrO3 superlattices.
+image_full: assets/publications/2025-enhancing-anomalous-hall-effect-with-suppressed-ferromagnetism-in.jpg
+figure_caption: SrTiO<sub>3</sub>-confined SrRuO<sub>3</sub>/SrIrO<sub>3</sub> bilayer heterostructure
+  for enhancing anomalous Hall response.

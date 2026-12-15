@@ -1,0 +1,48 @@
+{{ define "main" }}
+<div class="education-page site-width">
+  <div class="education-split">
+    <div>
+      <div class="education-lead">{{ .RenderString (dict "display" "block") .Params.introduction }}</div>
+      {{ with .Params.application }}
+      <section>
+        <h2>{{ .heading }}</h2>
+        {{ $.RenderString (dict "display" "block") .body }}
+      </section>
+      {{ end }}
+    </div>
+    {{ with .Params.photo }}
+    <figure class="education-photo">
+      {{ partial "responsive-photo.html" (dict "image" . "priority" true "sizes" "(max-width: 800px) 100vw, 42vw") }}
+      {{ with $.Params.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+  </div>
+
+  <div class="education-section education-columns">
+    {{ with .Params.application }}
+    <section>
+      <h2>{{ .support_heading }}</h2>
+      {{ $.RenderString (dict "display" "block") .support }}
+      <div class="education-partners">
+        {{ range $.Params.partners }}<img src="{{ .src }}" alt="{{ .alt }}" loading="lazy" width="128">{{ end }}
+      </div>
+    </section>
+    {{ end }}
+    <section>{{ .Content }}</section>
+  </div>
+
+  {{ with .Params.metrics }}{{ partial "education-metrics.html" . }}{{ end }}
+
+  <section class="education-section">
+    <h2>{{ .Params.interviews_heading }}</h2>
+    <div class="education-columns">
+      {{ range .Params.interviews }}
+      <article>
+        <h3><a class="action-link" href="{{ .url }}">{{ .name }} on YouTube</a></h3>
+        <p>{{ .topic }}</p>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+</div>
+{{ end }}

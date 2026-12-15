@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="site-width journal-landing">
+  {{ partial "landing-hero.html" . }}
+  <div class="journal-participate journal-participate--four">
+    {{ with .Params.sections.facilities_and_guest_research.body }}
+      <section id="facilities-and-guest-research">{{ $.RenderString (dict "display" "block") . }}</section>
+    {{ end }}
+    <section id="seed-funding">{{ .Content }}</section>
+    {{ with .Params.sections.summer_research.body }}
+      <section id="summer-research">{{ $.RenderString (dict "display" "block") . }}</section>
+    {{ end }}
+    {{ with .Params.sections.give_a_seminar.body }}
+      <section id="give-a-seminar">{{ $.RenderString (dict "display" "block") . }}</section>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

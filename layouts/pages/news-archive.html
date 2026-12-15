@@ -1,0 +1,4 @@
+{{ define "main" }}
+  {{ with .Content }}<div class="site-width">{{ . }}</div>{{ end }}
+  {{ partial "news-list.html" (dict "mode" "archive" "page" . "topic" .Params.topic) }}
+{{ end }}

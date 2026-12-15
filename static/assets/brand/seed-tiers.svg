@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 204" role="img" aria-labelledby="seed-tiers-title seed-tiers-desc">
+  <title id="seed-tiers-title">CAMM Seed Grant Program funding tiers</title>
+  <desc id="seed-tiers-desc">Combined diagram of the three CAMM Seed Grant tiers: EXPAND (four outward arrows), INCLUDE (researcher with plus badge), and TRANSLATE (globe with reciprocal arrows).</desc>
+  <defs>
+    <clipPath id="panel-clip">
+      <rect x="1" y="1" width="538" height="202" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <!-- Subtle Science Journal tint card with crisp orange top rule -->
+  <g clip-path="url(#panel-clip)">
+    <rect x="1" y="1" width="538" height="202" fill="#f6f6f6"/>
+    <rect x="0" y="0" width="540" height="4" fill="#ff8200"/>
+  </g>
+  <rect x="1" y="1" width="538" height="202" rx="8" fill="none" stroke="#4b4b4b" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Subtle horizontal connector spine between the three tiers -->
+  <line x1="142" y1="84" x2="222" y2="84" stroke="#4b4b4b" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="318" y1="84" x2="398" y2="84" stroke="#4b4b4b" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="182" cy="84" r="3" fill="#ff8200"/>
+  <circle cx="358" cy="84" r="3" fill="#ff8200"/>
+
+  <!-- 1. EXPAND medallion (4 outward diagonal arrows) -->
+  <g transform="translate(94, 84)">
+    <circle cx="0" cy="0" r="46" fill="#ffffff" stroke="#4b4b4b" stroke-opacity="0.22" stroke-width="1.25"/>
+    <g fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="-7" y1="-7" x2="-21" y2="-21" stroke="#4b4b4b"/>
+      <polyline points="-21,-10 -21,-21 -10,-21" stroke="#ff8200"/>
+      <line x1="7" y1="-7" x2="21" y2="-21" stroke="#4b4b4b"/>
+      <polyline points="10,-21 21,-21 21,-10" stroke="#ff8200"/>
+      <line x1="-7" y1="7" x2="-21" y2="21" stroke="#4b4b4b"/>
+      <polyline points="-21,10 -21,21 -10,21" stroke="#ff8200"/>
+      <line x1="7" y1="7" x2="21" y2="21" stroke="#4b4b4b"/>
+      <polyline points="10,21 21,21 21,10" stroke="#ff8200"/>
+    </g>
+  </g>
+  <text x="94" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.06em" fill="#111111">EXPAND</text>
+  <text x="94" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#4b4b4b">Broaden IRGs</text>
+
+  <!-- 2. INCLUDE medallion (person silhouette + orange plus circle) -->
+  <g transform="translate(270, 84)">
+    <circle cx="0" cy="0" r="46" fill="#ffffff" stroke="#4b4b4b" stroke-opacity="0.22" stroke-width="1.25"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="-6" cy="-14" r="10.5" stroke="#4b4b4b" stroke-width="3.8"/>
+      <path d="M-23,19 L-23,11 C-23,2 -15.5,-3 -6,-3 C0,-3 4.5,-1 7.5,2.5 M-23,19 C-23,22 -20.5,24 -17.5,24 L3.5,24 C6.5,24 9,22 9,19 L9,15" stroke="#4b4b4b" stroke-width="3.8"/>
+      <circle cx="15" cy="4" r="13" fill="#ffffff" stroke="#ff8200" stroke-width="3.8"/>
+      <line x1="15" y1="-2" x2="15" y2="10" stroke="#ff8200" stroke-width="3.6"/>
+      <line x1="9" y1="4" x2="21" y2="4" stroke="#ff8200" stroke-width="3.6"/>
+    </g>
+  </g>
+  <text x="270" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.06em" fill="#111111">INCLUDE</text>
+  <text x="270" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#4b4b4b">New directions</text>
+
+  <!-- 3. TRANSLATE medallion (globe + reciprocal orange cycle arrows) -->
+  <g transform="translate(446, 84)">
+    <circle cx="0" cy="0" r="46" fill="#ffffff" stroke="#4b4b4b" stroke-opacity="0.22" stroke-width="1.25"/>
+    <g fill="none" stroke="#4b4b4b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="13.5"/>
+      <ellipse cx="0" cy="0" rx="6.5" ry="13.5"/>
+      <line x1="-13.5" y1="0" x2="13.5" y2="0"/>
+      <line x1="0" y1="-13.5" x2="0" y2="13.5"/>
+    </g>
+    <g fill="none" stroke="#ff8200" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-21,-12 A24,24 0 0 1 24,-2"/>
+      <polyline points="18,-7 24,-1 29,-8"/>
+      <path d="M21,12 A24,24 0 0 1 -24,2"/>
+      <polyline points="-18,7 -24,1 -29,8"/>
+    </g>
+  </g>
+  <text x="446" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.06em" fill="#111111">TRANSLATE</text>
+  <text x="446" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#4b4b4b">Lab &amp; industry</text>
+</svg>

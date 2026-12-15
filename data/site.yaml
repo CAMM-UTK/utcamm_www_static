@@ -1,0 +1,15 @@
+short_name: CAMM
+full_name: Center for Advanced Materials and Manufacturing
+logo: assets/brand/camm-logo.svg
+address: 2641 Osprey Vista Way, Knoxville, TN 37920
+footer_links:
+  - label: About CAMM
+    url: 53-about-camm.html
+  - label: Contact the center
+    url: 995-contact-us.html
+  - label: Site index
+    url: site-index.html
+funding: Supported by the National Science Foundation through its Materials Research Science and Engineering Centers program, award DMR-2309083.
+funding_link:
+  label: Acknowledgment guidance
+  url: 1214-nsf-acknowledgment.html

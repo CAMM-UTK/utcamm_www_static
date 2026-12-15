@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="site-width directory-grid">
+  {{ range .Params.groups }}
+    <section>
+      <h2>{{ partial "index-link.html" . }}</h2>
+      <ul>
+        {{ range .links }}<li>{{ partial "index-link.html" . }}</li>{{ end }}
+        {{ if .include_news }}{{ partial "news-list.html" (dict "mode" "index") }}{{ end }}
+        {{ range .archive_links }}<li>{{ partial "index-link.html" . }}</li>{{ end }}
+      </ul>
+    </section>
+  {{ end }}
+</div>
+{{ end }}

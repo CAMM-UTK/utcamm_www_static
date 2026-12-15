@@ -1,0 +1,16 @@
+name: Katharine Page
+portrait: assets/wp-content/uploads/2023/12/Page-Katharine-300x248.png
+email: kpage10@utk.edu
+website: https://mse.utk.edu/people/katharine-page/
+groups:
+- directory: leadership-irg-2
+  order: 20
+  positions:
+  - UTK-MRSEC IRG 2 Deputy Lead
+  - Professor of Materials Science and Engineering
+  - Joint Faculty Member in Neutron Scattering Directorate at Oak Ridge National Laboratory
+- directory: investigators-2
+  order: 50
+  positions:
+  - UTK-MRSEC IRG 2 Deputy Lead & Investigator
+  - Research Theme 1 Lead

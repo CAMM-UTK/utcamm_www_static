@@ -1,0 +1,61 @@
+{{ define "main" }}
+<div class="site-width seed-page">
+  {{ with .Params.intro }}
+  <section class="seed-intro-grid" id="seed-overview" aria-labelledby="seed-overview-heading">
+    <div class="seed-intro">
+      <h2 id="seed-overview-heading">{{ .heading }}</h2>
+      {{ $.RenderString (dict "display" "block") .body }}
+      {{ with .links }}
+      <div class="about-links seed-action-links">
+        {{ range . }}<a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+    {{ with .image }}
+    <figure class="seed-intro-figure">
+      <img src="{{ strings.TrimPrefix "./" . }}" alt="{{ $.Params.intro.image_alt }}" width="540" height="204">
+    </figure>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ with .Params.tiers }}
+  <section class="about-section seed-section" id="seed-tiers" aria-labelledby="seed-tiers-heading">
+    <div class="about-section-head">
+      <h2 id="seed-tiers-heading">{{ .heading }}</h2>
+      {{ with .description }}<p>{{ $.RenderString . }}</p>{{ end }}
+    </div>
+    <div class="about-grid">
+      {{ range .items }}
+      <article class="about-card"{{ with .id }} id="{{ . }}"{{ end }}>
+        <h3>{{ .title }}</h3>
+        {{ $.RenderString (dict "display" "block") .body }}
+      </article>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with .Params.guidelines }}
+  <section class="about-section seed-section" id="seed-guidelines" aria-labelledby="seed-guidelines-heading">
+    <div class="about-section-head">
+      <h2 id="seed-guidelines-heading">{{ .heading }}</h2>
+    </div>
+    <div class="about-grid">
+      {{ range .items }}
+      <article class="about-card">
+        <h3>{{ .title }}</h3>
+        {{ $.RenderString (dict "display" "block") .body }}
+      </article>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with .Params.contacts }}
+  <section class="seed-contacts" id="seed-contacts">
+    {{ $.RenderString (dict "display" "block") .body }}
+  </section>
+  {{ end }}
+</div>
+{{ end }}

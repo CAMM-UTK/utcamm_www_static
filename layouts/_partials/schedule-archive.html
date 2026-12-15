@@ -1,0 +1,19 @@
+{{ if gt (len .terms) 1 }}
+  <nav class="seminar-archive" aria-labelledby="seminar-archive-title">
+    <h2 id="seminar-archive-title" tabindex="-1">{{ .heading }}</h2>
+    <ul>
+      {{ range .terms }}
+        {{ if ne . $.selected }}
+          <li>
+            {{ $url := path.Base .RelPermalink }}
+            {{ if eq . $.current }}{{ $url = printf "%s%s" (path.Base $.series.RelPermalink) ($.landingFragment | default "") }}{{ end }}
+            <a href="{{ $url }}">
+              <span>{{ .Title }}{{ if eq . $.current }} (current){{ end }}</span>
+              <span class="hub-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        {{ end }}
+      {{ end }}
+    </ul>
+  </nav>
+{{ end }}

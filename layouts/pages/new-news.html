@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ partial "news-list.html" (dict "mode" "archive" "page" .) }}
+{{ with .Params.share }}
+  <section class="site-width news-share" id="share-news">
+    <h2>{{ .heading }}</h2>
+    {{ $.Content }}
+    {{ with .link }}<a class="action-link" href="{{ .url }}">{{ .label }}</a>{{ end }}
+  </section>
+{{ end }}
+{{ end }}

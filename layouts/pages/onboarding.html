@@ -1,0 +1,25 @@
+{{ define "main" }}
+<div class="camm-body">
+  {{ .Content }}
+  <p class="journal-file-playback" hidden>For in-page playback, start <strong>Open Preview.command</strong>,
+    then <a href="http://localhost:1313/{{ path.Base .RelPermalink }}">open the local video page</a>.</p>
+  <div class="journal-video-gallery">
+    {{ $groups := collections.NewScratch }}
+    {{ $categories := slice }}
+    {{ range .Params.videos }}
+      {{ $category := .category | default "Other videos" }}
+      {{ if not ($groups.Get $category) }}{{ $categories = $categories | append $category }}{{ end }}
+      {{ $groups.Add $category (slice .) }}
+    {{ end }}
+    {{ range $categories }}
+      <h2>{{ . }}</h2>
+      {{ range $groups.Get . }}
+        <figure>
+          {{ partial "youtube-player.html" . }}
+          <figcaption><a class="action-link" href="{{ .url }}" aria-label="Watch {{ .title }} on YouTube">{{ .title }}</a></figcaption>
+        </figure>
+      {{ end }}
+    {{ end }}
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,9 @@
+name: Jonathan D’Emidio
+# Source: https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=I0rXXkoAAAAJ&citpid=3
+portrait: assets/portraits/jonathan-demidio.jpg
+website: https://scholar.google.com/citations?user=I0rXXkoAAAAJ&hl=en
+email: jdemidio@utk.edu
+groups:
+  - directory: scholars-1
+    role: Postdoc
+    primary_advisor: Adrian Del Maestro

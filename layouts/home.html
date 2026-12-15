@@ -1,0 +1,69 @@
+{{ define "main" }}
+<div id="explore-this-page-heading">
+  <div id="what-is-camm" class="site-width journal-home-feature">
+    <section class="journal-program">
+      {{ with .Params.hero }}
+      <div class="journal-program-copy">
+        <h1>{{ range $i, $line := split .heading "\n" }}{{ if $i }}<br>{{ end }}{{ $line }}{{ end }}</h1>
+        {{ replaceRE "^<p>" "<p id=\"camm-at-a-glance\">" $.Content | safeHTML }}
+        <div class="journal-home-actions">
+          {{ range slice .button .education_link }}{{ with . }}<a class="journal-button" href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ end }}{{ end }}
+        </div>
+        {{ with .secondary_link }}<p id="guest-research-partnerships" class="journal-bookmark"><a class="" href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a></p>{{ end }}
+      </div>
+      {{ partial "hero-image.html" . }}
+      {{ end }}
+    </section>
+  </div>
+  <div class="camm-home home--journal">
+    {{ with .Params.campus }}
+    <section class="hub-frame journal-home-iamm" aria-labelledby="journal-iamm-heading">
+      <div class="journal-iamm-intro">
+        <h2 id="journal-iamm-heading">{{ .heading }}</h2>
+        {{ $.RenderString (dict "display" "block") .description }}
+        {{ with .link }}<a class="journal-more" href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ end }}
+      </div>
+      <figure>
+        <video controls playsinline preload="none" poster="{{ strings.TrimPrefix "./" .video_poster }}" src="{{ strings.TrimPrefix "./" .video }}" aria-label="{{ .video_label }}" aria-describedby="journal-iamm-caption">
+          <a href="{{ strings.TrimPrefix "./" .video }}">{{ .video_fallback }}</a>
+        </video>
+        <figcaption id="journal-iamm-caption">{{ .video_caption }}</figcaption>
+      </figure>
+    </section>
+    {{ end }}
+    {{ with .Params.intro_video }}{{ if .url }}
+    <section class="hub-frame journal-home-intro-video" id="inside-camm" aria-labelledby="intro-video-heading">
+      <div class="journal-intro-copy">
+        <h2 id="intro-video-heading">{{ .heading }}</h2>
+        {{ with .description }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+        <a class="journal-more" href="{{ .url }}">Watch on YouTube <span class="hub-arrow" aria-hidden="true">→</span></a>
+        <p class="journal-file-playback" hidden>For in-page playback, start <strong>Open Preview.command</strong> and <a href="http://localhost:1313/#inside-camm">open the live preview</a>.</p>
+      </div>
+      <div class="journal-intro-player">
+        {{ partial "youtube-player.html" (dict "title" .title "url" .url "filePoster" true) }}
+      </div>
+    </section>
+    {{ end }}{{ end }}
+    {{ with .Params.people }}
+    <section class="journal-people" aria-labelledby="journal-people-heading">
+      <div class="hub-frame journal-people-grid">
+        <div class="journal-people-intro">
+          <h2 id="journal-people-heading">{{ .heading }}</h2>
+          {{ with .link }}<a class="journal-more" href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ end }}
+        </div>
+        <ul class="journal-portraits">{{ partial "people-home.html" $ }}</ul>
+      </div>
+    </section>
+    {{ end }}
+    {{ with .Params.news }}
+    <section id="this-month" class="hub-frame journal-home-news" aria-labelledby="journal-home-news-heading">
+      <div class="journal-home-news-intro">
+        <h2 id="journal-home-news-heading">{{ .heading }}</h2>
+        {{ with .link }}<a class="journal-more" href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a>{{ end }}
+      </div>
+      {{ partial "news-list.html" (dict "mode" "teasers" "limit" 2) }}
+    </section>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,9 @@
+name: Fletcher Williams
+portrait: assets/wp-content/uploads/2024/09/Fletcher-Williams-scaled.jpg
+portrait_class: camm-img-pos-25
+email: fwilli18@vols.utk.edu
+groups:
+- directory: scholars-1
+  order: 90
+  role: Graduate
+  primary_advisor: Cristian Batista

@@ -1,0 +1,24 @@
+title: High temperature He bubble evolution and thermal stability of the WTaCrV refractory concentrated
+  solid solution alloy
+authors: D. Kalita, A. Esfandiarpour, I. Jóźwik, Y. Zhang, J. Byggmästar, M. J. Alava, Ł. Kurpaska, W.
+  J. Weber, **Philip D. Rack**, and J. Jagielski
+journal: Materials & Design
+year: 2025
+doi: 10.1016/j.matdes.2025.113751
+irgs:
+- irg-1
+- irg-2
+order: 230
+volume_pages: 252, 113751
+summary: This work investigates the thermal stability and high-temperature evolution of helium bubbles
+  in a WTaCrV refractory concentrated solid solution alloy designed for nuclear fusion applications. After
+  helium-ion irradiation, the authors use in situ heating in a transmission electron microscope over 700
+  °C to 1000 °C to follow how nanometric helium bubbles evolve. This supports CAMM’s broader materials
+  discovery goals by connecting irradiation damage, high-temperature stability, and microstructural evolution
+  in refractory compositionally complex alloys.
+image: assets/publications/2025-high-temperature-he-bubble-evolution-and-thermal-stability-thumb.jpg
+image_alt: Five underfocused transmission electron micrographs showing helium bubble evolution in WTaCrV
+  from room temperature through 700, 800, 900, and 1000 degrees Celsius.
+image_full: assets/publications/2025-high-temperature-he-bubble-evolution-and-thermal-stability.jpg
+figure_caption: In situ transmission electron microscopy tracking helium bubble evolution in a WTaCrV
+  refractory concentrated solid solution alloy.

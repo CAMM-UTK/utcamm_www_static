@@ -1,0 +1,5 @@
+{{ with . }}
+  <ul class="education-metrics">
+    {{ range . }}<li class="education-metric"><strong>{{ .value }}</strong><span>{{ .label }}</span></li>{{ end }}
+  </ul>
+{{ end }}
