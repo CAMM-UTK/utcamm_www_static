@@ -37,7 +37,7 @@
         <h2 id="intro-video-heading">{{ .heading }}</h2>
         {{ with .description }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
         <a class="journal-more" href="{{ .url }}">Watch on YouTube <span class="hub-arrow" aria-hidden="true">→</span></a>
-        <p class="journal-file-playback" hidden>For in-page playback, start <strong>Open Preview.command</strong> and <a href="http://localhost:1313/#inside-camm">open the live preview</a>.</p>
+        <p class="journal-file-playback" hidden>For in-page playback, start <strong>open_preview.command</strong> and <a href="http://localhost:1313/#inside-camm">open the live preview</a>.</p>
       </div>
       <div class="journal-intro-player">
         {{ partial "youtube-player.html" (dict "title" .title "url" .url "filePoster" true) }}

@@ -1,7 +1,7 @@
 {{ define "main" }}
 <div class="camm-body">
   {{ .Content }}
-  <p class="journal-file-playback" hidden>For in-page playback, start <strong>Open Preview.command</strong>,
+  <p class="journal-file-playback" hidden>For in-page playback, start <strong>open_preview.command</strong>,
     then <a href="http://localhost:1313/{{ path.Base .RelPermalink }}">open the local video page</a>.</p>
   <div class="journal-video-gallery">
     {{ $groups := collections.NewScratch }}

@@ -16,7 +16,7 @@ Open **Publications** and add the title, authors in published order, journal and
 
 1. Open **News stories** and create a record. For a local edit, run `hugo new content news/my-story.md` from the repository root.
 2. Enter the headline, date, short summary and story body. Select the relevant topics. Under **Story graphic**, choose an image and add its description, caption and credit. Use **Short title** if the homepage teaser needs a shorter headline.
-3. Save with **Draft** checked while preparing the story. To preview a browser edit locally, pull the latest commit, then run `hugo server --buildDrafts` and open `http://localhost:1313/`. On macOS you can also use **Open Preview.command**.
+3. Save with **Draft** checked while preparing the story. To preview a browser edit locally, pull the latest commit, then run `hugo server --buildDrafts` and open `http://localhost:1313/`. On macOS you can also use **open_preview.command**.
 4. When ready, clear **Draft** (or set `draft: false` in `content/news/`) and save. The story appears when the CAMM website host deploys a build on or after its publication date.
 
 ## Change page copy or a photograph

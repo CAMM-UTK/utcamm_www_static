@@ -6,7 +6,7 @@ This folder is a standalone Hugo site. It includes CAMM’s page content, editor
 
 ## Preview the site
 
-For editing or playing the embedded YouTube videos from a fresh clone, double-click **Open Preview.command** on macOS (or run `hugo server` below). It opens <http://localhost:1313/> in your default browser. Leave that Terminal window open, save your edits, and refresh the page. Control-C stops the preview. To inspect a static build locally without a server, run `hugo` and open `public/index.html`.
+For editing or playing the embedded YouTube videos from a fresh clone, double-click **open_preview.command** on macOS or run `./open_preview.command` from the repository root in Terminal. It opens <http://localhost:1313/> in your default browser. Leave that Terminal window open, save your edits, and refresh the page. Control-C stops the preview. To inspect a static build locally without a server, run `hugo` and open `public/index.html`.
 
 The source builds with standard Hugo 0.170.0 or newer. On a Mac with MacPorts, the installation command is `sudo port install hugo`. To preview from a terminal on any platform, run this from this folder.
 
@@ -61,7 +61,7 @@ For a new person or paper, copy a similar record, give the file a unique name, a
 
 For a new story, run `hugo new content news/my-story.md`, fill in the headline, date, summary, topics, and story, then set `draft: false` when it is ready. An optional short title controls the homepage teaser. Hugo publishes the story at `/my-story.html` unless the record specifies a different `url`. Future-dated stories appear after their date when the site is rebuilt.
 
-For a story drawn from the national highlights archive, enter its original URL in **Original NSF MRSEC highlight** and use the archive’s posting date. Put the date of the event in the story if known. The optional **Story graphic** supplies the news-list thumbnail and the full image on the article. It accepts an image, alt text, caption, and credit. Local news graphics live in `static/assets/news/`. Use **Open Preview.command** to review drafts before publishing.
+For a story drawn from the national highlights archive, enter its original URL in **Original NSF MRSEC highlight** and use the archive’s posting date. Put the date of the event in the story if known. The optional **Story graphic** supplies the news-list thumbnail and the full image on the article. It accepts an image, alt text, caption, and credit. Local news graphics live in `static/assets/news/`. Use **open_preview.command** to review drafts before publishing.
 
 ## Update Seed Projects
 

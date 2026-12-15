@@ -8,7 +8,7 @@ From a fresh clone, open a terminal in the directory that contains `hugo.toml`. 
 hugo server --buildDrafts
 ```
 
-Open <http://localhost:1313/>. Saved changes appear in the preview. Press Control-C in the terminal to stop it. On a Mac you can also double-click **Open Preview.command** in the repository.
+Open <http://localhost:1313/>. Saved changes appear in the preview. Press Control-C in the terminal to stop it. On a Mac you can also double-click **open_preview.command** in Finder or run `./open_preview.command` from the repository root in Terminal.
 
 ## Find the source for a change
 
