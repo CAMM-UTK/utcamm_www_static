@@ -45,7 +45,7 @@
       </div>
     </div>
     <div class="site-funding">
-      <p>{{ $identity.funding }}</p>
+      {{ .RenderString (dict "display" "block") $identity.funding }}
       <a class="action-link"{{ if .IsHome }} id="nsf-acknowledgment"{{ end }} href="{{ $identity.funding_link.url }}">{{ $identity.funding_link.label }}</a>
     </div>
   </div></footer>

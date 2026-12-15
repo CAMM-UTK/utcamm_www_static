@@ -306,7 +306,9 @@ content:
     description: Use the author line as published. Mark CAMM investigators with paired asterisks, e.g. `**Jane Smith**`.
   - {name: journal, label: Journal, type: string, required: true}
   - {name: year, label: Publication year, type: number, required: true}
+  - {name: publication_date, label: Publication date, type: string, description: 'Enter the first online publication date (YYYY-MM-DD), or YYYY-MM when only a month is known. Papers with only a citation year appear last.'}
   - {name: doi, label: DOI, type: string, description: 'Enter the identifier, e.g. 10.1063/5.0322444.'}
+  - {name: url, label: Article URL (if no DOI), type: string, description: 'Optional link when a conference paper or record has no DOI.'}
   - name: irgs
     label: Research groups
     type: select
@@ -320,10 +322,10 @@ content:
       - value: irg-2
         label: IRG 2 · Alloys and ceramics for extremes
   - name: order
-    label: Order within the year
+    label: Order for papers with the same date
     type: number
     default: 0
-    description: Lower numbers appear first.
+    description: Lower numbers appear first when publication dates match or are missing.
   - {name: volume_pages, label: Volume and pages or article number, type: string}
   - name: citation_details
     label: Alternative journal citation details
@@ -2116,7 +2118,7 @@ content:
       - {name: label, label: Link text, type: string}
       - {name: url, label: Link destination, type: string}
       list: true
-    - {name: funding, label: Funding acknowledgment, type: text}
+    - {name: funding, label: Funding acknowledgment, type: rich-text}
     - name: funding_link
       label: Acknowledgment link
       type: object

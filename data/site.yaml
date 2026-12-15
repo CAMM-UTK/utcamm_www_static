@@ -9,7 +9,7 @@ footer_links:
     url: contact-us.html
   - label: Site index
     url: site-index.html
-funding: Supported by the National Science Foundation through its Materials Research Science and Engineering Centers program, award DMR-2309083.
+funding: Supported by the National Science Foundation through its Materials Research Science and Engineering Centers program, award [DMR-2309083](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2309083).
 funding_link:
   label: Acknowledgment guidance
   url: nsf-acknowledgment.html

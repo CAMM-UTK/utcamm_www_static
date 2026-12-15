@@ -50,4 +50,4 @@ fair:
     url: data-management-plan.html
 ---
 
-CAMM researchers publish data from materials experiments and simulations on Zenodo. Browse records that cite CAMM’s NSF award **DMR-2309083**, or open a dataset to find its files, citation and license.
+CAMM researchers publish data from materials experiments and simulations on [Zenodo](https://about.zenodo.org/). Browse records that cite CAMM’s NSF award **[DMR-2309083](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2309083)**, or open a dataset to find its files, citation and license.

@@ -12,6 +12,8 @@ When someone leaves CAMM, replace their former active memberships with **Alumni*
 
 Open **Publications** and add the title, authors in published order, journal and publication year. Mark CAMM investigators with paired asterisks in the author line, for example `**Jane Smith**`. Enter the DOI as an identifier such as `10.1103/PhysRevX.13.031037`. For a collaboration between the two IRGs, select both under **Research groups** on the same record. You can add a figure, alt text and a caption. Local records are in `data/publications/`.
 
+The publication year determines which dropdown contains the paper. Enter its first online publication date under **Publication date** to sort it newest first within that year. If only the month is known, enter `YYYY-MM`.
+
 ## Publish a news story
 
 1. Open **News stories** and create a record. For a local edit, run `hugo new content news/my-story.md` from the repository root.

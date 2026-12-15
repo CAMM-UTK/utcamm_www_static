@@ -4,7 +4,7 @@
   <div class="about-feature-copy">
     <h2 id="camm-github">{{ .heading }}</h2>
     {{ $.Content }}
-    {{ with .link }}<div class="about-links"><a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a></div>{{ end }}
+    {{ with .link }}{{ partial "repository-link.html" (dict "link" . "logo" "assets/brand/github-lockup.png") }}{{ end }}
   </div>
   {{ with .image }}
   <figure class="about-feature-media">

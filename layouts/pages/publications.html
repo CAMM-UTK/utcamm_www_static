@@ -52,7 +52,7 @@
               {{- $anchoredYears = $anchoredYears | append $year -}}
               <details class="pub-year" id="{{ $anchor }}" data-pub-year="{{ $year }}"{{ if $latest }} open{{ end }}>
                 <summary class="pub-year-heading"><h3>{{ $year }} <span class="pub-year-count" data-pub-year-count>{{ len . }} {{ if eq (len .) 1 }}paper{{ else }}papers{{ end }}</span></h3></summary>
-                <div class="pub-records">{{ range . }}{{ partial "publication-card.html" . }}{{ end }}</div>
+                <div class="pub-records">{{ range sort . "publication_date" "desc" }}{{ partial "publication-card.html" . }}{{ end }}</div>
               </details>
               {{- $latest = false -}}
             {{ end }}

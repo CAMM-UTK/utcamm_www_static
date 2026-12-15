@@ -4,7 +4,7 @@
   <div class="about-feature-copy">
     <h2 id="published-datasets">{{ .heading }}</h2>
     {{ $.Content }}
-    {{ with .link }}<div class="about-links"><a href="{{ .url }}">{{ .label }} <span class="hub-arrow" aria-hidden="true">→</span></a></div>{{ end }}
+    {{ with .link }}{{ partial "repository-link.html" (dict "link" . "logo" "assets/brand/zenodo-logo.png") }}{{ end }}
   </div>
   {{ with .image }}
   <figure class="about-feature-media">
