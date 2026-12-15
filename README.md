@@ -1,5 +1,7 @@
 # CAMM Static Website
 
+[![Read the CAMM website handbook](https://img.shields.io/badge/docs-handbook-FF8200)](https://camm-utk.github.io/utcamm_static/)
+
 This folder is a standalone Hugo site. It includes CAMM’s page content, editor records, layouts, styles, scripts, and media, including the IAMM headquarters film.
 
 ## Preview the site
