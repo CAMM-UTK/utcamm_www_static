@@ -1,6 +1,6 @@
 ---
 title: MRFN Guest Research Program
-url: /1868-mrfn-guest-research-program.html
+url: /mrfn-guest-research-program.html
 menu_group: Facilities
 layout: mrfn-guest-research-program
 application:
@@ -18,7 +18,7 @@ submission:
 notes:
   - heading: Planning your visit
     body: |-
-      Explore [CAMM’s experimental and computational facilities](74-facilities.html#facilities-top). Facility staff can help you choose instruments and discuss feasibility before you apply.
+      Explore [CAMM’s experimental and computational facilities](facilities.html#facilities-top). Facility staff can help you choose instruments and discuss feasibility before you apply.
 
       We encourage visiting researchers to work on site with CAMM faculty and staff. Remote access may be possible for some projects.
   - heading: About the program

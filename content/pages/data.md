@@ -1,8 +1,6 @@
 ---
 title: Data
 url: /data.html
-aliases:
-  - /6095-fair-data-code-sharing.html
 menu_group: Research
 layout: data
 datasets:

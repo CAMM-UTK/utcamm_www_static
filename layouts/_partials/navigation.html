@@ -2,7 +2,7 @@
 {{- $nav := hugo.Data.navigation -}}
 {{- $group := .Params.menu_group | default "" -}}
 {{- $branch := .Params.branch | default "" -}}
-{{- if eq .Section "news" }}{{ $group = "News & Events" }}{{ $branch = "6032-new-news.html" }}{{ end -}}
+{{- if eq .Section "news" }}{{ $group = "News & Events" }}{{ $branch = "camm-news.html" }}{{ end -}}
 {{- $submenu := .Params.submenu | default $group -}}
 {{- $path := path.Base .RelPermalink -}}
 {{- $links := partial "main-links.html" (dict "items" (where $nav.sections "main_menu" true) "group" $group "path" $path) -}}

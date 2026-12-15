@@ -1,4 +1,4 @@
-{{ $directory := site.GetPage "/pages/3042-event-directory" }}
+{{ $directory := site.GetPage "/pages/event-directory" }}
 {{ $years := sort (where site.RegularPages "Section" "center-events") "Params.year_start" "desc" }}
 <section class="site-width center-events" id="center-events" aria-labelledby="center-events-heading">
   {{ if $years }}

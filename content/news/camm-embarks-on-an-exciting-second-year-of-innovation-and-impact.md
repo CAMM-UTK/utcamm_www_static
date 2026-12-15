@@ -8,7 +8,7 @@ topics:
 - partnerships
 - research
 - updates
-url: /3072-camm-embarks-on-an-exciting-second-year-of-innovation-and-impact.html
+url: /camm-embarks-on-an-exciting-second-year-of-innovation-and-impact.html
 opening: >-
   As our first year comes to a close, the Center for Advanced Materials and Manufacturing is thrilled to begin our second year of groundbreaking research and innovation.
   This milestone marks not only a year of significant achievements but also a renewed commitment to pushing the boundaries of advanced materials and manufacturing.
@@ -37,5 +37,5 @@ We invite you to follow our progress, stay connected, and learn how you can get 
 
 Visit our [LinkedIn profile](https://www.linkedin.com/company/utcamm) for a closer look at our activities and achievements.
 
-[Email CAMM to join our mailing lists for research, outreach, and center news](995-contact-us.html)
+[Email CAMM to join our mailing lists for research, outreach, and center news](contact-us.html)
 {.action-links}

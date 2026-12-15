@@ -1,6 +1,6 @@
 ---
 title: Tennessee Advanced Materials Summit
-url: /3355-teams.html
+url: /teams.html
 menu_group: News & Events
 breadcrumbs:
   - label: Home

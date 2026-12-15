@@ -1,6 +1,6 @@
 # CAMM Static Website
 
-This folder is a standalone Hugo site. It includes CAMM’s page content, editor records, layouts, styles, scripts, and media, including the IAMM headquarters film. Published page addresses and in-page bookmarks are preserved, with retired prototype pages redirected or archived.
+This folder is a standalone Hugo site. It includes CAMM’s page content, editor records, layouts, styles, scripts, and media, including the IAMM headquarters film.
 
 ## Preview the site
 
@@ -28,34 +28,36 @@ To give a standalone Markdown link the site's orange arrow, put `{.action-links}
 
 Page content lives in Markdown files. A file can contain both ordinary Markdown paragraphs and named fields at the top between two lines of `---`. These fields hold things such as a hero photograph, a linked card, an image caption or a list of videos. In the browser editor, each has a label. Hugo’s layouts determine the placement, fonts, colors and spacing.
 
+Use descriptive filenames, such as `content/pages/event-directory.md`. Its `url` field sets the public address to `/event-directory.html`. When renaming an existing page, update its path in `.pages.yml`, any template that looks up the page by filename, and links to its address.
+
 | To update | Edit | What uses it |
 | --- | --- | --- |
 | Homepage and videos | `content/_index.md` | The opening feature, IAMM film and caption, Inside CAMM YouTube player and homepage section links |
-| A landing page or subpage | `content/pages/*.md` | For example, `80-research.md` contains the Research hero, its IRG links and supporting sections |
-| A research thrust | `content/pages/5588-research-areas-2.md` | IRG headings, thrust descriptions, illustrations and research highlights |
-| Onboarding videos | `content/pages/1760-onboarding.md` | A title and YouTube URL generate each player and its fallback link |
-| Facilities | `content/pages/74-facilities.md` | The facility categories, searchable cards, photos and investigator links |
+| A landing page or subpage | `content/pages/*.md` | For example, `research.md` contains the Research hero, its IRG links and supporting sections |
+| A research thrust | `content/pages/research-focus.md` | IRG headings, thrust descriptions, illustrations and research highlights |
+| Onboarding videos | `content/pages/onboarding.md` | A title and YouTube URL generate each player and its fallback link |
+| Facilities | `content/pages/facilities.md` | The facility categories, searchable cards, photos and investigator links |
 | A person | One YAML file in `data/people/` | Directory entries, plus any assigned homepage or People-page feature |
-| Leadership order | `content/pages/2794-leadership.md` | The `rosters` list sets section order. In each person's directory membership, `order` sorts that person within the section, lowest first. |
+| Leadership order | `content/pages/leadership.md` | The `rosters` list sets section order. In each person's directory membership, `order` sorts that person within the section, lowest first. |
 | An alum | One YAML file in `data/people/` | In Pages CMS, open **People**, select or add the person, and add an **Alumni** directory membership with `currently` (e.g. Retired), `formerly` (their CAMM roles), and an optional `bio`. |
 | A publication | One YAML file in `data/publications/` | IRG lists, year groups, counts, search, citations and figures |
 | A news story | One Markdown file in `content/news/` | Story, teasers, topic archives and site index |
 | IRG1 Seminar | One Markdown file per semester in `content/irg1-seminars/` | The current schedule and linked semester archives |
 | Friday IRG1 Meeting | One Markdown file per academic year in `content/irg1-meetings/` | The Friday meeting schedule and its annual archives |
 | IRG meeting introductions | `content/pages/irg1-meeting.md` and `content/pages/irg2-meeting.md` | The meeting pages under News & Events |
-| Recurring events and IRG schedule links | `content/pages/3042-event-directory.md` | Tea Time, the hackathon, schedule links and the directory’s two photo features |
+| Recurring events and IRG schedule links | `content/pages/event-directory.md` | Tea Time, the hackathon, schedule links and the directory’s two photo features |
 | Center Events | One Markdown file per academic year in `content/center-events/` | The current year on the Event directory and its linked archives |
 | TEAMS summit editions | One Markdown file per year in `content/summits/` | The latest summit, earlier summit programs and the News & Events feature |
-| Shared TEAMS artwork | `content/pages/3355-teams.md` | Summit logos and the landing-page photo gallery |
+| Shared TEAMS artwork | `content/pages/teams.md` | Summit logos and the landing-page photo gallery |
 | Menus, directory links and footer | `data/navigation.yaml`, `data/people_directories.yaml` and `data/site.yaml` | Sitewide navigation, People directory cards, contact details and funding acknowledgment |
 | A seed project | One Markdown file per award in `content/seed-projects/` | The project card on Research → Seed Projects |
-| Seed funding overview and annual call links | `content/pages/2103-seed.md` | Get Involved → Seed funding |
+| Seed funding overview and annual call links | `content/pages/seed.md` | Get Involved → Seed funding |
 
 Photographs, documents, illustrations, and the film live in `static/`. Hugo uses the templates in `layouts/` and the stylesheets in `static/` to turn source content into the finished pages in `public/`. The editor reads the same Markdown, YAML and media files that you can open in a text editor.
 
 For a new person or paper, copy a similar record, give the file a unique name, and update its fields. Keep an existing person’s filename when changing their display name so incoming profile links continue to work. For a paper shared by both IRGs, select both groups on one record. For a new portrait, put the image in `static/assets/portraits/` and use a path such as `assets/portraits/jane-smith.jpg`. Upload the original photograph. Hugo creates a smaller display copy for the Scholars directory when the site builds.
 
-For a new story, run `hugo new content news/my-story.md`, fill in the headline, date, summary, topics, and story, then set `draft: false` when it is ready. An optional short title controls the homepage teaser. Existing imported stories have an explicit URL for their previous address. New stories get a flat HTML address from the filename. Future-dated stories appear after their date when the site is rebuilt.
+For a new story, run `hugo new content news/my-story.md`, fill in the headline, date, summary, topics, and story, then set `draft: false` when it is ready. An optional short title controls the homepage teaser. Hugo publishes the story at `/my-story.html` unless the record specifies a different `url`. Future-dated stories appear after their date when the site is rebuilt.
 
 For a story drawn from the national highlights archive, enter its original URL in **Original NSF MRSEC highlight** and use the archive’s posting date. Put the date of the event in the story if known. The optional **Story graphic** supplies the news-list thumbnail and the full image on the article. It accepts an image, alt text, caption, and credit. Local news graphics live in `static/assets/news/`. Use **Open Preview.command** to review drafts before publishing.
 
@@ -110,7 +112,7 @@ In Pages CMS, open **Website pages → News & Events → TEAMS summit editions**
 
 Keep **Keep as draft** checked while preparing the announcement. Add the headline, an overview, and available dates and venue details. You can add the program file, poster, photographs and session descriptions as they become available. To show a registration link, enter the summit dates and a registration URL. A rebuild after the final summit day removes the link. Clear the URL if registration closes early. The News & Events feature uses the latest edition’s overview and can display its feature image and caption.
 
-Clear **Keep as draft** (or set `draft: false` in the Markdown) and rebuild to publish. The highest published year appears at `3355-teams.html`, including an upcoming summit whose first day is still in the future. Each edition also has a permanent link, such as `teams-2026.html`. For the logos and shared photo gallery, use **Website pages → News & Events → TEAMS landing page**. The latest edition uses the shared gallery until you add photos to its own record.
+Clear **Keep as draft** (or set `draft: false` in the Markdown) and rebuild to publish. The highest published year appears at `teams.html`, including an upcoming summit whose first day is still in the future. Each edition also has a permanent link, such as `teams-2026.html`. For the logos and shared photo gallery, use **Website pages → News & Events → TEAMS landing page**. The latest edition uses the shared gallery until you add photos to its own record.
 
 ## Publish
 
@@ -122,6 +124,6 @@ hugo --cleanDestinationDir --baseURL https://example.org/camm/
 
 Upload the **contents of `public/`** to the static host. Only generated files belong there because the clean build removes stale output. A host connected to the repository can run the same Hugo build after an editor saves a change.
 
-The MRFN Guest Research Program accepts applications by email. In the browser editor, open **Website pages → Facilities → MRFN Guest Research Program** to update the checklist, submission instructions or receiving address. [MRFN page source](content/pages/1868-mrfn-guest-research-program.md)
+The MRFN Guest Research Program accepts applications by email. In the browser editor, open **Website pages → Facilities → MRFN Guest Research Program** to update the checklist, submission instructions or receiving address. [MRFN page source](content/pages/mrfn-guest-research-program.md)
 
 Embedded YouTube players need an internet connection and an HTTP or HTTPS page. The IAMM film is served from this site.

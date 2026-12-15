@@ -1,9 +1,6 @@
 ---
 title: CAMM News
-url: /6032-new-news.html
-aliases:
-  - /1199-news.html
-  - /23-latest-news.html
+url: /camm-news.html
 menu_group: News & Events
 layout: new-news
 share:

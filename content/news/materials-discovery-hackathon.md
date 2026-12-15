@@ -16,5 +16,5 @@ At CAMM’s materials discovery hackathon, one problem started with an X-ray dif
 
 The biweekly series began in October 2025. Across the first five sessions, students and researchers from physics, materials science, and data science also compared property-prediction models and extracted measurable features from images and spectra. Working on the same data gave participants a chance to compare where their models agreed, investigate errors together, and explain their choices to colleagues from another field.
 
-[Find the hackathon in the CAMM Event Directory](3042-event-directory.html#recurring-events)
+[Find the hackathon in the CAMM Event Directory](event-directory.html#recurring-events)
 {.action-links}

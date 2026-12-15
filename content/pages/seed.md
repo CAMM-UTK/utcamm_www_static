@@ -1,11 +1,6 @@
 ---
 title: Seed funding
-url: /2103-seed.html
-aliases:
-  - /2220-expand.html
-  - /2328-include.html
-  - /2352-translate.html
-  - /2559-board.html
+url: /seed.html
 menu_group: Get Involved
 layout: seed
 intro:
@@ -28,7 +23,7 @@ tiers:
     - id: expand
       title: EXPAND
       body: |-
-        Broadens CAMM’s current Interdisciplinary Research Groups ([IRG 1 and IRG 2](5588-research-areas-2.html)) while maintaining focus on a central IRG theme, with special emphasis on interdisciplinary collaborations and early-career researchers.
+        Broadens CAMM’s current Interdisciplinary Research Groups ([IRG 1 and IRG 2](research-focus.html)) while maintaining focus on a central IRG theme, with special emphasis on interdisciplinary collaborations and early-career researchers.
 
         **Contacts:** [Kate Page](mailto:kpage10@utk.edu) or [Adrian Del Maestro](mailto:Adrian.DelMaestro@utk.edu)
     - id: include
@@ -51,7 +46,7 @@ guidelines:
     - title: Typical support
       body: Seed awards primarily support student and postdoctoral researchers, materials and supplies, and shared facility user fees. Current budget ceilings and allowable or unallowable costs are detailed in each call.
     - title: Calls and reporting
-      body: Proposal formats, templates, and submission instructions are distributed when each new call opens. Funded teams submit annual progress highlights and follow [NSF acknowledgment guidance](1214-nsf-acknowledgment.html).
+      body: Proposal formats, templates, and submission instructions are distributed when each new call opens. Funded teams submit annual progress highlights and follow [NSF acknowledgment guidance](nsf-acknowledgment.html).
 contacts:
   body: Questions about eligibility, tier fit, or upcoming calls? Contact program manager **Amber White** at [awhite60@utk.edu](mailto:awhite60@utk.edu) or reach out to the faculty tier contacts listed above.
 ---

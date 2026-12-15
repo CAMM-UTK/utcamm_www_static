@@ -7,7 +7,7 @@ topics:
 - awards-recognition
 - research
 - updates
-url: /4787-utk-mrsecs-pi-yishu-wang-elected-as-a-new-shug-executive-committee-member.html
+url: /utk-mrsecs-pi-yishu-wang-elected-as-a-new-shug-executive-committee-member.html
 image:
   src: assets/wp-content/uploads/2026/01/image-2-1024x538.png
   alt: A researcher in blue gloves adjusts laboratory equipment.

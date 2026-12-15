@@ -1,13 +1,13 @@
 ---
 title: Summer research (REU)
-url: /4285-reu.html
+url: /reu.html
 menu_group: Education & Outreach
-branch: 5750-undergraduate-research.html
+branch: undergraduate-research.html
 breadcrumbs:
   - label: Education & Outreach
-    url: 278-education-outreach.html
+    url: education-outreach.html
   - label: Undergraduate research
-    url: 5750-undergraduate-research.html
+    url: undergraduate-research.html
 layout: reu
 introduction: |-
   Spend ten weeks on a materials research project with a mentor. CAMM offers this Research Experience for Undergraduates (REU) through the UT–Oak Ridge Innovation Institute’s Student Mentoring and Research Training program (SMaRT), which brings undergraduates together with researchers at UT and Oak Ridge National Laboratory.
@@ -51,8 +51,8 @@ partners:
 
 ## What interns work on
 
-Past CAMM interns have tested how plasma changes an alloy, measured how heat flows through ceramics, and used machine learning to guide scanning probe microscopes. Projects span both of CAMM’s [research groups](5588-research-areas-2.html). The wider SMaRT program also offers work in areas such as fusion materials and sustainable manufacturing.
+Past CAMM interns have tested how plasma changes an alloy, measured how heat flows through ceramics, and used machine learning to guide scanning probe microscopes. Projects span both of CAMM’s [research groups](research-focus.html). The wider SMaRT program also offers work in areas such as fusion materials and sustainable manufacturing.
 
 CAMM provides research projects, partial funding, and workshops. Faculty, graduate students, and postdoctoral researchers help interns learn the methods, interpret results, and prepare a short talk or poster. [Contact CAMM](mailto:camm@utk.edu) if you have questions about research at the center.
 
-In summer 2025, interns began with orientation, safety training, and mentor meetings. They took part in the [Tennessee Advanced Materials Summit](3355-teams.html), presented posters at UT’s Summer Research Scholars Symposium, and gave talks at the SMaRT Symposium. In surveys and focus groups, interns described feeling more confident collaborating with others and speaking in public.
+In summer 2025, interns began with orientation, safety training, and mentor meetings. They took part in the [Tennessee Advanced Materials Summit](teams.html), presented posters at UT’s Summer Research Scholars Symposium, and gave talks at the SMaRT Symposium. In surveys and focus groups, interns described feeling more confident collaborating with others and speaking in public.

@@ -1,9 +1,8 @@
 ---
 title: About CAMM
-url: /53-about-camm.html
+url: /about-camm.html
 aliases:
   - /center-overview.html
-  - /5510-mission-goals.html
 layout: about-camm
 hero:
   heading: Materials discovery at the University of Tennessee, Knoxville
@@ -24,19 +23,19 @@ mission:
       body: Develops artificial-intelligence-enabled workflows alongside theory, neutron and X-ray scattering, and scanning probe microscopy to uncover emergent behavior in complex quantum materials.
       links:
         - label: Explore IRG 1
-          url: 5588-research-areas-2.html#irg-1
+          url: research-focus.html#irg-1
     - kicker: IRG 2
       title: Alloys and ceramics for extremes
       body: Designs refractory compositionally complex alloys and ceramics through theory-guided modeling, combinatorial synthesis, and autonomous testing for high heat, pressure, and radiation.
       links:
         - label: Explore IRG 2
-          url: 5588-research-areas-2.html#irg-2
+          url: research-focus.html#irg-2
     - kicker: Seed program
       title: Emerging research directions
       body: Supports new interdisciplinary teams and industry or national-laboratory collaborations through EXPAND, INCLUDE, and TRANSLATE seed awards.
       links:
         - label: Seed funding
-          url: 2103-seed.html
+          url: seed.html
         - label: Seed Projects
           url: seed-projects.html
 outreach:
@@ -51,11 +50,11 @@ outreach:
   image_position: center 72%
   links:
     - label: Education & Outreach
-      url: 278-education-outreach.html
+      url: education-outreach.html
     - label: Summer research (REU)
-      url: 4285-reu.html
+      url: reu.html
     - label: School & community outreach
-      url: 5786-outreach-signature-events.html
+      url: outreach-signature-events.html
 partnerships:
   heading: Facilities, partnerships, and governance
   description: CAMM pairs shared instrumentation with external collaborations, advisory oversight, and open-science practices so center capabilities reach beyond UTK.
@@ -64,9 +63,9 @@ partnerships:
       body: Open user access to synthesis, diffraction, electron microscopy, and extreme-environment instruments at IAMM and ORNL, including proposal-based visits through the Materials Research Facilities Network.
       links:
         - label: Facilities
-          url: 74-facilities.html
+          url: facilities.html
         - label: Guest research
-          url: 1868-mrfn-guest-research-program.html
+          url: mrfn-guest-research-program.html
     - title: Partnerships and translation
       body: Collaborations with Oak Ridge National Laboratory, industry, and regional institutions that link fundamental discovery with advanced manufacturing and technology translation.
       links:
@@ -78,7 +77,7 @@ partnerships:
       body: Guided by CAMM’s leadership team and external scientific and outreach advisory boards, with shared datasets and workflows following FAIR data and code practices.
       links:
         - label: People & boards
-          url: 1290-people.html
+          url: people.html
         - label: Research data
           url: data.html
 ---

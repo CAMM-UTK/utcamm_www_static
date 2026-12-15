@@ -15,7 +15,7 @@ image:
 
 What happens when you pull on a material or bring a magnet near a liquid? In summer 2025, elementary and middle school students at the Christenberry, E.V. Davidson and Deane Hill community centers in Knoxville explored those questions with CAMM.
 
-Students in CAMM’s Research Experiences for Undergraduates program worked alongside the center’s outreach team to lead activities on tensile testing, ferrofluids and alloys that can recover their shape. For the undergraduates, explaining those properties to children was a chance to practice talking about their field beyond the lab. [Explore CAMM’s outreach programs](5786-outreach-signature-events.html).
+Students in CAMM’s Research Experiences for Undergraduates program worked alongside the center’s outreach team to lead activities on tensile testing, ferrofluids and alloys that can recover their shape. For the undergraduates, explaining those properties to children was a chance to practice talking about their field beyond the lab. [Explore CAMM’s outreach programs](outreach-signature-events.html).
 
 {{< figure
   class="news-story-image"

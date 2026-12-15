@@ -402,10 +402,10 @@ content:
     label: Research
     type: group
     items:
-    - name: page-80-research
+    - name: page-research
       label: Research
       type: file
-      path: content/pages/80-research.md
+      path: content/pages/research.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -584,7 +584,7 @@ content:
     - name: nsf-acknowledgment
       label: NSF Acknowledgment
       type: file
-      path: content/pages/1214-nsf-acknowledgment.md
+      path: content/pages/nsf-acknowledgment.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -641,7 +641,7 @@ content:
     - name: publications-page
       label: Publications page
       type: file
-      path: content/pages/4850-publications.md
+      path: content/pages/publications.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -677,7 +677,7 @@ content:
     - name: research-areas
       label: Research Focus
       type: file
-      path: content/pages/5588-research-areas-2.md
+      path: content/pages/research-focus.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -773,10 +773,10 @@ content:
     label: People
     type: group
     items:
-    - name: page-1290-people
+    - name: page-people
       label: People
       type: file
-      path: content/pages/1290-people.md
+      path: content/pages/people.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -785,10 +785,10 @@ content:
       - {name: menu_group, type: string, hidden: true}
       - {name: hero, component: landing_hero}
       - {name: body, type: rich-text, label: Additional text below the directory}
-    - name: page-2418-advisory-boards
+    - name: page-advisory-boards
       label: Advisory Boards
       type: file
-      path: content/pages/2418-advisory-boards.md
+      path: content/pages/advisory-boards.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -817,10 +817,10 @@ content:
           fields:
           - {name: label, label: Label, type: rich-text}
           - {name: body, label: ECOR External Advisory Committee, type: rich-text}
-    - name: page-2758-pi
+    - name: page-investigators
       label: Investigators
       type: file
-      path: content/pages/2758-pi.md
+      path: content/pages/investigators.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -849,10 +849,10 @@ content:
           label: Seed Investigators
           fields:
           - {name: heading, label: Heading, type: string}
-    - name: page-2794-leadership
+    - name: page-leadership
       label: Leadership
       type: file
-      path: content/pages/2794-leadership.md
+      path: content/pages/leadership.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -879,10 +879,10 @@ content:
             - {value: leadership-irg-2, label: IRG 2}
             - {value: leadership-facilities, label: Facilities}
             - {value: leadership-staff, label: Staff}
-    - name: page-1832-scholars
+    - name: page-scholars
       label: Scholars
       type: file
-      path: content/pages/1832-scholars.md
+      path: content/pages/scholars.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -921,10 +921,10 @@ content:
     label: Education & Outreach
     type: group
     items:
-    - name: page-278-education-outreach
+    - name: page-education-outreach
       label: Education & Outreach
       type: file
-      path: content/pages/278-education-outreach.md
+      path: content/pages/education-outreach.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -946,10 +946,10 @@ content:
       - {name: impact_note, label: Source and reporting period, type: text}
       - {name: metrics, label: Outcomes, component: education_metric, list: true}
       - {name: body, label: Closing links, type: rich-text}
-    - name: page-5711-student-early-career-development
+    - name: page-student-early-career-development
       label: Mentoring & careers
       type: file
-      path: content/pages/5711-student-early-career-development.md
+      path: content/pages/student-early-career-development.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -994,7 +994,7 @@ content:
     - name: onboarding-videos
       label: Onboarding videos
       type: file
-      path: content/pages/1760-onboarding.md
+      path: content/pages/onboarding.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1022,10 +1022,10 @@ content:
           description: Paste a YouTube watch or share link. Its video ID supplies the embedded player.
           required: true
         list: true
-    - name: page-5786-outreach-signature-events
+    - name: page-outreach-signature-events
       label: School & community outreach
       type: file
-      path: content/pages/5786-outreach-signature-events.md
+      path: content/pages/outreach-signature-events.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1078,10 +1078,10 @@ content:
           fields:
           - {name: heading, label: Name, type: string}
           - {name: description, label: Description and links, type: rich-text}
-    - name: page-5693-education-training
+    - name: page-education-training
       label: Courses & research training
       type: file
-      path: content/pages/5693-education-training.md
+      path: content/pages/education-training.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1134,10 +1134,10 @@ content:
           fields:
           - {name: label, label: Term and document title, type: string, required: true}
           - {name: file, label: PDF, type: file, required: true}
-    - name: page-4285-reu
+    - name: page-reu
       label: Summer research (REU)
       type: file
-      path: content/pages/4285-reu.md
+      path: content/pages/reu.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1178,10 +1178,10 @@ content:
         - {name: topic, label: Interview description, type: text}
         - {name: url, label: YouTube link, type: string}
       - {name: partners, label: Partner logos, component: editor_image, list: true}
-    - name: page-5750-undergraduate-research
+    - name: page-undergraduate-research
       label: Undergraduate research
       type: file
-      path: content/pages/5750-undergraduate-research.md
+      path: content/pages/undergraduate-research.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1215,7 +1215,7 @@ content:
     - name: facilities
       label: Facilities
       type: file
-      path: content/pages/74-facilities.md
+      path: content/pages/facilities.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1328,10 +1328,10 @@ content:
           label: Visit Cherokee Farm
           fields:
           - {name: body, label: Visit Cherokee Farm, type: rich-text}
-    - name: page-1868-mrfn-guest-research-program
+    - name: page-mrfn-guest-research-program
       label: MRFN Guest Research Program
       type: file
-      path: content/pages/1868-mrfn-guest-research-program.md
+      path: content/pages/mrfn-guest-research-program.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1401,10 +1401,10 @@ content:
           label: Summer research
           fields:
           - {name: body, label: Summer research, type: rich-text}
-    - name: page-5654-guest-speaker-interest
+    - name: page-guest-speaker-interest
       label: Guest Speaker Interest
       type: file
-      path: content/pages/5654-guest-speaker-interest.md
+      path: content/pages/guest-speaker-interest.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1441,10 +1441,10 @@ content:
           label: Submitting interest does not confirm a talk.
           fields:
           - {name: body, label: Submitting interest does not confirm a talk., type: rich-text}
-    - name: page-2103-seed
+    - name: page-seed
       label: Seed funding
       type: file
-      path: content/pages/2103-seed.md
+      path: content/pages/seed.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1640,10 +1640,10 @@ content:
       - {name: menu_group, type: string, hidden: true}
       - {name: layout, type: string, hidden: true}
       - {name: body, label: Page text, type: rich-text}
-    - name: page-6032-new-news
+    - name: page-camm-news
       label: CAMM News
       type: file
-      path: content/pages/6032-new-news.md
+      path: content/pages/camm-news.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1707,10 +1707,10 @@ content:
         - {name: registration_url, label: Registration link, type: string, description: 'Shown while the event is upcoming and hidden automatically on rebuilds after the final day.'}
         - {name: registration_label, label: Registration link text, type: string, description: 'Optional label, for example Register for the lecture. Defaults to Register.'}
       - {name: draft, label: Keep as draft, type: boolean, default: true}
-    - name: page-3042-event-directory
+    - name: page-event-directory
       label: Event directory
       type: file
-      path: content/pages/3042-event-directory.md
+      path: content/pages/event-directory.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1847,7 +1847,7 @@ content:
     - name: summit-page
       label: TEAMS landing page
       type: file
-      path: content/pages/3355-teams.md
+      path: content/pages/teams.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -1982,10 +1982,10 @@ content:
     label: About CAMM
     type: group
     items:
-    - name: page-53-about-camm
+    - name: page-about-camm
       label: About CAMM
       type: file
-      path: content/pages/53-about-camm.md
+      path: content/pages/about-camm.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -2034,10 +2034,10 @@ content:
           - {name: title, label: Heading, type: string}
           - {name: body, label: Summary, type: text}
           - {name: links, label: Links, component: editor_link, list: true}
-    - name: page-995-contact-us
+    - name: page-contact-us
       label: Contact Us
       type: file
-      path: content/pages/995-contact-us.md
+      path: content/pages/contact-us.md
       format: yaml-frontmatter
       fields:
       - {name: title, label: Page title, type: string, required: true}
@@ -2068,7 +2068,7 @@ content:
       - name: url
         label: Page address
         type: string
-        description: Use the page filename, e.g. 80-research.html.
+        description: Use the page filename, e.g. research.html.
         required: true
       - {name: label, label: Custom link text, type: string, description: Leave empty to use the destination page title. Provide a label for an external link.}
       - name: links
@@ -2078,7 +2078,7 @@ content:
         - name: url
           label: Page address
           type: string
-          description: Use the page filename, e.g. 80-research.html.
+          description: Use the page filename, e.g. research.html.
           required: true
         - {name: label, label: Custom link text, type: string, description: Leave empty to use the destination page title. Provide a label for an external link.}
         list: true
@@ -2090,7 +2090,7 @@ content:
         - name: url
           label: Page address
           type: string
-          description: Use the page filename, e.g. 80-research.html.
+          description: Use the page filename, e.g. research.html.
           required: true
         - {name: label, label: Custom link text, type: string, description: Leave empty to use the destination page title. Provide a label for an external link.}
         list: true

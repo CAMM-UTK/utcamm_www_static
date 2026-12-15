@@ -1,6 +1,6 @@
 ---
 title: Facilities
-url: /74-facilities.html
+url: /facilities.html
 menu_group: Facilities
 script: facilities.js
 hero:
@@ -316,7 +316,7 @@ related:
   heading: Working with CAMM facilities
   links:
     - label: Guest researcher access
-      url: 1868-mrfn-guest-research-program.html
+      url: mrfn-guest-research-program.html
     - label: Plan a collaboration
       url: opportunities.html#facilities-and-guest-research
 ---

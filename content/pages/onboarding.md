@@ -1,6 +1,6 @@
 ---
 title: Onboarding videos
-url: /1760-onboarding.html
+url: /onboarding.html
 menu_group: Education & Outreach
 script: video-playback.js
 layout: onboarding

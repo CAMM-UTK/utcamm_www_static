@@ -1,6 +1,6 @@
 ---
 title: Research Focus
-url: /5588-research-areas-2.html
+url: /research-focus.html
 menu_group: Research
 layout: research-areas
 hero:

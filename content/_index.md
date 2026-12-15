@@ -6,13 +6,13 @@ hero:
     Extreme environments.
   button:
     label: Explore our research
-    url: 80-research.html
+    url: research.html
   education_link:
     label: Education & Outreach
-    url: 278-education-outreach.html
+    url: education-outreach.html
   secondary_link:
     label: Guest research and partnerships
-    url: 53-about-camm.html#guest-research-partnerships
+    url: about-camm.html#guest-research-partnerships
   image: assets/wp-content/uploads/2023/08/Diffraction-Core-Facility_016.jpg
   image_alt: Michael Koehler adjusts an instrument inside the open diffractometer.
   image_caption: Michael Koehler at the X-ray diffractometer in CAMM’s Diffraction Core Facility.
@@ -40,7 +40,7 @@ people:
   heading: People at CAMM
   link:
     label: Meet the team
-    url: 1290-people.html
+    url: people.html
 news:
   heading: Center news
   link:

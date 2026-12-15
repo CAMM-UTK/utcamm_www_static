@@ -1,6 +1,6 @@
 ---
 title: NSF Acknowledgment
-url: /1214-nsf-acknowledgment.html
+url: /nsf-acknowledgment.html
 menu_group: Research
 layout: article
 ---

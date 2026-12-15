@@ -1,5 +1,5 @@
 {{ $page := .page }}
-{{ $landing := site.GetPage "/pages/6032-new-news" }}
+{{ $landing := site.GetPage "/pages/camm-news" }}
 {{ $years := .stories.GroupByDate "2006" "desc" }}
 <div class="site-width news-archive-layout"{{ if eq $page $landing }} id="news-top"{{ end }}>
   <section class="news-feed" id="latest-news" aria-labelledby="news-feed-heading">

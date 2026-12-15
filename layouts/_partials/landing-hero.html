@@ -1,7 +1,7 @@
 {{ $page := . }}
 {{ $hero := $page.Params.hero }}
 {{ if eq $hero.source "summit" }}
-  {{ $hero = merge $hero (dict "heading" (site.GetPage "/pages/3355-teams").Title) }}
+  {{ $hero = merge $hero (dict "heading" (site.GetPage "/pages/teams").Title) }}
   {{ with partial "summit-editions.html" . }}
     {{ $summit := (index . 0).Params }}
     {{ $hero = merge $hero (dict "description" (or $summit.overview $summit.headline)) }}

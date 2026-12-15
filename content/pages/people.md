@@ -1,6 +1,6 @@
 ---
 title: People
-url: /1290-people.html
+url: /people.html
 menu_group: People
 hero:
   heading: People directory

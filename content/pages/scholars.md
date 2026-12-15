@@ -1,6 +1,6 @@
 ---
 title: Scholars
-url: /1832-scholars.html
+url: /scholars.html
 menu_group: People
 sections:
   irg_1:

@@ -1,4 +1,4 @@
-{{- $routes := dict "leadership" "2794-leadership.html" "investigators" "2758-pi.html" "scholars" "1832-scholars.html" "boards" "2418-advisory-boards.html" -}}
+{{- $routes := dict "leadership" "leadership.html" "investigators" "investigators.html" "scholars" "scholars.html" "boards" "advisory-boards.html" -}}
 {{- $featured := slice -}}
 {{- range $id, $person := hugo.Data.people -}}
   {{- with $person.homepage -}}

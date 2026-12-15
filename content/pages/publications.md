@@ -1,16 +1,16 @@
 ---
 title: Publications
-url: /4850-publications.html
+url: /publications.html
 menu_group: Research
 script: publications.js
 layout: publications
 groups:
   - id: 1
     heading: AI and quantum materials
-    url: 5588-research-areas-2.html#irg-1
+    url: research-focus.html#irg-1
   - id: 2
     heading: Alloys and ceramics for extremes
-    url: 5588-research-areas-2.html#irg-2
+    url: research-focus.html#irg-2
 filters:
   search: Search publications
   search_hint: Title, author, journal or DOI

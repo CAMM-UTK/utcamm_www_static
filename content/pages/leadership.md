@@ -1,6 +1,6 @@
 ---
 title: Leadership
-url: /2794-leadership.html
+url: /leadership.html
 menu_group: People
 rosters:
   - heading: Center director

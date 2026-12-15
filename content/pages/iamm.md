@@ -14,7 +14,7 @@ sections:
 
       CAMM’s facilities directory lists instruments for growing, imaging, and testing materials. Faculty and students at regional undergraduate institutions can apply for instrument time and staff support through CAMM’s guest research program. Student applicants must have a CAMM faculty sponsor.
 
-      [Browse facilities](74-facilities.html#facilities-top) · [Guest research program](1868-mrfn-guest-research-program.html)
+      [Browse facilities](facilities.html#facilities-top) · [Guest research program](mrfn-guest-research-program.html)
       {.action-links}
   visit_cherokee_farm:
     body: |-

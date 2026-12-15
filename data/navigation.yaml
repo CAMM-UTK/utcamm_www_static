@@ -1,78 +1,78 @@
 sections:
   - name: Research
     label: Research
-    url: 80-research.html
+    url: research.html
     main_menu: true
     links:
       - label: Research Focus
-        url: 5588-research-areas-2.html
+        url: research-focus.html
       - label: Seed Projects
         url: seed-projects.html
       - label: Publications
-        url: 4850-publications.html
+        url: publications.html
       - label: Data
         url: data.html
       - label: Software
         url: software.html
   - name: People
     label: People
-    url: 1290-people.html
+    url: people.html
     main_menu: true
     links:
       - label: Leadership
-        url: 2794-leadership.html
+        url: leadership.html
       - label: Investigators
-        url: 2758-pi.html
+        url: investigators.html
       - label: Scholars
-        url: 1832-scholars.html
+        url: scholars.html
       - label: Advisory boards
-        url: 2418-advisory-boards.html
+        url: advisory-boards.html
       - label: Alumni
         url: alumni.html
   - name: Education & Outreach
     label: Education & Outreach
-    url: 278-education-outreach.html
+    url: education-outreach.html
     main_menu: true
     links:
       - label: School & community outreach
-        url: 5786-outreach-signature-events.html
+        url: outreach-signature-events.html
       - label: Undergraduate research
-        url: 5750-undergraduate-research.html
+        url: undergraduate-research.html
       - label: Courses & training
-        url: 5693-education-training.html
+        url: education-training.html
       - label: Mentoring & careers
-        url: 5711-student-early-career-development.html
+        url: student-early-career-development.html
       - label: Onboarding videos
-        url: 1760-onboarding.html
+        url: onboarding.html
   - name: Facilities
     label: Facilities
-    url: 74-facilities.html
+    url: facilities.html
     main_menu: true
     links:
       - label: CAMM at IAMM
         url: iamm.html
       - label: Guest research program
-        url: 1868-mrfn-guest-research-program.html
+        url: mrfn-guest-research-program.html
   - name: Get Involved
     label: Get Involved
     url: opportunities.html
     main_menu: true
     links:
       - label: Seed funding
-        url: 2103-seed.html
+        url: seed.html
       - label: Propose a seminar
-        url: 5654-guest-speaker-interest.html
+        url: guest-speaker-interest.html
       - label: Contact
-        url: 995-contact-us.html
+        url: contact-us.html
   - name: News & Events
     label: News & Events
     url: news-events.html
     main_menu: true
     links:
       - label: Center news
-        url: 6032-new-news.html
+        url: camm-news.html
       - label: Event directory
-        url: 3042-event-directory.html
+        url: event-directory.html
       - label: IRG1 Seminar
         url: irg1-seminar.html
       - label: IRG1 Meeting
@@ -80,4 +80,4 @@ sections:
       - label: IRG2 Meeting
         url: irg2-meeting.html
       - label: TEAMS summit
-        url: 3355-teams.html
+        url: teams.html

@@ -1,6 +1,6 @@
 ---
 title: Investigators
-url: /2758-pi.html
+url: /investigators.html
 menu_group: People
 sections:
   irg_1:

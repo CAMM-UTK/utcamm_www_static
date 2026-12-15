@@ -1,6 +1,6 @@
 ---
 title: Research
-url: /80-research.html
+url: /research.html
 menu_group: Research
 hero:
   heading: Two critical challenges guide CAMM research.
@@ -12,10 +12,10 @@ hero:
   groups:
   - label: IRG 1
     title: Quantum materials with AI
-    url: 5588-research-areas-2.html#irg-1
+    url: research-focus.html#irg-1
   - label: IRG 2
     title: Alloys and ceramics for extremes
-    url: 5588-research-areas-2.html#irg-2
+    url: research-focus.html#irg-2
   image: ./research-glass-board.jpg
   image_alt: Two researchers discuss equations and diagrams drawn on a glass board.
   image_caption: CAMM researchers use AI to accelerate the discovery of new materials.
@@ -35,7 +35,7 @@ sections:
     label: Quantum Materials
     link:
       label: Learn About IRG1
-      url: 5588-research-areas-2.html#irg-1
+      url: research-focus.html#irg-1
   high_performance_structural_materials_for_future_technologies:
     label: Materials for Extremes
     body: |-
@@ -44,7 +44,7 @@ sections:
       IRG2 explores the effects of extreme conditions on stability, structure, and properties of high-performance structural materials, elucidating the materials paradigm for these novel systems.
     link:
       label: Learn About IRG2
-      url: 5588-research-areas-2.html#irg-2
+      url: research-focus.html#irg-2
   ai_for_quantum_magnetic_materials_and_engineered_2:
     label: Connected Research
     body: |-
@@ -52,7 +52,7 @@ sections:
 
       Together, CAMM’s research groups connect AI-enabled discovery, quantum materials, and materials for extreme environments through collaborative research workflows.
 
-      Browse [publications from both IRGs](4850-publications.html) or explore [Seed Projects](seed-projects.html) in ceramic synthesis, manufacturing and characterization.
+      Browse [publications from both IRGs](publications.html) or explore [Seed Projects](seed-projects.html) in ceramic synthesis, manufacturing and characterization.
   camm_research_images:
     image:
       src: assets/wp-content/uploads/2023/08/MBE_251.jpg
@@ -81,7 +81,7 @@ sections:
       MRSEC support should be acknowledged in any project deliverables, including publications, talks, and software, falling into one of the three categories.
     link:
       label: View NSF Acknowledgment
-      url: 1214-nsf-acknowledgment.html
+      url: nsf-acknowledgment.html
   how_to_videos_for_newcomers:
     label: Onboarding & Instructional Videos
     body: |-
@@ -90,7 +90,7 @@ sections:
       Onboarding and instructional videos are aimed at newcomers and may be shared broadly as how-to resources.
     link:
       label: View onboarding videos
-      url: 1760-onboarding.html
+      url: onboarding.html
   fair_data_code_sharing:
     label: Open science
     body: |-

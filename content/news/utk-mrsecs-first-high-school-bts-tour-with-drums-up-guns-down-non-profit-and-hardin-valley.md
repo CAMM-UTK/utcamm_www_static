@@ -12,7 +12,7 @@ image:
   alt: Students stand beside laboratory instruments and computer screens during a guided visit.
   caption: A Behind the Scenes lab tour with Hardin Valley students in November 2024.
   credit: CAMM event archive.
-url: /3612-utk-mrsecs-first-high-school-bts-tour-with-drums-up-guns-down-non-profit-and-hardin-valley.html
+url: /utk-mrsecs-first-high-school-bts-tour-with-drums-up-guns-down-non-profit-and-hardin-valley.html
 ---
 
 For its first Behind the Scenes tour for high school students, CAMM welcomed visitors from Drums Up Guns Down and Hardin Valley. The lab visit introduced students to careers in science, technology, engineering, and mathematics.

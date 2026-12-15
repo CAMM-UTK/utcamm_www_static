@@ -1,6 +1,6 @@
 ---
 title: Guest Speaker Interest
-url: /5654-guest-speaker-interest.html
+url: /guest-speaker-interest.html
 menu_group: Get Involved
 sections:
   interested_in_giving_a_camm_related_talk:

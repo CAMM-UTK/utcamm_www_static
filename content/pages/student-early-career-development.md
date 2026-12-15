@@ -1,6 +1,6 @@
 ---
 title: Mentoring & careers
-url: /5711-student-early-career-development.html
+url: /student-early-career-development.html
 menu_group: Education & Outreach
 layout: education-program
 feature:
@@ -31,7 +31,7 @@ sections:
     description: |-
       CAMM and IAMM run professional development workshops for graduate students. Undergraduates and postdocs can participate too. Topics have included writing a CV, giving a talk, designing a poster, explaining data and managing time. Sessions on patenting and STEM entrepreneurship explore how an idea moves out of the lab.
 
-      The [TEAMS career panel](3355-teams.html) brings trainees into conversation with people working at universities, national laboratories, in industry and in government. The [IRG1 seminar series](irg1-seminar.html) offers another chance to meet visiting researchers.
+      The [TEAMS career panel](teams.html) brings trainees into conversation with people working at universities, national laboratories, in industry and in government. The [IRG1 seminar series](irg1-seminar.html) offers another chance to meet visiting researchers.
     photos:
       - src: assets/wp-content/uploads/2026/04/20250723_124126-scaled.jpg
         alt: Career panelists sit on stage beneath a screen listing the speakers.
@@ -39,9 +39,9 @@ sections:
         alt: A speaker addresses the audience from the lectern at the TEAMS career panel.
   - heading: Teaching, mentoring and leading
     description: |-
-      Graduate students and postdocs train new lab members, give guest lectures and mentor [undergraduate researchers](5750-undergraduate-research.html). In summer 2026, for example, graduate students helped SMaRT interns practice their posters before presenting them. Trainees can also help lead [school and community activities](5786-outreach-signature-events.html).
+      Graduate students and postdocs train new lab members, give guest lectures and mentor [undergraduate researchers](undergraduate-research.html). In summer 2026, for example, graduate students helped SMaRT interns practice their posters before presenting them. Trainees can also help lead [school and community activities](outreach-signature-events.html).
 
-      Graduate students help organize the Tennessee Advanced Materials Summit by proposing sessions, inviting speakers, handling correspondence and arranging travel. In their research groups, trainees also gain experience writing papers and developing proposals. CAMM’s [courses and research training](5693-education-training.html) complement this work in the lab.
+      Graduate students help organize the Tennessee Advanced Materials Summit by proposing sessions, inviting speakers, handling correspondence and arranging travel. In their research groups, trainees also gain experience writing papers and developing proposals. CAMM’s [courses and research training](education-training.html) complement this work in the lab.
     photos:
       - src: assets/wp-content/uploads/2026/04/IMG_7358-scaled.jpg
         alt: Summit attendees gather for a presentation in a lecture room.

@@ -1,6 +1,6 @@
 ---
 title: Contact Us
-url: /995-contact-us.html
+url: /contact-us.html
 menu_group: Get Involved
 layout: article
 ---

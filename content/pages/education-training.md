@@ -1,16 +1,16 @@
 ---
 title: Courses & research training
-url: /5693-education-training.html
+url: /education-training.html
 menu_group: Education & Outreach
 layout: education-training
 training_heading: Learn with a research group
 training:
   - title: Get started in the lab
-    body: The [onboarding videos](1760-onboarding.html) show how CAMM researchers prepare specimens, synthesize oxides and test mechanical properties. Other demonstrations walk through setting up simulation software and creating a repository for a paper’s data.
+    body: The [onboarding videos](onboarding.html) show how CAMM researchers prepare specimens, synthesize oxides and test mechanical properties. Other demonstrations walk through setting up simulation software and creating a repository for a paper’s data.
   - title: Work with research data
     body: Practice documenting measurements, writing reproducible analysis code and choosing machine learning methods for a materials problem. Explore [CAMM datasets and data-sharing practices](data.html) and the [open-source software](software.html) our groups use and develop.
   - title: Discuss and present your work
-    body: Bring a question to an [IRG meeting, seminar or Tea Time](3042-event-directory.html). At [TEAMS](3355-teams.html), trainees explain results to colleagues outside their groups. [Mentoring & careers](5711-student-early-career-development.html) covers feedback, proposal writing, teaching and career planning.
+    body: Bring a question to an [IRG meeting, seminar or Tea Time](event-directory.html). At [TEAMS](teams.html), trainees explain results to colleagues outside their groups. [Mentoring & careers](student-early-career-development.html) covers feedback, proposal writing, teaching and career planning.
 photos:
   - src: assets/wp-content/uploads/2025/09/P1010326.jpg
     alt: Researchers talk in small groups among rows of posters.

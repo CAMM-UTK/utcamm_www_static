@@ -1,6 +1,6 @@
 ---
 title: Advisory Boards
-url: /2418-advisory-boards.html
+url: /advisory-boards.html
 menu_group: People
 sections:
   page_details:

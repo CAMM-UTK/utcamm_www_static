@@ -1,6 +1,6 @@
 ---
 title: School & community outreach
-url: /5786-outreach-signature-events.html
+url: /outreach-signature-events.html
 menu_group: Education & Outreach
 layout: education-program
 feature:
@@ -40,13 +40,13 @@ opportunities:
   items:
     - heading: Undergraduate research
       description: |-
-        Students can [join a CAMM research group](5750-undergraduate-research.html) or spend a summer with a mentor through the [SMaRT internship](4285-reu.html). Summer researchers also lead science activities for local children.
+        Students can [join a CAMM research group](undergraduate-research.html) or spend a summer with a mentor through the [SMaRT internship](reu.html). Summer researchers also lead science activities for local children.
     - heading: Guest research
       description: |-
-        Faculty and students at regional undergraduate institutions can [apply to use CAMM instruments](1868-mrfn-guest-research-program.html#how-to-apply). Student applicants need a CAMM faculty sponsor.
+        Faculty and students at regional undergraduate institutions can [apply to use CAMM instruments](mrfn-guest-research-program.html#how-to-apply). Student applicants need a CAMM faculty sponsor.
     - heading: Tennessee Advanced Materials Summit
       description: |-
-        The [2025 summit](teams-2025.html) drew 170 registrants from universities, national laboratories, industry and government. Find the [2026 program](teams-2026.html) and previous editions in the [TEAMS archive](3355-teams.html).
+        The [2025 summit](teams-2025.html) drew 170 registrants from universities, national laboratories, industry and government. Find the [2026 program](teams-2026.html) and previous editions in the [TEAMS archive](teams.html).
 ---
 
 At the Institute for Advanced Materials and Manufacturing (IAMM), visiting students meet CAMM researchers and see the instruments they use. Director Alan Tennant introduces the center’s work, students share how they got into research, and Konstantinos Vogiatzis demonstrates artificial intelligence before the lab tours.

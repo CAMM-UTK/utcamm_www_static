@@ -1,6 +1,6 @@
 ---
 title: Event directory
-url: /3042-event-directory.html
+url: /event-directory.html
 menu_group: News & Events
 sections:
   recurring:
