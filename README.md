@@ -1,4 +1,4 @@
-# CAMM Science Journal
+# CAMM Static Website
 
 This folder is a standalone Hugo site. It includes CAMM’s page content, editor records, layouts, styles, scripts, and media, including the IAMM headquarters film. Published page addresses and in-page bookmarks are preserved, with retired prototype pages redirected or archived.
 
