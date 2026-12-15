@@ -25,7 +25,9 @@ The root `README.md` has a detailed field and file reference, including a sample
 
 ## Publish the CAMM website to its host
 
-Commit the edited source and media. If the website host builds from Git, follow its deployment process for that branch. For a manual upload, run the following from the repository root, replacing the example address with the website’s public URL.
+For routine releases, sync your local `main` with GitHub and run `git push production main`. The server builds the website and copies the output into the Opalstack app. [Production setup and release instructions](deployment.md)
+
+For a manual upload, run the following from the repository root, replacing the example address with the website’s public URL.
 
 ```sh
 hugo --baseURL https://example.org/ --destination public --cleanDestinationDir

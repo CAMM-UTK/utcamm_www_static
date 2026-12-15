@@ -22,7 +22,7 @@ Under **Website pages → Education & Outreach**, use **University course tiles*
 
 The editor works with GitHub. To enable it, put the contents of this folder at the root of a GitHub repository, sign in to Pages CMS as a manager, allow its GitHub App access to that repository, and select the branch you want to edit. Pages CMS reads `.pages.yml` and displays the forms. Managers can invite staff by email. [Pages CMS quick start](https://pagescms.org/docs/quick-start/) · [Collaborators, saving, and publishing](https://pagescms.org/docs/how-it-works/)
 
-**Save** commits the source change to the selected branch. The website goes live when the hosting service builds and deploys that branch. Until hosting is connected, build a preview with Hugo. If someone made a browser edit, pull that commit into the local copy before previewing it. You can always edit the local files directly.
+**Save** commits the source change to the selected branch on GitHub. If someone made a browser edit, pull that commit into the local copy before previewing it. A maintainer publishes the chosen revision by pushing `main` to the Opalstack production remote. You can also edit the local files directly.
 
 ## Where the content lives
 
@@ -118,13 +118,15 @@ Clear **Keep as draft** (or set `draft: false` in the Markdown) and rebuild to p
 
 ## Publish
 
-From this folder, build for the destination URL. The following uses an example address.
+The Opalstack release command is `git push production main`. The server builds with Hugo and publishes to its static application. See the [production deployment guide](docs/deployment.md) for first-time setup, syncing Pages CMS edits, retrying a build and changing the public hostname.
+
+For a manual upload from this folder, build for the destination URL. The following uses an example address.
 
 ```sh
 hugo --cleanDestinationDir --baseURL https://example.org/camm/
 ```
 
-Upload the **contents of `public/`** to the static host. Only generated files belong there because the clean build removes stale output. A host connected to the repository can run the same Hugo build after an editor saves a change.
+Upload the **contents of `public/`** to the static host. Only generated files belong there because the clean build removes stale output.
 
 The MRFN Guest Research Program accepts applications by email. In the browser editor, open **Website pages → Facilities → MRFN Guest Research Program** to update the checklist, submission instructions or receiving address. [MRFN page source](content/pages/mrfn-guest-research-program.md)
 

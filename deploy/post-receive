@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Publish main to the static app. Install in the bare repository's hooks directory."""
+
+import fcntl
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+
+REPO = Path(__file__).resolve().parents[1]
+MAIN = "refs/heads/main"
+
+
+def git(*args):
+    return subprocess.check_output(
+        ["git", "--git-dir", str(REPO), *args], universal_newlines=True
+    ).strip()
+
+
+def save_state(path, revision, files):
+    pending = path.with_suffix(".tmp")
+    pending.write_text(json.dumps({"revision": revision, "files": sorted(files)}) + "\n")
+    pending.replace(path)
+
+
+def publish():
+    os.umask(0o022)
+    webroot = Path(git("config", "--get", "camm.webroot"))
+    base_url = git("config", "--get", "camm.baseurl")
+    hugo = git("config", "--get", "camm.hugo")
+    if not webroot.is_absolute() or not webroot.is_dir():
+        sys.exit("Set camm.webroot to the existing static application directory.")
+    webroot = webroot.resolve()
+    state_dir = REPO / "camm-deploy"
+    state_dir.mkdir(mode=0o700, exist_ok=True)
+    with (state_dir / "lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        revision = git("rev-parse", "--verify", MAIN + "^{commit}")
+        state = state_dir / "published.json"
+        previous = json.loads(state.read_text()) if state.exists() else {"revision": None, "files": []}
+        with tempfile.TemporaryDirectory(dir=str(state_dir)) as directory:
+            work = Path(directory)
+            source, output = work / "source", work / "public"
+            source.mkdir()
+            git("archive", "--format=tar", "--output=" + str(work / "source.tar"), revision)
+            subprocess.run(["tar", "-xf", str(work / "source.tar"), "-C", str(source)], check=True)
+            print("Building CAMM {} for {}".format(revision[:12], base_url), flush=True)
+            subprocess.run([hugo, "--source", str(source), "--destination", str(output),
+                            "--environment", "production", "--baseURL", base_url, "--panicOnWarning"], check=True)
+            if not (output / "index.html").is_file():
+                sys.exit("Hugo produced no index.html. Check the build before publishing.")
+            current = {str(p.relative_to(output)) for p in output.rglob("*") if p.is_file()}
+            owned = set(previous["files"]) | current
+            # Keep a record of files a partial transfer may have installed so a retry can retire them.
+            save_state(state, previous["revision"], owned)
+            subprocess.run(["rsync", "-rc", "--delay-updates", str(output) + "/", str(webroot) + "/"], check=True)
+            for name in sorted(owned - current):
+                target = webroot / name
+                parent = target.parent.resolve()
+                if parent == webroot or webroot in parent.parents:
+                    if target.is_symlink() or target.is_file():
+                        target.unlink()
+            save_state(state, revision, current)
+        print("Published CAMM {} to {}".format(revision[:12], webroot), flush=True)
+
+
+def main():
+    if sys.argv[1:] == ["--redeploy"]:
+        publish()
+    elif sys.argv[1:]:
+        sys.exit("Usage: post-receive [--redeploy]")
+    else:
+        updates = [line.split() for line in sys.stdin]
+        if any(ref == MAIN and new.strip("0") for old, new, ref in updates):
+            publish()
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (OSError, subprocess.CalledProcessError) as error:
+        sys.exit("CAMM deployment failed: {}. Correct the error and run {} --redeploy"
+                 .format(error, Path(__file__).resolve()))
