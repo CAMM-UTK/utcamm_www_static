@@ -1,0 +1,14 @@
+title: Rapid mechanical property identification from shallow nanoindentation using actual tip geometry
+  and machine learning
+authors: M. Nannory, V. Chawla, C. O’Neil, **Dayakar Penumadu**, and **Timothy Truster**
+journal: Journal of Materials Research and Technology
+year: 2026
+doi: 10.1016/j.jmrt.2026.10.191
+irgs:
+- irg-2
+order: 320
+volume_pages: 45, 5912–5927
+summary: By replacing idealized spherical tips with laser-scanned indenter geometry in 3D finite element
+  simulations and training machine-learning inverse models on a 1,000-case database, this study cuts load–depth
+  validation error sharply at 250 nm depth to identify elastic modulus and yield strength rapidly. This
+  provides a key mechanical screening capability for IRG 2’s combinatorial alloy libraries.

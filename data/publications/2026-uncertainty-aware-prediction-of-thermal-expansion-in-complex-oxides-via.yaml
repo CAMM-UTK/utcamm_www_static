@@ -1,0 +1,15 @@
+title: Uncertainty-aware prediction of thermal expansion in complex oxides via LLM-curated literature
+  data
+authors: J. Marshall, M. Alexander, V. J. Garcia, J. Safin, S. L. Sanchez, E. Foadian, **Claudia J. Rawn**,
+  **Katharine Page**, **Sergei V. Kalinin**, and **Mahshid Ahmadi**
+journal: APL Machine Learning
+year: 2026
+doi: 10.1063/5.0333166
+irgs:
+- irg-2
+order: 300
+volume_pages: 4, 036104
+summary: This CAMM collaboration integrates document-grounded large language model literature extraction,
+  expert verification, and probabilistic machine learning to deliver uncertainty-aware predictions of
+  thermal expansion coefficients across complex oxide ceramics. Automating structured dataset curation
+  directly accelerates IRG 2’s search for thermally stable ceramics.

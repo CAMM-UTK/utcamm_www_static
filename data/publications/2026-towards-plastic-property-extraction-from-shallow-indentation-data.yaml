@@ -1,0 +1,14 @@
+title: Towards plastic property extraction from shallow indentation data
+authors: V. Chawla, S. B. Puplampu, M. Nannory, C. Kirk, **Sergei Kalinin**, **Dayakar Penumadu**, and
+  **Timothy Truster**
+journal: Materials & Design
+year: 2026
+doi: 10.1016/j.matdes.2026.117138
+irgs:
+- irg-2
+order: 260
+volume_pages: 271, 117138
+summary: This paper combines finite element simulations incorporating true indenter tip geometry with
+  machine learning to extract constitutive plasticity parameters directly from shallow spherical nanoindentation
+  on micrometer-scale combinatorial films. Enabling reliable mechanical screening beyond hardness and
+  modulus directly supports IRG 2’s high-throughput qualification of structural alloys.

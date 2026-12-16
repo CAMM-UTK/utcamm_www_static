@@ -1,0 +1,20 @@
+title: Bayesian Conavigation of a Computational Physical Model and Atomic Force Microscopy Experiment
+  to Autonomously Survey a Combinatorial Materials Library
+authors: B. N. Slautin, K. Barakati, Y. Liu, R. Emery, **Philip D. Rack**, and **Sergei V. Kalinin**
+journal: ACS Nano
+year: 2026
+doi: 10.1021/acsnano.6c03268
+irgs:
+- irg-2
+order: 250
+volume_pages: 20, 23740–23747
+summary: This study introduces a closed-loop Bayesian co-navigation framework that simultaneously steers
+  autonomous atomic force microscopy measurements across a combinatorial thin-film library while calibrating
+  a kinetic Monte Carlo growth model in real time. Tightly coupling physics-based simulation with automated
+  characterization advances IRG 2’s AI-guided synthesis and screening workflows.
+image: assets/publications/2026-bayesian-conavigation-of-a-computational-physical-model-and-atomic-force-thumb.png
+image_alt: Schematic diagram of the Bayesian co-navigation architecture linking the AFM Experiment Loop,
+  MSE/Gaussian-process Update Theory Loop, and kinetic Monte Carlo Theory Loop.
+image_full: assets/publications/2026-bayesian-conavigation-of-a-computational-physical-model-and-atomic-force.png
+figure_caption: Bayesian co-navigation workflow coupling autonomous AFM exploration with real-time kinetic
+  Monte Carlo model calibration.

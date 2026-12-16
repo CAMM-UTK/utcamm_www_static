@@ -1,0 +1,19 @@
+title: A novel Nb-based eutectic superalloy with exceptional ultrahigh-temperature mechanical properties
+authors: A. M. Nahin, A. Navarrete, X. Yang, **Eric A. Lass**, and M. Zhang
+journal: Scripta Materialia
+year: 2027
+doi: 10.1016/j.scriptamat.2026.117687
+irgs:
+- irg-2
+order: 10
+volume_pages: 289, 117687
+summary: This paper introduces a refractory Nb–Mo–Nb<sub>2</sub>C eutectic superalloy engineered to balance
+  high-temperature strength, thermal stability, and damage tolerance above 1300 °C—beyond the service
+  ceiling of Ni-based superalloys. Combining CALPHAD phase prediction with lamellar eutectic microstructure
+  characterization directly advances IRG 2’s design of refractory alloys for extreme environments.
+image: assets/publications/2027-a-novel-nb-based-eutectic-superalloy-with-exceptional-ultrahigh-temperature-thumb.jpg
+image_alt: SEM micrographs, Vickers hardness values, STEM-EDS Nb/Mo/C elemental maps, CALPHAD phase fraction
+  diagram, and XRD pattern of the Nb-Mo / Nb2C eutectic alloy.
+image_full: assets/publications/2027-a-novel-nb-based-eutectic-superalloy-with-exceptional-ultrahigh-temperature.jpg
+figure_caption: Microstructure, STEM-EDS elemental maps, calculated phase fractions, and XRD of the Nb–Mo
+  / Nb<sub>2</sub>C eutectic superalloy.

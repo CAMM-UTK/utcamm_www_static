@@ -1,0 +1,15 @@
+title: Data-driven predictive modelling framework for mechanical properties in sustainable additive manufacturing
+  with recycled stainless steel 316L
+authors: A. J. Farounbi, J. A. Schneider, P. Guggilla, **Claudia J. Rawn**, Y. O. Busari, M. Edwards,
+  Z. Xiao, **Dayakar Penumadu**, S. Puplampu, E. Okunlola, and A. I. Adamu
+journal: Progress in Engineering Science
+year: 2026
+doi: 10.1016/j.pes.2026.100333
+irgs:
+- irg-2
+order: 270
+volume_pages: 3, 100333
+summary: This work develops a machine-learning predictive modeling framework linking feedstock reuse and
+  additive manufacturing processing parameters to the mechanical performance of recycled 316L stainless
+  steel builds. Reducing trial-and-error qualification for powder-bed additive manufacturing aligns with
+  IRG 2’s focus on data-driven structural materials manufacturing.

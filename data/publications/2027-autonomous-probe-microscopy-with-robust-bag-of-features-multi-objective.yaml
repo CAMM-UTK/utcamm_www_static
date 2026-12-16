@@ -1,0 +1,20 @@
+title: 'Autonomous probe microscopy with robust bag-of-features multi-objective Bayesian optimization:
+  Pareto-front mapping of nanoscale structure–property trade-offs'
+authors: K. Barakati, H. Zhu, C. C. Buchanan, D. A. Gilbert, **Philip D. Rack**, and **Sergei V. Kalinin**
+journal: Materials Today
+year: 2027
+doi: 10.1016/j.mattod.2026.103577
+irgs:
+- irg-2
+order: 20
+volume_pages: 102, 103577
+summary: This work pairs automated atomic and magnetic force microscopy (AFM/MFM) with a physics-informed
+  bag-of-features representation and multi-objective Bayesian optimization to map Pareto fronts of nanoscale
+  morphology and magnetic contrast across combinatorial Co–Ni–Au thin-film libraries. Accelerating closed-loop
+  library screening supports IRG 2’s high-throughput combinatorial discovery platform.
+image: assets/publications/2027-autonomous-probe-microscopy-with-robust-bag-of-features-multi-objective-thumb.png
+image_alt: Wafer-scale color maps of Co, Au, and Ni atomic composition distributions and calculated and
+  experimentally measured magnetic moment across a 100 mm combinatorial library.
+image_full: assets/publications/2027-autonomous-probe-microscopy-with-robust-bag-of-features-multi-objective.png
+figure_caption: Spatially resolved composition and magnetization maps across the Co–Ni–Au combinatorial
+  wafer library.

@@ -1,0 +1,13 @@
+title: 'From Sunlight to Solutions: Closing the Loop on Halide Perovskites'
+authors: E. Foadian, S. Sanchez, **Sergei V. Kalinin**, and **Mahshid Ahmadi**
+journal: ACS Materials Au
+year: 2024
+doi: 10.1021/acsmaterialsau.4c00096
+irgs:
+- irg-2
+order: 170
+volume_pages: 5, 11–23
+summary: This perspective outlines a closed-loop strategy combining automated high-throughput synthesis,
+  characterization, and machine learning to screen vast halide perovskite compositional spaces for solar
+  energy conversion and photocatalysis. Defining autonomous synthesis-and-screening workflows aligns closely
+  with IRG 2’s automated materials discovery infrastructure.
