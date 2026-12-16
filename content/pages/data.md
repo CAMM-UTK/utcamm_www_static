@@ -25,7 +25,7 @@ sharing:
         label: Open CAMM’s SciCat catalog
         url: https://scicat-ciren.isaac.utk.edu
     - heading: Share a dataset with cammcat
-      body: 'From ISAAC-NG, use cammcat to copy a file or folder into shared storage. The [cammcat guide](https://izaakm.github.io/ciren-camm-scicat/) explains how to verify files with checksums, register a dataset in SciCat, and list its files. Find other center tools in [CAMM’s GitHub organization](https://github.com/CAMM-UTK).'
+      body: 'From ISAAC-NG, use cammcat to copy a file or folder into shared storage. The [cammcat guide](https://camm-utk.github.io/ciren-camm-scicat) explains how to verify files with checksums, register a dataset in SciCat, and list its files. Find other center tools in [CAMM’s GitHub organization](https://github.com/CAMM-UTK).'
       link:
         label: View cammcat on GitHub
         url: https://github.com/CAMM-UTK/ciren-camm-scicat
